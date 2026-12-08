@@ -1,0 +1,312 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "v1 conditional augmentation",
+      "value": 57.44624742070896,
+      "reference": 57.44624742070896,
+      "absolute_error": 0.0
+    },
+    {
+      "check": "v1 substantive top100",
+      "value": 50.526829830299,
+      "reference": 50.52682983029908,
+      "absolute_error": 7.815970093361102e-14
+    },
+    {
+      "check": "v2 conditional augmentation",
+      "value": 56.93811552966687,
+      "reference": 56.938115529666874,
+      "absolute_error": 7.105427357601002e-15
+    },
+    {
+      "check": "v2 substantive top100",
+      "value": 54.795150838292614,
+      "reference": 54.795150838292706,
+      "absolute_error": 9.237055564881302e-14
+    },
+    {
+      "check": "27 classified augmentation",
+      "value": 50.6674980042072,
+      "reference": 50.66749800420718,
+      "absolute_error": 1.4210854715202004e-14
+    },
+    {
+      "check": "27 allocation conservation",
+      "value": 9.408957762449209,
+      "reference": 9.408957762449212,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "check": "25 classified augmentation",
+      "value": 63.483693403070234,
+      "reference": 63.48369340307036,
+      "absolute_error": 1.2789769243681803e-13
+    },
+    {
+      "check": "25 allocation conservation",
+      "value": 10.958526301703843,
+      "reference": 10.958526301703825,
+      "absolute_error": 1.7763568394002505e-14
+    },
+    {
+      "check": "41 classified augmentation",
+      "value": 69.00596421471174,
+      "reference": 69.00596421471174,
+      "absolute_error": 0.0
+    },
+    {
+      "check": "41 allocation conservation",
+      "value": 1.9768167980641627,
+      "reference": 1.976816798064164,
+      "absolute_error": 1.3322676295501878e-15
+    },
+    {
+      "check": "11 classified augmentation",
+      "value": 64.41006963899784,
+      "reference": 64.41006963899784,
+      "absolute_error": 0.0
+    },
+    {
+      "check": "11 allocation conservation",
+      "value": 3.1136893048326066,
+      "reference": 3.1136893048326058,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "check": "17 classified augmentation",
+      "value": 64.16436320728948,
+      "reference": 64.1643632072895,
+      "absolute_error": 1.4210854715202004e-14
+    },
+    {
+      "check": "17 allocation conservation",
+      "value": 3.732229840857707,
+      "reference": 3.7322298408577046,
+      "absolute_error": 2.220446049250313e-15
+    },
+    {
+      "check": "51 classified augmentation",
+      "value": 45.1214152290957,
+      "reference": 45.1214152290957,
+      "absolute_error": 0.0
+    },
+    {
+      "check": "51 allocation conservation",
+      "value": 2.059393859717593,
+      "reference": 2.0593938597175945,
+      "absolute_error": 1.3322676295501878e-15
+    },
+    {
+      "check": "13 classified augmentation",
+      "value": 65.05923532579429,
+      "reference": 65.0592353257943,
+      "absolute_error": 1.4210854715202004e-14
+    },
+    {
+      "check": "13 allocation conservation",
+      "value": 4.401593614040564,
+      "reference": 4.401593614040565,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "check": "21 classified augmentation",
+      "value": 72.15304930686031,
+      "reference": 72.15304930686031,
+      "absolute_error": 0.0
+    },
+    {
+      "check": "21 allocation conservation",
+      "value": 2.213439402111554,
+      "reference": 2.213439402111555,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "check": "15 classified augmentation",
+      "value": 50.47370458035374,
+      "reference": 50.473704580353726,
+      "absolute_error": 1.4210854715202004e-14
+    },
+    {
+      "check": "15 allocation conservation",
+      "value": 39.52228211227467,
+      "reference": 39.52228211227467,
+      "absolute_error": 0.0
+    },
+    {
+      "check": "29 classified augmentation",
+      "value": 73.1380299155235,
+      "reference": 73.13802991552352,
+      "absolute_error": 1.4210854715202004e-14
+    },
+    {
+      "check": "29 allocation conservation",
+      "value": 3.168637971480104,
+      "reference": 3.1686379714801003,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "check": "49 classified augmentation",
+      "value": 64.20853592652621,
+      "reference": 64.20853592652618,
+      "absolute_error": 2.842170943040401e-14
+    },
+    {
+      "check": "49 allocation conservation",
+      "value": 0.506965642190716,
+      "reference": 0.506965642190716,
+      "absolute_error": 0.0
+    },
+    {
+      "check": "23 classified augmentation",
+      "value": 61.70419569091203,
+      "reference": 61.704195690912044,
+      "absolute_error": 1.4210854715202004e-14
+    },
+    {
+      "check": "23 allocation conservation",
+      "value": 0.6981048358934961,
+      "reference": 0.698104835893496,
+      "absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "check": "39 classified augmentation",
+      "value": 60.2934433745988,
+      "reference": 60.29344337459879,
+      "absolute_error": 1.4210854715202004e-14
+    },
+    {
+      "check": "39 allocation conservation",
+      "value": 0.6774605704801386,
+      "reference": 0.6774605704801384,
+      "absolute_error": 2.220446049250313e-16
+    },
+    {
+      "check": "19 classified augmentation",
+      "value": 67.51926406191657,
+      "reference": 67.51926406191656,
+      "absolute_error": 1.4210854715202004e-14
+    },
+    {
+      "check": "19 allocation conservation",
+      "value": 6.77871401632643,
+      "reference": 6.778714016326427,
+      "absolute_error": 2.6645352591003757e-15
+    },
+    {
+      "check": "43 classified augmentation",
+      "value": 56.46096431308523,
+      "reference": 56.4609643130852,
+      "absolute_error": 2.842170943040401e-14
+    },
+    {
+      "check": "43 allocation conservation",
+      "value": 6.956501197572805,
+      "reference": 6.956501197572808,
+      "absolute_error": 3.552713678800501e-15
+    },
+    {
+      "check": "37 classified augmentation",
+      "value": 68.93819334389859,
+      "reference": 68.93819334389855,
+      "absolute_error": 4.263256414560601e-14
+    },
+    {
+      "check": "37 allocation conservation",
+      "value": 0.16566766224749288,
+      "reference": 0.1656676622474929,
+      "absolute_error": 2.7755575615628914e-17
+    },
+    {
+      "check": "45 classified augmentation",
+      "value": 62.568306010928964,
+      "reference": 62.56830601092897,
+      "absolute_error": 7.105427357601002e-15
+    },
+    {
+      "check": "45 allocation conservation",
+      "value": 0.09459387286419155,
+      "reference": 0.09459387286419155,
+      "absolute_error": 0.0
+    },
+    {
+      "check": "33 classified augmentation",
+      "value": 44.597749946932716,
+      "reference": 44.59774994693269,
+      "absolute_error": 2.842170943040401e-14
+    },
+    {
+      "check": "33 allocation conservation",
+      "value": 0.5999161904448891,
+      "reference": 0.5999161904448891,
+      "absolute_error": 0.0
+    },
+    {
+      "check": "53 classified augmentation",
+      "value": 70.12987012987013,
+      "reference": 70.12987012987016,
+      "absolute_error": 2.842170943040401e-14
+    },
+    {
+      "check": "53 allocation conservation",
+      "value": 0.20921576441298392,
+      "reference": 0.2092157644129839,
+      "absolute_error": 2.7755575615628914e-17
+    },
+    {
+      "check": "35 classified augmentation",
+      "value": 59.970311726867884,
+      "reference": 59.97031172686789,
+      "absolute_error": 7.105427357601002e-15
+    },
+    {
+      "check": "35 allocation conservation",
+      "value": 0.5005977593268943,
+      "reference": 0.5005977593268943,
+      "absolute_error": 0.0
+    },
+    {
+      "check": "47 classified augmentation",
+      "value": 71.85754189944134,
+      "reference": 71.85754189944132,
+      "absolute_error": 2.842170943040401e-14
+    },
+    {
+      "check": "47 allocation conservation",
+      "value": 0.22883295194508008,
+      "reference": 0.22883295194508008,
+      "absolute_error": 0.0
+    },
+    {
+      "check": "31 classified augmentation",
+      "value": 67.19189645469893,
+      "reference": 67.19189645469898,
+      "absolute_error": 4.263256414560601e-14
+    },
+    {
+      "check": "31 allocation conservation",
+      "value": 0.24619056813840084,
+      "reference": 0.2461905681384008,
+      "absolute_error": 5.551115123125783e-17
+    },
+    {
+      "check": "mapped use weight",
+      "value": 98.21832799937553,
+      "reference": 98.21832799937539,
+      "absolute_error": 1.4210854715202004e-13
+    }
+  ],
+  "groups_with_conditional_augmentation_below_half": [
+    {
+      "major": "51",
+      "category": "Production Occupations",
+      "classified_aug_pct": 45.1214152290957
+    },
+    {
+      "major": "33",
+      "category": "Protective Service Occupations",
+      "classified_aug_pct": 44.59774994693269
+    }
+  ],
+  "note": "Archived CSVs do not reproduce a universal augmentation-majority statement across major groups. Sampling uncertainty and the published-text discrepancy are unresolved; do not infer population significance."
+}

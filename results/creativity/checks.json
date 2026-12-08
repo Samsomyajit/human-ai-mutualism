@@ -1,0 +1,12 @@
+{
+  "writers": 293,
+  "evaluations": 3519,
+  "evaluators": 600,
+  "condition_counts": {
+    "1": 95,
+    "2": 100,
+    "3": 98
+  },
+  "max_crossed_covariance_difference": 4.198030811863873e-16,
+  "mirror_matches_dryad_sha256": true
+}

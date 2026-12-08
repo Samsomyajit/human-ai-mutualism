@@ -1,0 +1,9 @@
+{
+  "seed": 20261209,
+  "graphs": 240,
+  "nodes": 120,
+  "edges": 351,
+  "max_derivative_error": 3.5728397962397906e-07,
+  "normalization": "mean degree 5.85; shock gain=0.8/lambda_max",
+  "all_resolvent_residuals_below_1e-10": true
+}

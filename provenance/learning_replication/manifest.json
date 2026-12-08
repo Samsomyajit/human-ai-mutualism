@@ -1,0 +1,30 @@
+[
+  {
+    "path": "README.md",
+    "url": "https://raw.githubusercontent.com/obastani/GenAICanHarmLearning/2f63dae1a01d51453826fe07ef5cf6678e339588/README.md",
+    "revision": "2f63dae1a01d51453826fe07ef5cf6678e339588",
+    "sha256": "bfe28efc30e64d89e83665b22f671b725bd40a8106f389306912202ee1c5529c",
+    "bytes": 13907
+  },
+  {
+    "path": "main_regressions/final_data.csv",
+    "url": "https://raw.githubusercontent.com/obastani/GenAICanHarmLearning/2f63dae1a01d51453826fe07ef5cf6678e339588/main_regressions/final_data.csv",
+    "revision": "2f63dae1a01d51453826fe07ef5cf6678e339588",
+    "sha256": "430055b4633eaaf87879bb38eb4b1c9425b91e1d7f529029dc1883e33d91df0a",
+    "bytes": 470993
+  },
+  {
+    "path": "main_regressions/main_analysis.R",
+    "url": "https://raw.githubusercontent.com/obastani/GenAICanHarmLearning/2f63dae1a01d51453826fe07ef5cf6678e339588/main_regressions/main_analysis.R",
+    "revision": "2f63dae1a01d51453826fe07ef5cf6678e339588",
+    "sha256": "cc4b648ab969789e5590983f7e4f8fdcf5d83916957716df8f8bbb29d1d5449c",
+    "bytes": 4233
+  },
+  {
+    "path": "main_regressions/problem_level_analysis.R",
+    "url": "https://raw.githubusercontent.com/obastani/GenAICanHarmLearning/2f63dae1a01d51453826fe07ef5cf6678e339588/main_regressions/problem_level_analysis.R",
+    "revision": "2f63dae1a01d51453826fe07ef5cf6678e339588",
+    "sha256": "a33016611eec54b07be40cea029d34cd6ea5630e35ea4ca6ee7c25fe480e4620",
+    "bytes": 2936
+  }
+]

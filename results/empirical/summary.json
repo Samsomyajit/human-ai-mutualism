@@ -1,0 +1,81 @@
+{
+  "scope": "Historical Claude.ai aggregates, Feb and Mar 2025 releases. Provider-selected observations, not workforce estimates.",
+  "releases": {
+    "1": {
+      "tasks_in_table": 3514,
+      "raw_interaction_table_sum": 84.20923280635584,
+      "unaccounted_to_100": 15.790767193644157,
+      "none": 2.9013020624347967,
+      "five_class_denominator": 81.30793074392105,
+      "augmentation_conditional_pct": 57.44624742070896,
+      "automation_conditional_pct": 42.55375257929103,
+      "top10_pct": 21.14799807168636,
+      "top100_pct": 50.622011439590366,
+      "effective_tasks_inverse_hhi": 138.62984558114303,
+      "substantive_tasks": 3513,
+      "substantive_top10_pct": 21.25033057786323,
+      "substantive_top100_pct": 50.52682983029908,
+      "substantive_effective_tasks": 137.74070365129313,
+      "unmapped_task_mass_pct": 0.4815572435538299
+    },
+    "2": {
+      "tasks_in_table": 3365,
+      "raw_interaction_table_sum": 99.99649994749922,
+      "unaccounted_to_100": 0.003500052500783113,
+      "none": 3.2389485842287633,
+      "five_class_denominator": 96.75755136327045,
+      "augmentation_conditional_pct": 56.938115529666874,
+      "automation_conditional_pct": 43.06188447033313,
+      "top10_pct": 25.098496768812982,
+      "top100_pct": 55.45604312083776,
+      "effective_tasks_inverse_hhi": 98.51562887494303,
+      "substantive_tasks": 3364,
+      "substantive_top10_pct": 24.61306153265387,
+      "substantive_top100_pct": 54.795150838292706,
+      "substantive_effective_tasks": 98.1044067153877,
+      "unmapped_task_mass_pct": 1.7816720006244635
+    }
+  },
+  "comparison": {
+    "union_tasks": 4097,
+    "common_tasks": 2780,
+    "common_mass_v1_pct": 97.33259667929629,
+    "common_mass_v2_pct": 98.07066692181967,
+    "spearman_common": 0.747272016834805,
+    "total_variation_union": 0.2863373793432159,
+    "total_variation_common_renormalized": 0.2693111244771377,
+    "top100_overlap": 74
+  },
+  "occupation_analysis": {
+    "mapped_mass_pct": 98.21832799937539,
+    "major_groups": 22,
+    "groups_at_least_half_percent": 17,
+    "min_conditional_augmentation_pct": 44.59774994693269,
+    "max_conditional_augmentation_pct": 73.13802991552352,
+    "min_group": "33",
+    "max_group": "29",
+    "robust_aug_majority_groups": [
+      "Management Occupations",
+      "Business and Financial Operations Occupations",
+      "Architecture and Engineering Occupations",
+      "Life, Physical, and Social Science Occupations",
+      "Community and Social Service Occupations",
+      "Legal Occupations",
+      "Educational Instruction and Library Occupations",
+      "Healthcare Practitioners and Technical Occupations",
+      "Sales and Related Occupations",
+      "Office and Administrative Support Occupations"
+    ],
+    "task_weighted_classification_filtered_pct": 8.208501823193547,
+    "max_mapping_aug_shift_pp": 0.03059204515483316,
+    "max_mapping_share_shift_pp": 0.0171670558446948
+  },
+  "classification_robustness": {
+    "1": {
+      "max_adversarial_aug_to_auto_reclassification_pp_for_majority": 7.446247420708957
+    },
+    "2": {
+      "max_adversarial_aug_to_auto_reclassification_pp_for_majority": 6.938115529666874
+    }
+  }
+}

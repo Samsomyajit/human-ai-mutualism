@@ -1,0 +1,14 @@
+{
+  "source_rows": 3255,
+  "nonhonors_rows_before_complete_cases": 2899,
+  "analysis_rows": 2848,
+  "students": 825,
+  "classes": 44,
+  "missing_exclusions": 51,
+  "noncompliant_rows_removed": 43,
+  "class_counts_by_arm": {
+    "augmented": 14,
+    "control": 17,
+    "vanilla": 13
+  }
+}

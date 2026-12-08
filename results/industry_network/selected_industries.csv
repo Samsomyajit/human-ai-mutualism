@@ -1,0 +1,13 @@
+code,industry,gross_output_million,positive_inputs_million,intermediate_inputs_million,digital_input_per_output,effective_commodity_count,largest_commodity,largest_input_share,signed_adjustment_million
+334111,Electronic computer manufacturing,19035.0,6144.0,6143.0,0.032519043866561605,7.771771158454736,Legal services,0.20768229166666666,0.0
+334413,Semiconductor and related device manufacturing,64183.0,15702.0,15700.0,0.08767119019054889,7.7404377405575415,Semiconductor and related device manufacturing,0.3200229270156668,0.0
+511200,Software publishers,281109.0,105591.0,105590.0,0.18077329434489825,5.059016450421151,Software publishers,0.4146186701518122,0.0
+518200,"Data processing, hosting, and related services",175248.0,79854.0,79853.0,0.07135031498219666,28.673640353664727,"Advertising, public relations, and related services",0.07622661356976482,0.0
+541511,Custom computer programming services,152686.0,38246.0,38249.0,0.01768989953237363,7.234196006684225,Employment services,0.3449511059980129,0.0
+541512,Computer systems design services,269552.0,93829.0,93822.0,0.03637517065352882,29.301747286693658,"Architectural, engineering, and related services",0.09806136695477943,0.0
+541300,"Architectural, engineering, and related services",329208.0,120683.0,120683.0,0.01502393623484241,24.384807529203233,"Architectural, engineering, and related services",0.13382166502324272,0.0
+339112,Surgical and medical instrument manufacturing,42948.0,15487.0,15485.0,0.013085591878550807,25.133912256722915,Surgical appliance and supplies manufacturing,0.1331439271647188,0.0
+334510,Electromedical and electrotherapeutic apparatus manufacturing,33425.0,12030.0,12034.0,0.09163799551234107,21.98336007310728,Plastics packaging materials and unlaminated film and sheet manufacturing,0.10315876974231089,0.0
+621500,Medical and diagnostic laboratories,55022.0,15459.0,15463.0,0.0021445967067718367,5.82806176674343,Biological product (except diagnostic) manufacturing,0.3918105957694547,0.0
+622000,Hospitals,843933.0,360026.0,360018.0,0.008789797294334977,19.021473212003116,Other real estate,0.17372911956358708,0.0
+333242,Semiconductor machinery manufacturing,8827.0,3613.0,3615.0,0.06026962727993656,26.754735040632905,Semiconductor machinery manufacturing,0.08773872128425131,0.0

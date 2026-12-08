@@ -1,0 +1,7 @@
+{
+  "independent_checks_passed": 705,
+  "bea_max_rounding_residual_million": 13.0,
+  "financial_provenance_matches_archived_facts": true,
+  "creativity_mirror_matches_dryad_digest": true,
+  "valuation_formula_matches_scenarios": true
+}

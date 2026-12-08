@@ -1,0 +1,118 @@
+{
+  "annual_records": 56,
+  "price_observations": 1509,
+  "monthly_returns": 72,
+  "fact_records": 165,
+  "microsoft_2025_cashflow_benchmark_passed": true,
+  "compound_return_identity_passed": true,
+  "asof": "2026-12-07",
+  "observed_period_ends": "2019\u20132025",
+  "price_audit": [
+    {
+      "ticker": "AMZN",
+      "first": "2019-12-31",
+      "last": "2025-12-31",
+      "n": 1509,
+      "currency": "USD",
+      "split_events": {
+        "1654522200": {
+          "date": 1654522200,
+          "numerator": 20.0,
+          "denominator": 1.0,
+          "splitRatio": "20:1"
+        }
+      }
+    },
+    {
+      "ticker": "BSX",
+      "first": "2019-12-31",
+      "last": "2025-12-31",
+      "n": 1509,
+      "currency": "USD",
+      "split_events": {}
+    },
+    {
+      "ticker": "GOOGL",
+      "first": "2019-12-31",
+      "last": "2025-12-31",
+      "n": 1509,
+      "currency": "USD",
+      "split_events": {
+        "1658151000": {
+          "date": 1658151000,
+          "numerator": 20.0,
+          "denominator": 1.0,
+          "splitRatio": "20:1"
+        }
+      }
+    },
+    {
+      "ticker": "ISRG",
+      "first": "2019-12-31",
+      "last": "2025-12-31",
+      "n": 1509,
+      "currency": "USD",
+      "split_events": {
+        "1633440600": {
+          "date": 1633440600,
+          "numerator": 3.0,
+          "denominator": 1.0,
+          "splitRatio": "3:1"
+        }
+      }
+    },
+    {
+      "ticker": "META",
+      "first": "2019-12-31",
+      "last": "2025-12-31",
+      "n": 1509,
+      "currency": "USD",
+      "split_events": {}
+    },
+    {
+      "ticker": "MSFT",
+      "first": "2019-12-31",
+      "last": "2025-12-31",
+      "n": 1509,
+      "currency": "USD",
+      "split_events": {}
+    },
+    {
+      "ticker": "NVDA",
+      "first": "2019-12-31",
+      "last": "2025-12-31",
+      "n": 1509,
+      "currency": "USD",
+      "split_events": {
+        "1626787800": {
+          "date": 1626787800,
+          "numerator": 4.0,
+          "denominator": 1.0,
+          "splitRatio": "4:1"
+        },
+        "1718026200": {
+          "date": 1718026200,
+          "numerator": 10.0,
+          "denominator": 1.0,
+          "splitRatio": "10:1"
+        }
+      }
+    },
+    {
+      "ticker": "ROK",
+      "first": "2019-12-31",
+      "last": "2025-12-31",
+      "n": 1509,
+      "currency": "USD",
+      "split_events": {}
+    },
+    {
+      "ticker": "SPY",
+      "first": "2019-12-31",
+      "last": "2025-12-31",
+      "n": 1509,
+      "currency": "USD",
+      "split_events": {}
+    }
+  ]
+}

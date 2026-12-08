@@ -1,0 +1,38 @@
+[
+  {
+    "spec": "ITT",
+    "outcome": "Part2Tot",
+    "n": 2848,
+    "clusters": 44,
+    "rank": 35,
+    "coef_max_abs_difference": 2.4980018054066022e-15,
+    "covariance_max_abs_difference": 2.282679253950981e-15
+  },
+  {
+    "spec": "ITT",
+    "outcome": "Part3Tot",
+    "n": 2848,
+    "clusters": 44,
+    "rank": 35,
+    "coef_max_abs_difference": 2.789435349370706e-15,
+    "covariance_max_abs_difference": 5.763483223661381e-16
+  },
+  {
+    "spec": "Drop reported noncompliance",
+    "outcome": "Part2Tot",
+    "n": 2805,
+    "clusters": 44,
+    "rank": 35,
+    "coef_max_abs_difference": 2.4980018054066022e-15,
+    "covariance_max_abs_difference": 2.015965519519547e-15
+  },
+  {
+    "spec": "Drop reported noncompliance",
+    "outcome": "Part3Tot",
+    "n": 2805,
+    "clusters": 44,
+    "rank": 35,
+    "coef_max_abs_difference": 2.55351295663786e-15,
+    "covariance_max_abs_difference": 6.041716606175473e-16
+  }
+]

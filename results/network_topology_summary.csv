@@ -1,0 +1,10 @@
+topology,policy,median_critical_gain,median_auc
+Preferential attachment,Baseline,0.6086,132.56125
+Preferential attachment,Hub protection,1.10526,4.82956
+Preferential attachment,Random protection,0.65772,52.53448
+Random,Baseline,0.84515,7.1604
+Random,Hub protection,1.04747,2.54342
+Random,Random protection,0.90658,5.58406
+Small world,Baseline,0.96727,3.72936
+Small world,Hub protection,1.05108,2.04112
+Small world,Random protection,1.01613,3.27311

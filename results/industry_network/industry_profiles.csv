@@ -1,0 +1,403 @@
+code,industry,gross_output_million,positive_inputs_million,intermediate_inputs_million,digital_input_per_output,effective_commodity_count,largest_commodity,largest_input_share,signed_adjustment_million
+1111A0,Oilseed farming,38216.0,20545.0,20547.0,5.233410090014654e-05,2.737834615968056,Oilseed farming,0.5918715015818934,0.0
+1111B0,Grain farming,67413.0,48076.0,48075.0,0.0022399240502573685,7.731804530203064,Grain farming,0.24548631333721607,0.0
+111200,Vegetable and melon farming,18806.0,10654.0,10655.0,0.004838881208125066,9.243663675343555,Support activities for agriculture and forestry,0.21775858832363432,0.0
+111300,Fruit and tree nut farming,29958.0,11719.0,11723.0,0.0028039254956939716,7.071677848796377,Support activities for agriculture and forestry,0.3121426742896152,0.0
+111400,"Greenhouse, nursery, and floriculture production",19868.0,9656.0,9635.0,0.002063619891282464,5.503550573597785,"Greenhouse, nursery, and floriculture production",0.3732394366197183,-18.0
+111900,Other crop farming,27160.0,17498.0,17494.0,0.004491899852724595,12.07502193916852,Support activities for agriculture and forestry,0.18110641216138987,0.0
+112120,Dairy cattle and milk production,38538.0,28922.0,28922.0,0.0009081945093154808,9.168137242533957,Other animal food manufacturing,0.2767097711084987,0.0
+1121A0,"Beef cattle ranching and farming, including feedlots and dual-purpose ranching and farming",88052.0,60751.0,60750.0,0.00024985235996910916,2.6095163979650557,"Beef cattle ranching and farming, including feedlots and dual-purpose ranching and farming",0.5930766571743675,0.0
+112300,Poultry and egg production,44568.0,38756.0,38756.0,0.001099443546939508,3.399177443106304,Other animal food manufacturing,0.46663742388275364,0.0
+112A00,"Animal production, except cattle and poultry and eggs",33065.0,10239.0,10239.0,0.0006351126568879481,6.511615546741347,"Animal production, except cattle and poultry and eggs",0.28918839730442425,0.0
+113000,Forestry and logging,18766.0,8134.0,8139.0,0.00015986358307577532,2.0646243259353776,Forestry and logging,0.5928202606343742,0.0
+114000,"Fishing, hunting and trapping",8480.0,2042.0,2043.0,0.0003537735849056604,9.40623237641496,"Insurance carriers, except direct life",0.2179236043095005,0.0
+115000,Support activities for agriculture and forestry,25650.0,5092.0,5093.0,0.0010916179337231969,7.29675901145431,Fertilizer manufacturing,0.3067556952081697,0.0
+211000,Oil and gas extraction,245652.0,92883.0,92883.0,0.01030726393434615,9.742538474719268,Oil and gas extraction,0.23407943326550606,0.0
+212100,Coal mining,35823.0,17702.0,17700.0,0.0005862155598358596,14.818598144161664,Coal mining,0.1789063382668625,0.0
+212230,"Copper, nickel, lead, and zinc mining",13355.0,6542.0,6540.0,0.03848745788094347,6.0502211556186865,"Iron, gold, silver, and other metal ore mining",0.3670131458269642,0.0
+2122A0,"Iron, gold, silver, and other metal ore mining",15624.0,9136.0,9136.0,0.0015360983102918587,11.047854426395459,"Iron, gold, silver, and other metal ore mining",0.21935201401050788,0.0
+212310,Stone mining and quarrying,16462.0,7493.0,7490.0,0.0007896974851172397,15.887870415987637,Management of companies and enterprises,0.15294274656345924,0.0
+2123A0,Other nonmetallic mineral mining and quarrying,18208.0,8718.0,8720.0,0.0007688927943760984,19.787977486491425,Management of companies and enterprises,0.12456985547143841,0.0
+213111,Drilling oil and gas wells,26962.0,13874.0,13877.0,0.002039908018692975,17.592631358057552,Management of companies and enterprises,0.1441545336600836,0.0
+21311A,Other support activities for mining,79752.0,39129.0,39126.0,0.0017679807402949143,20.9139974812426,Other financial investment activities,0.1430141327404227,0.0
+221100,"Electric power generation, transmission, and distribution",365849.0,130972.0,130971.0,0.016922282143725962,19.52131692080093,Petroleum refineries,0.11642946584002688,0.0
+221200,Natural gas distribution,64126.0,24038.0,24038.0,0.015625487321835135,11.610821983072418,Oil and gas extraction,0.21170646476412347,0.0
+221300,"Water, sewage and other systems",14813.0,5396.0,5398.0,0.006413285627489367,13.328140649231992,Used and secondhand goods,0.196997776130467,0.0
+233210,Health care structures,45025.0,15716.0,15711.0,0.005974458634092171,30.781215074121377,Plate work and fabricated structural product manufacturing,0.08449987274115552,0.0
+233262,Educational and vocational structures,94786.0,41236.0,41235.0,0.006013546304306543,29.630676582175823,Cut stone and stone product manufacturing,0.072388204481521,0.0
+230301,Nonresidential maintenance and repair,200524.0,98979.0,98982.0,0.006812152161337297,37.09643134050677,Other plastics product manufacturing,0.0639428565655341,0.0
+230302,Residential maintenance and repair,80273.0,36120.0,36118.0,0.004808590684289861,35.36773263521074,Ready-mix concrete manufacturing,0.0647563676633444,0.0
+2332A0,Office and commercial structures,160242.0,79020.0,79023.0,0.0037006527626964212,32.42658589351375,Ornamental and architectural metal products manufacturing,0.09392558845861806,0.0
+233412,Multifamily residential structures,75093.0,34126.0,34123.0,0.0042480657318258695,20.956878403290492,Ready-mix concrete manufacturing,0.16380472367110122,0.0
+2334A0,Other residential structures,250167.0,141914.0,141915.0,0.004980672910495788,35.367409937117344,Ready-mix concrete manufacturing,0.09560015220485646,0.0
+233230,Manufacturing structures,63523.0,27221.0,27220.0,0.007288698581616107,22.156633112494465,Other general purpose machinery manufacturing,0.11303772822453254,0.0
+2332D0,Other nonresidential structures,114163.0,48239.0,48243.0,0.0043096274624878465,31.71961348708592,Lighting fixture manufacturing,0.07174692676050498,0.0
+233240,Power and communication structures,102085.0,32648.0,32647.0,0.0041827888524269,20.214312866307793,Plate work and fabricated structural product manufacturing,0.1403761333006616,0.0
+233411,Single-family residential structures,254640.0,118743.0,118749.0,0.004241281809613572,38.65505957481879,Ready-mix concrete manufacturing,0.06178890545126871,0.0
+2332C0,Transportation structures and highways and streets,135588.0,63783.0,63781.0,0.005745346195828539,23.220497297512278,Plate work and fabricated structural product manufacturing,0.12658545380430522,0.0
+321100,Sawmills and wood preservation,32968.0,23708.0,23712.0,0.016500849308420287,3.4346836788276724,Forestry and logging,0.46355660536527754,0.0
+321200,"Veneer, plywood, and engineered wood product manufacturing",24547.0,15791.0,15793.0,0.01507312502546136,8.357437217335441,"Veneer, plywood, and engineered wood product manufacturing",0.22221518586536634,0.0
+321910,Millwork,25614.0,16379.0,16379.0,0.01276645584446006,6.892805973567625,Sawmills and wood preservation,0.33060626411868854,0.0
+3219A0,All other wood product manufacturing,25206.0,16884.0,16883.0,0.017654526699992065,9.003822754955824,Sawmills and wood preservation,0.3117152333570244,0.0
+327100,Clay product and refractory manufacturing,8137.0,4130.0,4131.0,0.007496620376059972,10.920106122260835,Other nonmetallic mineral mining and quarrying,0.20823244552058112,0.0
+327200,Glass and glass product manufacturing,26370.0,14407.0,14406.0,0.012969283276450512,13.284653767461652,Glass and glass product manufacturing,0.21225793017283265,0.0
+327310,Cement manufacturing,8355.0,3793.0,3796.0,0.008138839018551764,13.667955542339566,"Electric power generation, transmission, and distribution",0.18534141840232007,0.0
+327320,Ready-mix concrete manufacturing,31668.0,20221.0,20217.0,0.020588606795503346,5.440701619775272,Cement manufacturing,0.3416250432718461,0.0
+327330,"Concrete pipe, brick, and block manufacturing",6424.0,3162.0,3164.0,0.007160647571606476,11.845474707839294,Cement manufacturing,0.18374446552814674,0.0
+327390,Other concrete product manufacturing,12537.0,6444.0,6440.0,0.014596793491265855,21.237263309493805,Steel product manufacturing from purchased steel,0.13252638112973308,0.0
+327400,Lime and gypsum product manufacturing,8110.0,4080.0,4076.0,0.004315659679408139,12.915058723855898,Wet corn milling,0.14950980392156862,0.0
+327910,Abrasive product manufacturing,4835.0,1672.0,1679.0,0.006618407445708376,15.995239621000593,Abrasive product manufacturing,0.1901913875598086,0.0
+327991,Cut stone and stone product manufacturing,5026.0,2794.0,2790.0,0.010943095901313172,12.733268740804537,Stone mining and quarrying,0.22476735862562633,0.0
+327992,Ground or treated mineral and earth manufacturing,4361.0,2345.0,2352.0,0.02293052052281587,11.767881256005362,Ground or treated mineral and earth manufacturing,0.18635394456289978,0.0
+327993,Mineral wool manufacturing,6293.0,3093.0,3091.0,0.018115366279993644,16.529590036612824,Glass and glass product manufacturing,0.1930164888457808,0.0
+327999,Miscellaneous nonmetallic mineral products,5067.0,2693.0,2691.0,0.013617525162818235,8.35103664680312,Cement manufacturing,0.2907538061641292,0.0
+331110,Iron and steel mills and ferroalloy manufacturing,88108.0,66947.0,66944.0,0.007184364643392201,4.286212405741681,Scrap,0.4553602103156228,0.0
+331200,Steel product manufacturing from purchased steel,22941.0,16165.0,16165.0,0.01011289830434593,3.066981493256154,Iron and steel mills and ferroalloy manufacturing,0.5562635323229199,0.0
+331314,Secondary smelting and alloying of aluminum,5889.0,5100.0,5098.0,0.011886568177958905,2.5025506581294508,Scrap,0.6092156862745098,0.0
+331313,Alumina refining and primary aluminum production,2796.0,2115.0,2119.0,0.003218884120171674,5.058692812674933,Alumina refining and primary aluminum production,0.3796690307328605,0.0
+33131B,Aluminum product manufacturing from purchased aluminum,26934.0,20423.0,20420.0,0.012066533006608747,3.726384082976199,Alumina refining and primary aluminum production,0.46809969152426184,0.0
+331410,Nonferrous metal (except aluminum) smelting and refining,10252.0,7190.0,7187.0,0.02467811158798283,2.741626007636827,Nonferrous metal (except aluminum) smelting and refining,0.5942976356050069,0.0
+331420,"Copper rolling, drawing, extruding and alloying",21923.0,17999.0,17999.0,0.00656844409980386,2.968361266105344,Nonferrous metal (except aluminum) smelting and refining,0.44896938718817714,0.0
+331490,"Nonferrous metal (except copper and aluminum) rolling, drawing, extruding and alloying",14050.0,9536.0,9534.0,0.006263345195729538,4.723416809959018,Nonferrous metal (except aluminum) smelting and refining,0.39848993288590606,0.0
+331510,Ferrous metal foundries,17089.0,10059.0,10059.0,0.008016852946339751,5.7713219996560605,Scrap,0.3872154289690824,0.0
+331520,Nonferrous metal foundries,12768.0,7585.0,7582.0,0.01550751879699248,17.825548448264378,Alumina refining and primary aluminum production,0.17653263019116677,0.0
+332114,Custom roll forming,6790.0,4915.0,4914.0,0.022680412371134016,4.266584233478199,Iron and steel mills and ferroalloy manufacturing,0.46531027466937946,0.0
+33211A,"All other forging, stamping, and sintering",12960.0,8432.0,8434.0,0.012499999999999999,7.874459852546501,Iron and steel mills and ferroalloy manufacturing,0.24715370018975333,0.0
+332119,"Metal crown, closure, and other metal stamping (except automotive)",11231.0,6628.0,6626.0,0.016383225002225985,5.354655230500474,Iron and steel mills and ferroalloy manufacturing,0.4191309595654798,0.0
+332200,Cutlery and handtool manufacturing,9451.0,5055.0,5053.0,0.023172151095122207,13.105775449505657,Iron and steel mills and ferroalloy manufacturing,0.25084075173095943,0.0
+332310,Plate work and fabricated structural product manufacturing,46725.0,30720.0,30718.0,0.014703049759229536,4.635185271083945,Iron and steel mills and ferroalloy manufacturing,0.45384114583333335,0.0
+332320,Ornamental and architectural metal products manufacturing,43479.0,25608.0,25612.0,0.022976609397640242,7.353035191451373,Iron and steel mills and ferroalloy manufacturing,0.3408309903155264,0.0
+332410,Power boiler and heat exchanger manufacturing,7144.0,4183.0,4184.0,0.02715565509518477,17.778477842297516,Iron and steel mills and ferroalloy manufacturing,0.18981592158737748,0.0
+332420,Metal tank (heavy gauge) manufacturing,8392.0,4758.0,4757.0,0.016563393708293614,6.814353672940846,Iron and steel mills and ferroalloy manufacturing,0.358974358974359,0.0
+332430,"Metal can, box, and other metal container (light gauge) manufacturing",17955.0,11789.0,11788.0,0.011417432470064048,4.250123997162722,Aluminum product manufacturing from purchased aluminum,0.33972347103231826,0.0
+332500,Hardware manufacturing,8650.0,5666.0,5665.0,0.03502890173410404,16.698129184472567,Iron and steel mills and ferroalloy manufacturing,0.1674902929756442,0.0
+332600,Spring and wire product manufacturing,9202.0,5402.0,5403.0,0.011845251032384263,7.614104575204328,Steel product manufacturing from purchased steel,0.31895594224361346,0.0
+332710,Machine shops,37941.0,18504.0,18507.0,0.02793811444084236,28.630679321990815,Iron and steel mills and ferroalloy manufacturing,0.12570255079982706,0.0
+332720,"Turned product and screw, nut, and bolt manufacturing",29569.0,17623.0,17627.0,0.021610470425107376,16.869605504952432,Iron and steel mills and ferroalloy manufacturing,0.16109629461499178,0.0
+332800,"Coating, engraving, heat treating and allied activities",25930.0,13457.0,13458.0,0.030890860007713072,27.185466794749562,Industrial process variable instruments manufacturing,0.09021327190309876,0.0
+332913,Plumbing fixture fitting and trim manufacturing,4851.0,3111.0,3112.0,0.012987012987012988,11.141295676588513,"Copper rolling, drawing, extruding and alloying",0.21600771456123433,0.0
+33291A,Valve and fittings other than plumbing,26070.0,14311.0,14318.0,0.02508630609896433,18.624413351323177,Valve and fittings other than plumbing,0.15792048074907414,0.0
+332991,Ball and roller bearing manufacturing,6198.0,3134.0,3137.0,0.01726363343013875,5.095665292874958,Ball and roller bearing manufacturing,0.4231014677728143,0.0
+332996,Fabricated pipe and pipe fitting manufacturing,6195.0,3163.0,3159.0,0.01420500403551251,5.603573110875994,Iron and steel mills and ferroalloy manufacturing,0.3850774581093898,0.0
+33299A,"Ammunition, arms, ordnance, and accessories manufacturing",13043.0,6785.0,6781.0,0.03373457026757647,17.676903523575294,"Ammunition, arms, ordnance, and accessories manufacturing",0.18481945467943994,0.0
+332999,Other fabricated metal manufacturing,13875.0,8249.0,8254.0,0.014990990990990992,9.912212548972192,Iron and steel mills and ferroalloy manufacturing,0.25178809552673054,0.0
+333111,Farm machinery and equipment manufacturing,25067.0,15334.0,15334.0,0.018310926716400052,14.220171281987767,Iron and steel mills and ferroalloy manufacturing,0.20059997391417764,0.0
+333112,Lawn and garden equipment manufacturing,7948.0,5180.0,5180.0,0.01937594363361852,15.545371856297832,Motor vehicle gasoline engine and engine parts manufacturing,0.1776061776061776,0.0
+333120,Construction machinery manufacturing,32486.0,20083.0,20080.0,0.015729852859693406,15.27281819162576,Iron and steel mills and ferroalloy manufacturing,0.17970422745605735,0.0
+333130,Mining and oil and gas field machinery manufacturing,17586.0,11433.0,11428.0,0.029967019219833958,20.709380571409017,Iron and steel mills and ferroalloy manufacturing,0.15603953468031137,0.0
+333242,Semiconductor machinery manufacturing,8827.0,3613.0,3615.0,0.06026962727993656,26.754735040632905,Semiconductor machinery manufacturing,0.08773872128425131,0.0
+33329A,Other industrial machinery manufacturing,31444.0,19594.0,19590.0,0.04376033583513547,30.820096774783973,Management of companies and enterprises,0.11018679187506379,0.0
+333314,Optical instrument and lens manufacturing,4912.0,2694.0,2692.0,0.05394951140065147,11.714026547529894,Optical instrument and lens manufacturing,0.2457312546399406,0.0
+333316,Photographic and photocopying equipment manufacturing,1645.0,870.0,872.0,0.07598784194528876,11.991064921897278,Management of companies and enterprises,0.16091954022988506,0.0
+333318,Other commercial and service industry machinery manufacturing,19850.0,11848.0,11856.0,0.06599496221662468,29.447189140702807,Ornamental and architectural metal products manufacturing,0.09047940580688724,0.0
+333414,Heating equipment (except warm air furnaces) manufacturing,4453.0,2568.0,2574.0,0.0204356613518976,12.151285216782444,Iron and steel mills and ferroalloy manufacturing,0.22429906542056074,0.0
+333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",33255.0,20288.0,20287.0,0.012419185084949632,12.877545244568676,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",0.2243197949526814,0.0
+333413,Industrial and commercial fan and blower and air purification equipment manufacturing,6028.0,3491.0,3497.0,0.0179163901791639,16.723244290573874,Iron and steel mills and ferroalloy manufacturing,0.1363506158693784,0.0
+333511,Industrial mold manufacturing,6595.0,3576.0,3574.0,0.022289613343442004,19.602991087442398,Management of companies and enterprises,0.13171140939597314,0.0
+333514,"Special tool, die, jig, and fixture manufacturing",9465.0,4526.0,4526.0,0.04374009508716324,18.265361514537624,Management of companies and enterprises,0.12505523641184269,0.0
+333517,Machine tool manufacturing,7891.0,4480.0,4484.0,0.03991889494360664,22.490715900966624,Iron and steel mills and ferroalloy manufacturing,0.1109375,0.0
+33351B,"Cutting and machine tool accessory, rolling mill, and other metalworking machinery manufacturing",8983.0,5364.0,5365.0,0.03695869976622509,16.68655656930497,Management of companies and enterprises,0.15231170768083518,0.0
+333611,Turbine and turbine generator set units manufacturing,12997.0,7483.0,7484.0,0.02185119642994537,17.83914965088077,Turbine and turbine generator set units manufacturing,0.18909528264065215,0.0
+333612,"Speed changer, industrial high-speed drive, and gear manufacturing",3175.0,1863.0,1864.0,0.010078740157480314,3.209541229767956,Mechanical power transmission equipment manufacturing,0.5485775630703167,0.0
+333613,Mechanical power transmission equipment manufacturing,4976.0,2765.0,2768.0,0.017684887459807074,10.408591566361837,Mechanical power transmission equipment manufacturing,0.24773960216998192,0.0
+333618,Other engine equipment manufacturing,25654.0,19556.0,19556.0,0.02202385592889998,23.60458165867559,Other engine equipment manufacturing,0.10584986704847617,0.0
+333912,Air and gas compressor manufacturing,9160.0,5983.0,5992.0,0.020305676855895197,13.08811260453751,Other engine equipment manufacturing,0.18051144910579978,0.0
+333914,"Measuring, dispensing, and other pumping equipment manufacturing",17513.0,10431.0,10431.0,0.028493119397019356,20.15411543584579,Motor and generator manufacturing,0.12750455373406194,0.0
+333920,Material handling equipment manufacturing,30348.0,18846.0,18849.0,0.027547120073810463,11.383176171884264,Iron and steel mills and ferroalloy manufacturing,0.2601082457815982,0.0
+333991,Power-driven handtool manufacturing,3355.0,1903.0,1905.0,0.010432190760059612,22.005949017105706,Iron and steel mills and ferroalloy manufacturing,0.09879138202837624,0.0
+333993,Packaging machinery manufacturing,7006.0,4194.0,4193.0,0.012560662289466172,4.9831171104915075,Packaging machinery manufacturing,0.42823080591320933,0.0
+333994,Industrial process furnace and oven manufacturing,2653.0,1600.0,1599.0,0.018092725216735772,7.254919742450349,Industrial process furnace and oven manufacturing,0.333125,0.0
+33399A,Other general purpose machinery manufacturing,23115.0,13678.0,13678.0,0.01972744970798183,18.22403814383502,Iron and steel mills and ferroalloy manufacturing,0.15133791489983917,0.0
+33399B,Fluid power process machinery,11651.0,7347.0,7350.0,0.04531799845506823,11.551513500453579,Fluid power process machinery,0.25425343677691575,0.0
+334111,Electronic computer manufacturing,19035.0,6144.0,6143.0,0.032519043866561605,7.771771158454736,Legal services,0.20768229166666666,0.0
+334112,Computer storage device manufacturing,5298.0,1576.0,1576.0,0.15666289165722916,9.56151643004527,Computer storage device manufacturing,0.1998730964467005,0.0
+334118,Computer terminals and other computer peripheral equipment manufacturing,8751.0,3041.0,3045.0,0.19712032910524513,8.06463880979685,Computer terminals and other computer peripheral equipment manufacturing,0.27063465965143046,0.0
+334210,Telephone apparatus manufacturing,7908.0,2767.0,2771.0,0.021750126454223567,4.579155818795242,Broadcast and wireless communications equipment,0.44741597397903865,0.0
+334220,Broadcast and wireless communications equipment,29741.0,8914.0,8916.0,0.07205541172119297,12.182588118988578,Broadcast and wireless communications equipment,0.22986313663899485,0.0
+334290,Other communications equipment manufacturing,5448.0,1700.0,1699.0,0.03854625550660794,14.590801231887715,Other communications equipment manufacturing,0.18058823529411766,0.0
+334413,Semiconductor and related device manufacturing,64183.0,15702.0,15700.0,0.08767119019054889,7.7404377405575415,Semiconductor and related device manufacturing,0.3200229270156668,0.0
+334418,Printed circuit assembly (electronic assembly) manufacturing,20012.0,6136.0,6136.0,0.18209074555266838,7.480146779804464,Printed circuit assembly (electronic assembly) manufacturing,0.2931877444589309,0.0
+33441A,Other electronic component manufacturing,30058.0,9005.0,9007.0,0.08563444008250715,16.341504284479527,Other electronic component manufacturing,0.18989450305385897,0.0
+334510,Electromedical and electrotherapeutic apparatus manufacturing,33425.0,12030.0,12034.0,0.09163799551234107,21.98336007310728,Plastics packaging materials and unlaminated film and sheet manufacturing,0.10315876974231089,0.0
+334511,"Search, detection, and navigation instruments manufacturing",53861.0,14446.0,14446.0,0.06264272850485508,16.025478037652025,Broadcast and wireless communications equipment,0.16281323549771562,0.0
+334512,Automatic environmental control manufacturing,3195.0,820.0,823.0,0.09859154929577464,11.987876626849706,Ornamental and architectural metal products manufacturing,0.14878048780487804,0.0
+334513,Industrial process variable instruments manufacturing,11471.0,2793.0,2796.0,0.032952663237729926,20.901532344280437,Industrial process variable instruments manufacturing,0.11170784103114931,0.0
+334514,Totalizing fluid meter and counting device manufacturing,5904.0,2704.0,2709.0,0.07079945799457993,14.139054227048932,Industrial process variable instruments manufacturing,0.1900887573964497,0.0
+334515,Electricity and signal testing instruments manufacturing,12042.0,3900.0,3903.0,0.049327354260089676,12.791294182946622,Electricity and signal testing instruments manufacturing,0.22076923076923077,0.0
+334516,Analytical laboratory instrument manufacturing,15890.0,4730.0,4730.0,0.05361862806796728,21.887222532014597,Broadcast and wireless communications equipment,0.12198731501057082,0.0
+334517,Irradiation apparatus manufacturing,9526.0,3162.0,3164.0,0.07022884736510603,12.726014250547951,"Turned product and screw, nut, and bolt manufacturing",0.1739405439595193,0.0
+33451A,"Watch, clock, and other measuring and controlling device manufacturing",13200.0,4387.0,4393.0,0.055,17.641568272295366,Broadcast and wireless communications equipment,0.1506724413038523,0.0
+334300,Audio and video equipment manufacturing,3111.0,1081.0,1090.0,0.03150112504018,9.970742071178082,Audio and video equipment manufacturing,0.19888991674375578,0.0
+334610,Manufacturing and reproducing magnetic and optical media,1867.0,476.0,482.0,0.0032137118371719335,4.239185750636132,Management of companies and enterprises,0.35294117647058826,0.0
+335110,Electric lamp bulb and part manufacturing,1500.0,632.0,636.0,0.006666666666666666,4.381282495667245,Electric lamp bulb and part manufacturing,0.44145569620253167,0.0
+335120,Lighting fixture manufacturing,11951.0,6312.0,6317.0,0.01330432599782445,23.600371053557527,Aluminum product manufacturing from purchased aluminum,0.11628643852978454,0.0
+335210,Small electrical appliance manufacturing,3595.0,1671.0,1671.0,0.013351877607788595,15.929538414143659,Motor and generator manufacturing,0.19509275882704968,0.0
+335220,Major household appliance manufacturing,19044.0,9823.0,9828.0,0.005881117412308339,17.507325886698734,Iron and steel mills and ferroalloy manufacturing,0.1255217347042655,0.0
+335311,"Power, distribution, and specialty transformer manufacturing",5345.0,2409.0,2408.0,0.009728718428437791,9.096807415036045,"Copper rolling, drawing, extruding and alloying",0.2602739726027397,0.0
+335312,Motor and generator manufacturing,10290.0,6345.0,6343.0,0.015354713313896989,6.129269982612,Motor and generator manufacturing,0.3432624113475177,0.0
+335313,Switchgear and switchboard apparatus manufacturing,12093.0,6640.0,6644.0,0.013230794674605145,17.85562127110174,Nonferrous metal (except aluminum) smelting and refining,0.1299698795180723,0.0
+335314,Relay and industrial control manufacturing,10666.0,5511.0,5520.0,0.029158072379523718,8.698466210842234,Relay and industrial control manufacturing,0.2979495554345854,0.0
+335911,Storage battery manufacturing,7502.0,4853.0,4853.0,0.011463609704078911,4.500400613388493,Nonferrous metal (except aluminum) smelting and refining,0.45621265196785493,0.0
+335912,Primary battery manufacturing,2423.0,630.0,634.0,0.002888980602558811,13.718374118622977,"Nonferrous metal (except copper and aluminum) rolling, drawing, extruding and alloying",0.1634920634920635,0.0
+335920,Communication and energy wire and cable manufacturing,11411.0,7505.0,7503.0,0.006309701165542021,5.319860169674422,"Copper rolling, drawing, extruding and alloying",0.3788141239173884,0.0
+335930,Wiring device manufacturing,14313.0,6465.0,6470.0,0.032557814574163346,22.636591401326147,Nonferrous metal foundries,0.10255220417633411,0.0
+335991,Carbon and graphite product manufacturing,3439.0,1563.0,1564.0,0.014248328002326258,6.792836705696546,Other petroleum and coal products manufacturing,0.291106845809341,0.0
+335999,All other miscellaneous electrical equipment and component manufacturing,10835.0,6232.0,6237.0,0.18486386709736963,17.044748922574588,Other electronic component manufacturing,0.15019255455712452,0.0
+336111,Automobile manufacturing,40000.0,28048.0,28051.0,0.0062499999999999995,11.953297842627267,Motor vehicle seating and interior trim manufacturing,0.1651098117512835,0.0
+336112,Light truck and utility vehicle manufacturing,212846.0,157111.0,157114.0,0.010026028208188079,10.922478874908101,Motor vehicle metal stamping,0.1933982980185983,0.0
+336120,Heavy duty truck manufacturing,26192.0,20595.0,20600.0,0.006261453879047037,10.590701474816404,Motor vehicle seating and interior trim manufacturing,0.17378004369992717,0.0
+336211,Motor vehicle body manufacturing,14892.0,10775.0,10773.0,0.014302981466559226,28.98678499336503,Iron and steel mills and ferroalloy manufacturing,0.08361948955916473,0.0
+336212,Truck trailer manufacturing,11042.0,8164.0,8164.0,0.004890418402463322,9.170771925073945,Other motor vehicle parts manufacturing,0.2586967172954434,0.0
+336213,Motor home manufacturing,5565.0,4194.0,4197.0,0.0010781671159029648,1.1368950836769511,Automotive equipment rental and leasing,0.9377682403433476,0.0
+336214,Travel trailer and camper manufacturing,17704.0,11635.0,11640.0,0.014064618165386353,8.600839084402544,Other motor vehicle parts manufacturing,0.2623119896862914,0.0
+336310,Motor vehicle gasoline engine and engine parts manufacturing,39889.0,31086.0,31083.0,0.018902454310712222,11.925525703205253,Other engine equipment manufacturing,0.22260824808595508,0.0
+336320,Motor vehicle electrical and electronic equipment manufacturing,24026.0,17682.0,17682.0,0.1593690168983601,13.55031787562263,Motor vehicle electrical and electronic equipment manufacturing,0.1873656826150888,0.0
+336350,Motor vehicle transmission and power train parts manufacturing,41967.0,29479.0,29474.0,0.049133843257797793,16.36055186257724,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",0.16574510668611553,0.0
+336360,Motor vehicle seating and interior trim manufacturing,31795.0,23691.0,23691.0,0.00981286365780783,6.1449965716395845,Motor vehicle seating and interior trim manufacturing,0.38373221898611287,0.0
+336370,Motor vehicle metal stamping,37909.0,26736.0,26731.0,0.009707457332031972,3.910154510613223,Iron and steel mills and ferroalloy manufacturing,0.49573608617594256,0.0
+336390,Other motor vehicle parts manufacturing,65677.0,47760.0,47759.0,0.01863666123604915,13.95083087474007,Other motor vehicle parts manufacturing,0.2335217755443886,0.0
+3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",27452.0,21086.0,21086.0,0.03260236048375346,24.839766250453923,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",0.09902304846817794,0.0
+336411,Aircraft manufacturing,149569.0,75147.0,75146.0,0.03015999304668748,10.030485288494031,Other aircraft parts and auxiliary equipment manufacturing,0.24188590362888737,0.0
+336412,Aircraft engine and engine parts manufacturing,46666.0,28298.0,28302.0,0.028543264903784338,3.7457738677235572,Aircraft engine and engine parts manufacturing,0.5045939642377553,0.0
+336413,Other aircraft parts and auxiliary equipment manufacturing,37139.0,19623.0,19624.0,0.020140553057432887,5.503856730595964,Other aircraft parts and auxiliary equipment manufacturing,0.4125770779187688,0.0
+336414,Guided missile and space vehicle manufacturing,19803.0,9722.0,9725.0,0.023077311518456798,9.55535817042995,Propulsion units and parts for space vehicles and guided missiles,0.26013166015223205,0.0
+33641A,Propulsion units and parts for space vehicles and guided missiles,9506.0,7026.0,7025.0,0.006206606353881758,3.885238593702039,Propulsion units and parts for space vehicles and guided missiles,0.4987190435525192,0.0
+336500,Railroad rolling stock manufacturing,12800.0,9664.0,9665.0,0.011875000000000002,7.689528864438607,Railroad rolling stock manufacturing,0.31829470198675497,0.0
+336611,Ship building and repairing,25522.0,13300.0,13298.0,0.018180393386098267,21.445605220948295,"Search, detection, and navigation instruments manufacturing",0.16112781954887218,0.0
+336612,Boat building,10467.0,7734.0,7735.0,0.019489825164803666,14.98126951718113,Motor vehicle gasoline engine and engine parts manufacturing,0.19795707266614948,0.0
+336991,"Motorcycle, bicycle, and parts manufacturing",7579.0,3872.0,3869.0,0.006597176408497163,3.469749245756193,"Motorcycle, bicycle, and parts manufacturing",0.518595041322314,0.0
+336992,"Military armored vehicle, tank, and tank component manufacturing",7647.0,4257.0,4256.0,0.0011769321302471556,6.987986033320286,Alumina refining and primary aluminum production,0.29363401456424715,0.0
+336999,All other transportation equipment manufacturing,8768.0,6010.0,6010.0,0.006843065693430656,10.103281431551578,Motor vehicle gasoline engine and engine parts manufacturing,0.17221297836938437,0.0
+337110,Wood kitchen cabinet and countertop manufacturing,15060.0,8329.0,8330.0,0.027158034528552453,14.912786769515783,"Veneer, plywood, and engineered wood product manufacturing",0.17036859166766719,0.0
+337121,Upholstered household furniture manufacturing,12304.0,8099.0,8098.0,0.015035760728218465,15.400733012689198,"Showcase, partition, shelving, and locker manufacturing",0.17458945548833188,0.0
+337122,Nonupholstered wood household furniture manufacturing,4086.0,2476.0,2477.0,0.01125795398923152,11.71410337250406,Nonupholstered wood household furniture manufacturing,0.21809369951534732,0.0
+337127,Institutional furniture manufacturing,4910.0,2993.0,2992.0,0.03706720977596741,32.71665443177128,"Veneer, plywood, and engineered wood product manufacturing",0.0701637153357835,0.0
+33712N,Other household nonupholstered furniture,3377.0,2398.0,2402.0,0.05063665975718094,28.967538486338356,Aluminum product manufacturing from purchased aluminum,0.08507089241034195,0.0
+337215,"Showcase, partition, shelving, and locker manufacturing",7293.0,4275.0,4272.0,0.02577814342520225,22.888505791752404,Iron and steel mills and ferroalloy manufacturing,0.14783625730994152,0.0
+33721A,Office furniture and custom architectural woodwork and millwork manufacturing,19020.0,11908.0,11911.0,0.02649842271293375,26.793194626413776,"Veneer, plywood, and engineered wood product manufacturing",0.1047195162915687,0.0
+337900,Other furniture related product manufacturing,10189.0,6898.0,6904.0,0.013642163117087054,10.71280067722733,Urethane and other foam product (except polystyrene) manufacturing,0.22789214265004348,0.0
+339112,Surgical and medical instrument manufacturing,42948.0,15487.0,15485.0,0.013085591878550807,25.133912256722915,Surgical appliance and supplies manufacturing,0.1331439271647188,0.0
+339113,Surgical appliance and supplies manufacturing,35082.0,14541.0,14540.0,0.013482697679721795,28.97549150533251,Surgical appliance and supplies manufacturing,0.13465373770717282,0.0
+339114,Dental equipment and supplies manufacturing,4760.0,2264.0,2267.0,0.051470588235294115,21.578607032197226,Nonferrous metal (except aluminum) smelting and refining,0.1439929328621908,0.0
+339115,Ophthalmic goods manufacturing,6467.0,2465.0,2465.0,0.006958404205968764,7.830318033678399,Other plastics product manufacturing,0.2746450304259635,0.0
+339116,Dental laboratories,5671.0,2549.0,2552.0,0.011285487568330102,10.81650859923455,Dental equipment and supplies manufacturing,0.22126324048646528,0.0
+339910,Jewelry and silverware manufacturing,7951.0,5036.0,5033.0,0.009810086781536914,3.13236918271821,Jewelry and silverware manufacturing,0.545869737887212,0.0
+339920,Sporting and athletic goods manufacturing,10286.0,5501.0,5504.0,0.02090219716118997,28.28117719076079,Sporting and athletic goods manufacturing,0.10416287947645883,0.0
+339930,"Doll, toy, and game manufacturing",2016.0,713.0,713.0,0.016369047619047616,9.01827180642529,Textile and fabric finishing and fabric coating mills,0.2720897615708275,0.0
+339940,Office supplies (except paper) manufacturing,2851.0,1894.0,1893.0,0.018940722553490004,12.63369279641617,Office supplies (except paper) manufacturing,0.1816261879619852,0.0
+339950,Sign manufacturing,13727.0,7794.0,7790.0,0.04982880454578568,23.785083000126864,Other plastics product manufacturing,0.12227354375160379,0.0
+339990,All other miscellaneous manufacturing,26862.0,13997.0,13999.0,0.019507110416201325,30.30469569935867,All other miscellaneous manufacturing,0.09237693791526756,0.0
+311111,Dog and cat food manufacturing,23248.0,16961.0,16958.0,0.0027529249827942187,10.264512667297337,"Animal (except poultry) slaughtering, rendering, and processing",0.18283120099050765,0.0
+311119,Other animal food manufacturing,31524.0,26926.0,26923.0,0.0016495368608044664,5.056347732693568,Grain farming,0.38223278615464606,0.0
+311210,Flour milling and malt manufacturing,16381.0,12910.0,12912.0,0.0022587143642024297,1.6236021903867748,Grain farming,0.7810224632068165,0.0
+311221,Wet corn milling,9737.0,7501.0,7503.0,0.002464824894731437,2.303833617560842,Grain farming,0.6364484735368617,0.0
+311225,Fats and oils refining and blending,9471.0,8057.0,8064.0,0.0005279273571956499,1.701713038988307,Soybean and other oilseed processing,0.7572297381159241,0.0
+311224,Soybean and other oilseed processing,32660.0,29301.0,29303.0,0.0006736068585425597,1.4220114177657477,Oilseed farming,0.8313709429712296,0.0
+311230,Breakfast cereal manufacturing,10140.0,7146.0,7148.0,0.001282051282051282,3.7353043583084538,Soybean and other oilseed processing,0.4966414777497901,0.0
+311300,Sugar and confectionery product manufacturing,37006.0,27222.0,27224.0,0.002918445657460952,8.652358914856826,Sugar and confectionery product manufacturing,0.29924325912864597,0.0
+311410,Frozen food manufacturing,32474.0,23188.0,23190.0,0.0020016012810248197,12.30925825458972,Grain farming,0.1800069001207521,0.0
+311420,"Fruit and vegetable canning, pickling, and drying",33515.0,25515.0,25513.0,0.0033716246456810383,10.655631308066003,"Fruit and vegetable canning, pickling, and drying",0.22112482853223595,0.0
+311513,Cheese manufacturing,47785.0,39788.0,39784.0,0.002050852778068432,2.979150004645945,Dairy cattle and milk production,0.48936865386548706,0.0
+311514,"Dry, condensed, and evaporated dairy product manufacturing",23871.0,16627.0,16624.0,0.0025135101168782207,7.1308146915292205,Dairy cattle and milk production,0.3306068442894088,0.0
+31151A,Fluid milk and butter manufacturing,43719.0,35235.0,35245.0,0.0047119101534801805,3.132866317583639,Dairy cattle and milk production,0.545338441890166,0.0
+311520,Ice cream and frozen dessert manufacturing,7772.0,5796.0,5797.0,0.002702007205352548,14.493450821624196,Fluid milk and butter manufacturing,0.13802622498274672,0.0
+311615,Poultry processing,67560.0,49777.0,49784.0,0.0033451746595618706,2.359600490447646,Poultry and egg production,0.6120698314482592,0.0
+31161A,"Animal (except poultry) slaughtering, rendering, and processing",148627.0,123900.0,123898.0,0.0014600308153969333,3.262144912526504,"Beef cattle ranching and farming, including feedlots and dual-purpose ranching and farming",0.47414850686037124,0.0
+311700,Seafood product preparation and packaging,13818.0,10763.0,10766.0,0.0031118830510927773,2.620260003007,"Fishing, hunting and trapping",0.5839449967481185,0.0
+311810,Bread and bakery product manufacturing,43112.0,28179.0,28176.0,0.009115791426980886,16.88657843350355,Management of companies and enterprises,0.15515099897086482,0.0
+3118A0,"Cookie, cracker, pasta, and tortilla manufacturing",26376.0,17962.0,17962.0,0.005383682135274493,12.97569404924606,Flour milling and malt manufacturing,0.20604609731655718,0.0
+311910,Snack food manufacturing,38776.0,25905.0,25905.0,0.001985764390344543,15.853178498752582,Soybean and other oilseed processing,0.1465740204593708,0.0
+311920,Coffee and tea manufacturing,13770.0,10428.0,10425.0,0.004720406681190995,4.213956382294555,Fruit and tree nut farming,0.398542385884158,0.0
+311930,Flavoring syrup and concentrate manufacturing,11788.0,5901.0,5905.0,0.004156769596199525,9.144901639615494,"Advertising, public relations, and related services",0.2296220979495001,0.0
+311940,Seasoning and dressing manufacturing,21727.0,14970.0,14974.0,0.006489621208634418,16.664653927614864,Plastics bottle manufacturing,0.15684702738810954,0.0
+311990,All other food manufacturing,29809.0,22780.0,22783.0,0.00409272367405817,12.385966553753445,Fruit and tree nut farming,0.20614574187884108,0.0
+312110,Soft drink and ice manufacturing,44863.0,31564.0,31568.0,0.05523482602590108,12.64790332972159,Flavoring syrup and concentrate manufacturing,0.1967114434165505,0.0
+312120,Breweries,29556.0,17525.0,17524.0,0.008052510488564082,9.32637587867795,"Metal can, box, and other metal container (light gauge) manufacturing",0.20405135520684736,0.0
+312130,Wineries,21184.0,12787.0,12792.0,0.004531722054380664,4.20246391563416,Fruit and tree nut farming,0.43755376554312975,0.0
+312140,Distilleries,12167.0,7420.0,7416.0,0.0018081696391879674,2.3412870572451916,Distilleries,0.644878706199461,0.0
+312200,Tobacco manufacturing,47425.0,15793.0,15789.0,0.005629942013705851,9.007050246766942,Paperboard container manufacturing,0.21123282466915722,0.0
+313100,"Fiber, yarn, and thread mills",7085.0,5454.0,5454.0,0.004798870853916726,2.9553915068741943,Synthetic rubber and artificial and synthetic fibers and filaments manufacturing,0.45691235790245693,0.0
+313200,Fabric mills,13273.0,8881.0,8881.0,0.00602727341219016,7.216969634748258,Synthetic rubber and artificial and synthetic fibers and filaments manufacturing,0.3244004053597568,0.0
+313300,Textile and fabric finishing and fabric coating mills,7035.0,4826.0,4824.0,0.013361762615493959,6.402455390891524,Fabric mills,0.35101533360961457,0.0
+314110,Carpet and rug mills,9751.0,6181.0,6186.0,0.00728130448159163,2.6804371346386278,Synthetic rubber and artificial and synthetic fibers and filaments manufacturing,0.5901957612036888,0.0
+314120,Curtain and linen mills,3506.0,2220.0,2225.0,0.015687393040501995,6.631698777379776,Fabric mills,0.290990990990991,0.0
+314900,Other textile product mills,9064.0,4845.0,4848.0,0.015997352162400703,8.464485725525803,Textile and fabric finishing and fabric coating mills,0.26191950464396285,0.0
+315000,Apparel manufacturing,10867.0,3669.0,3668.0,0.0015643691911291064,6.759925920606697,Fabric mills,0.3289724720632325,0.0
+316000,Leather and allied product manufacturing,4829.0,2589.0,2594.0,0.0047628908676744675,3.8030822180122854,Automotive equipment rental and leasing,0.3928157589803013,0.0
+322110,Pulp mills,6825.0,4824.0,4828.0,0.004688644688644689,12.729555069563801,Sawmills and wood preservation,0.18097014925373134,0.0
+322120,Paper mills,37741.0,25031.0,25038.0,0.00786942582337511,24.68124143834436,Pulp mills,0.1231273221205705,0.0
+322130,Paperboard mills,32834.0,22023.0,22022.0,0.009228239020527503,17.584679701883204,Forestry and logging,0.10865912909231258,0.0
+322210,Paperboard container manufacturing,64649.0,48075.0,48072.0,0.012977772277993472,3.6015715913062634,Paperboard mills,0.4910244409776391,0.0
+322220,Paper bag and coated and treated paper manufacturing,21459.0,14593.0,14600.0,0.012768535346474671,17.67266650019365,Paper mills,0.11176591516480504,0.0
+322230,Stationery product manufacturing,5687.0,4347.0,4347.0,0.011781255494988568,8.275481831865433,Paperboard mills,0.2650103519668737,0.0
+322291,Sanitary paper product manufacturing,11382.0,7575.0,7583.0,0.010806536636794938,11.396212478855768,Fabric mills,0.2153135313531353,0.0
+322299,All other converted paper product manufacturing,4603.0,2912.0,2911.0,0.00977623289159244,13.178149719489642,Paperboard mills,0.1778846153846154,0.0
+323110,Printing,80677.0,41976.0,41981.0,0.018790981320574638,23.331623074197328,Paper mills,0.11825805222031636,0.0
+323120,Support activities for printing,3196.0,1337.0,1340.0,0.06414267834793493,26.935417765388383,Custom computer programming services,0.10396409872849663,0.0
+324110,Petroleum refineries,494281.0,397451.0,397458.0,0.0005867107981087681,1.5129086356420962,Oil and gas extraction,0.81059803598431,0.0
+324121,Asphalt paving mixture and block manufacturing,13203.0,10301.0,10304.0,0.0054533060668029995,3.515217599217705,Petroleum refineries,0.4894670420347539,0.0
+324122,Asphalt shingle and coating materials manufacturing,10833.0,6889.0,6893.0,0.015138927351610817,7.7406274501232994,Petroleum refineries,0.25272173029467265,0.0
+324190,Other petroleum and coal products manufacturing,20000.0,13486.0,13483.0,0.0258,7.815986725144972,All other chemical product and preparation manufacturing,0.21666913836571258,0.0
+325110,Petrochemical manufacturing,54183.0,31465.0,31466.0,0.001033534503442039,3.814674962773496,Petrochemical manufacturing,0.41652629906245037,0.0
+325120,Industrial gas manufacturing,9594.0,6072.0,6077.0,0.006775067750677507,10.063143460422337,"Electric power generation, transmission, and distribution",0.24193017127799737,0.0
+325130,Synthetic dye and pigment manufacturing,6970.0,4426.0,4431.0,0.015351506456241032,10.587532428225526,"Iron, gold, silver, and other metal ore mining",0.19611387257117036,0.0
+325180,Other basic inorganic chemical manufacturing,31485.0,17115.0,17113.0,0.0038430998888359536,17.22228127805417,Other basic inorganic chemical manufacturing,0.17879053461875546,0.0
+325190,Other basic organic chemical manufacturing,116273.0,85423.0,85424.0,0.00475604826571947,9.856183807480933,Petrochemical manufacturing,0.22435409667185652,0.0
+325211,Plastics material and resin manufacturing,88646.0,66122.0,66124.0,0.00445592581729576,5.066149440624015,Other basic organic chemical manufacturing,0.3454523456640755,0.0
+3252A0,Synthetic rubber and artificial and synthetic fibers and filaments manufacturing,15134.0,10004.0,10003.0,0.007136249504427117,7.038111423525319,Petrochemical manufacturing,0.24650139944022392,0.0
+325411,Medicinal and botanical manufacturing,15008.0,7582.0,7585.0,0.0013992537313432837,3.664334464376229,Biological product (except diagnostic) manufacturing,0.506462674756001,0.0
+325412,Pharmaceutical preparation manufacturing,182277.0,71952.0,71951.0,0.004805872381046429,2.815233385965661,Biological product (except diagnostic) manufacturing,0.577899154992217,0.0
+325413,In-vitro diagnostic substance manufacturing,17621.0,8183.0,8183.0,0.003972532773395381,2.908689677904098,Biological product (except diagnostic) manufacturing,0.5736282536966882,0.0
+325414,Biological product (except diagnostic) manufacturing,35766.0,13945.0,13945.0,0.008024380696751106,3.1988041830154033,Biological product (except diagnostic) manufacturing,0.5518823951237003,0.0
+325310,Fertilizer manufacturing,17141.0,9682.0,9686.0,0.0036170585146724226,4.837603384857442,Fertilizer manufacturing,0.4225366659781037,0.0
+325320,Pesticide and other agricultural chemical manufacturing,14900.0,9047.0,9047.0,0.0022818791946308723,2.446486283101631,Other basic organic chemical manufacturing,0.6299325743340334,0.0
+325510,Paint and coating manufacturing,27818.0,17282.0,17278.0,0.009885685527356388,12.936006366575855,Other basic organic chemical manufacturing,0.16745747020020832,0.0
+325520,Adhesive manufacturing,15038.0,8931.0,8934.0,0.02240989493283681,15.519064382236735,Other basic organic chemical manufacturing,0.13794647855783226,0.0
+325610,Soap and cleaning compound manufacturing,39545.0,19556.0,19559.0,0.013073713490959666,15.293169095954358,Soap and cleaning compound manufacturing,0.18868889343424014,0.0
+325620,Toilet preparation manufacturing,43002.0,20139.0,20144.0,0.008208920515324868,15.879323866513387,Paperboard container manufacturing,0.12046278365360742,0.0
+325910,Printing ink manufacturing,4276.0,2935.0,2939.0,0.018241347053320863,7.406066040712525,Synthetic dye and pigment manufacturing,0.2517887563884157,0.0
+3259A0,All other chemical product and preparation manufacturing,42866.0,27677.0,27676.0,0.017636355153268328,17.76246806505015,Plastics material and resin manufacturing,0.11081403331285905,0.0
+326110,Plastics packaging materials and unlaminated film and sheet manufacturing,39196.0,27717.0,27720.0,0.017986529237677313,3.668070244153927,Plastics material and resin manufacturing,0.502760038965256,0.0
+326120,"Plastics pipe, pipe fitting, and unlaminated profile shape manufacturing",18797.0,12197.0,12198.0,0.011969995212001915,2.613393100399364,Plastics material and resin manufacturing,0.614249405591539,0.0
+326130,"Laminated plastics plate, sheet (except packaging), and shape manufacturing",4465.0,2610.0,2612.0,0.014781634938409853,9.54495394333082,Plastics material and resin manufacturing,0.25517241379310346,0.0
+326140,Polystyrene foam product manufacturing,9865.0,7154.0,7152.0,0.01895590471363406,5.0949272440750475,Plastics material and resin manufacturing,0.411797595750629,0.0
+326150,Urethane and other foam product (except polystyrene) manufacturing,10931.0,7631.0,7631.0,0.017381758302076663,12.386139906925541,Other basic inorganic chemical manufacturing,0.22762416459179663,0.0
+326160,Plastics bottle manufacturing,11131.0,7800.0,7802.0,0.0029646931991734794,3.3722341195154355,Plastics material and resin manufacturing,0.52,0.0
+326190,Other plastics product manufacturing,99611.0,67065.0,67072.0,0.009115459136039193,7.363090982258295,Plastics material and resin manufacturing,0.34724520987102064,0.0
+326210,Tire manufacturing,19736.0,13019.0,13019.0,0.01018443453587353,11.401197333712712,Synthetic rubber and artificial and synthetic fibers and filaments manufacturing,0.15930563023273678,0.0
+326220,Rubber and plastics hoses and belting manufacturing,5359.0,3253.0,3253.0,0.014741556260496362,9.8195503722462,Fabric mills,0.22717491546264987,0.0
+326290,Other rubber product manufacturing,18257.0,12096.0,12100.0,0.017198882620364793,18.489219218862505,Other rubber product manufacturing,0.1588128306878307,0.0
+423100,Motor vehicle and motor vehicle parts and supplies,132717.0,69920.0,69921.0,0.013683250826947565,22.02375778676985,Other real estate,0.1035183066361556,0.0
+423400,Professional and commercial equipment and supplies,201491.0,84999.0,84999.0,0.022800025807604308,23.732809075235032,Management of companies and enterprises,0.13169566700784716,0.0
+423600,Household appliances and electrical and electronic goods ,228747.0,118713.0,118713.0,0.032870376442095416,21.973066407257402,Management of companies and enterprises,0.13865372789837677,0.0
+423800,"Machinery, equipment, and supplies",173715.0,76096.0,76097.0,0.020925078433065653,29.13760269988871,Other real estate,0.10820542472666106,0.0
+423A00,Other durable goods merchant wholesalers,270531.0,133507.0,133509.0,0.020907030987206643,27.431797650745402,Other real estate,0.10970211299782034,0.0
+424200,Drugs and druggists’ sundries,211954.0,107524.0,107527.0,0.15627447465015995,10.480946089137277,Semiconductor and related device manufacturing,0.24325731929615713,0.0
+424400,Grocery and related product wholesalers ,173300.0,80145.0,80140.0,0.011563762261973455,29.87924879705972,Management of companies and enterprises,0.11801110487241874,0.0
+424700,Petroleum and petroleum products,61861.0,26449.0,26450.0,0.008793908924847642,20.632972378759355,Management of companies and enterprises,0.12525993421301373,0.0
+424A00,Other nondurable goods merchant wholesalers,336977.0,159864.0,159868.0,0.013635945479958575,29.994503606211225,Other real estate,0.08878796977430817,0.0
+425000,Wholesale electronic markets and agents and brokers,51875.0,20513.0,20508.0,0.01100722891566265,21.17466678884858,Other real estate,0.11753522156681129,0.0
+4200ID,Customs duties,0.0,0.0,0.0,0.0,0.0,Oilseed farming,0.0,0.0
+441000,Motor vehicle and parts dealers,309788.0,119952.0,119953.0,0.03061448474440585,16.524678221505514,"Advertising, public relations, and related services",0.1521858743497399,0.0
+445000,Food and beverage stores,226985.0,87173.0,87171.0,0.009916954864858912,11.33011124072102,Other real estate,0.24990536060477442,0.0
+452000,General merchandise stores,195946.0,81810.0,81822.0,0.015269513029099855,12.92552802078079,Other real estate,0.19418164038626085,0.0
+444000,Building material and garden equipment and supplies dealers,121484.0,38875.0,38880.0,0.01615850646998782,15.75542512972719,Other real estate,0.21072668810289388,0.0
+446000,Health and personal care stores,103096.0,37821.0,37824.0,0.016479785830682082,5.428654770082401,Other real estate,0.41500753549615294,0.0
+447000,Gasoline stations,93663.0,45676.0,45675.0,0.025719868037538833,15.467410246149923,Other real estate,0.1923329538488484,0.0
+448000,Clothing and clothing accessories stores,123876.0,70826.0,70828.0,0.011220898317672512,5.063547809089823,Other real estate,0.34975856323948834,0.0
+454000,Nonstore retailers,276509.0,113631.0,113633.0,0.019095219323783313,17.114652280540668,"Advertising, public relations, and related services",0.17183691070218515,0.0
+4B0000,All other retail,185299.0,72229.0,72234.0,0.011629852292780858,7.056335230811704,Other real estate,0.3457613977765164,0.0
+481000,Air transportation,214601.0,107621.0,107619.0,0.004841543142855812,6.490569026580417,Petroleum refineries,0.2576634671671886,0.0
+482000,Rail transportation,81045.0,35234.0,35235.0,0.01575667838854957,9.93701129387279,Petroleum refineries,0.18686495998183572,0.0
+483000,Water transportation,54799.0,41200.0,41020.0,0.0003102246391357506,12.352972957363905,Petroleum refineries,0.1666019417475728,-183.0
+484000,Truck transportation,366619.0,189186.0,189187.0,0.0023239384756381966,12.136377776197644,Petroleum refineries,0.1882908883321176,0.0
+485000,Transit and ground passenger transportation,77284.0,34898.0,34893.0,0.003752393768438487,17.33197860066979,"Insurance agencies, brokerages, and related activities",0.130179379907158,0.0
+486000,Pipeline transportation,47995.0,7066.0,7067.0,0.0006459006146473591,10.048627863289079,Plate work and fabricated structural product manufacturing,0.2478063968298896,0.0
+48A000,Scenic and sightseeing transportation and support activities for transportation,141492.0,73177.0,73182.0,0.0060356769287309535,14.359032471029217,Scenic and sightseeing transportation and support activities for transportation,0.21519056534156908,0.0
+492000,Couriers and messengers,96928.0,40523.0,40528.0,0.0031569825024760647,7.749275989471774,Petroleum refineries,0.2360387927843447,0.0
+493000,Warehousing and storage,123701.0,62720.0,62718.0,0.005392034017509964,16.638275537331335,Other real estate,0.13850446428571428,0.0
+511110,Newspaper publishers,26038.0,8173.0,8175.0,0.04604808357016668,17.73865242077707,"News syndicates, libraries, archives and all other information services",0.15159672091031445,0.0
+511120,Periodical Publishers,27642.0,10607.0,10613.0,0.043050430504305036,17.217466749447137,Periodical Publishers,0.1756387291411332,0.0
+511130,Book publishers,38494.0,20423.0,20427.0,0.09658648101002754,20.89550357766907,Custom computer programming services,0.13597414679527983,0.0
+5111A0,"Directory, mailing list, and other publishers",10842.0,4467.0,4469.0,0.023335178011437002,22.850504726623118,"Directory, mailing list, and other publishers",0.1186478620998433,0.0
+511200,Software publishers,281109.0,105591.0,105590.0,0.18077329434489825,5.059016450421151,Software publishers,0.4146186701518122,0.0
+512100,Motion picture and video industries,129761.0,48435.0,48433.0,0.0033831428549410073,5.037734630133275,Motion picture and video industries,0.42004748632187466,0.0
+512200,Sound recording industries,18217.0,4579.0,4577.0,0.0030191579294065983,7.531198602324456,Sound recording industries,0.3312950425857174,0.0
+515100,Radio and television broadcasting,92801.0,52001.0,52005.0,0.002090494714496611,2.017214607678736,Radio and television broadcasting,0.6903136478144651,0.0
+515200,Cable and other subscription programming,108040.0,47203.0,47205.0,0.003276564235468345,10.582997936633756,Motion picture and video industries,0.203652310234519,0.0
+517110,Wired telecommunications carriers,330610.0,158071.0,158076.0,0.023771210792172048,11.112842278523566,Motion picture and video industries,0.19120521790840825,0.0
+517210,Wireless telecommunications carriers (except satellite),249104.0,119187.0,119187.0,0.029758655019590213,18.344144780170808,Wired telecommunications carriers,0.1291248206599713,0.0
+517A00,"Satellite, telecommunications resellers, and all other telecommunications",44156.0,23450.0,23453.0,0.02726696258719087,8.921525360719851,Wired telecommunications carriers,0.2928358208955224,0.0
+518200,"Data processing, hosting, and related services",175248.0,79854.0,79853.0,0.07135031498219666,28.673640353664727,"Advertising, public relations, and related services",0.07622661356976482,0.0
+519130,Internet publishing and broadcasting and Web search portals,180015.0,70685.0,70686.0,0.02936977474099381,13.706095144143136,"Advertising, public relations, and related services",0.18698450873594114,0.0
+5191A0,"News syndicates, libraries, archives and all other information services",8443.0,528.0,533.0,0.00035532393698922183,9.276103014573769,Other real estate,0.18371212121212122,0.0
+522A00,Nondepository credit intermediation and related activities,398838.0,190187.0,190188.0,0.06904557740235384,14.452359362048373,"Advertising, public relations, and related services",0.1267489365729519,0.0
+52A000,Monetary authorities and depository credit intermediation,657055.0,218869.0,218868.0,0.032193651977383934,16.64659014913379,Monetary authorities and depository credit intermediation,0.15740465758056188,0.0
+523900,Other financial investment activities,349050.0,172093.0,172095.0,0.022501074344649766,18.936592105369325,Monetary authorities and depository credit intermediation,0.11868001603784001,0.0
+523A00,Securities and commodity contracts intermediation and brokerage,198987.0,93790.0,93795.0,0.035509857427872174,6.600286473980863,Noncomparable imports,0.34173152788143724,0.0
+524113,Direct life insurance carriers,88447.0,37056.0,37055.0,0.024647529028683845,7.4980680810384746,"Insurance agencies, brokerages, and related activities",0.3060772884283247,0.0
+5241XX,"Insurance carriers, except direct life",567910.0,273839.0,273841.0,0.00801711538800162,3.1013552708467436,"Insurance agencies, brokerages, and related activities",0.5360375987350231,0.0
+524200,"Insurance agencies, brokerages, and related activities",362909.0,163349.0,163355.0,0.004907566359610812,1.4743364263275087,"Insurance agencies, brokerages, and related activities",0.8221231841027493,0.0
+525000,"Funds, trusts, and other financial vehicles",157323.0,150526.0,150527.0,0.03188344997234988,3.3503162805565956,Other financial investment activities,0.5186944448135206,0.0
+531HSO,Owner-occupied housing,1555683.0,212558.0,212560.0,0.0005618111144751213,3.9586035986257095,Nondepository credit intermediation and related activities,0.3421183865109758,0.0
+531HST,Tenant-occupied housing,496703.0,25761.0,25763.0,4.02655107780706e-06,2.286929465213124,"Civic, social, professional, and similar organizations",0.6363495205931446,0.0
+531ORE,Other real estate,1265134.0,747586.0,747583.0,0.0047323050364625405,11.107524122704222,Other real estate,0.22955619821666,0.0
+532100,Automotive equipment rental and leasing,64106.0,30605.0,30603.0,0.0032602252519264973,22.805262628790068,Other real estate,0.11530795621630452,0.0
+532400,Commercial and industrial machinery and equipment rental and leasing,87786.0,39249.0,39248.0,0.004271751759961726,16.32666559022251,Wholesale electronic markets and agents and brokers,0.20308797676373921,0.0
+532A00,General and consumer goods rental,27375.0,11731.0,11728.0,0.005333333333333334,12.136137606027557,Management of companies and enterprises,0.17372772994629615,0.0
+533000,Lessors of nonfinancial intangible assets,157204.0,54883.0,54885.0,0.00026716877433144193,15.15983809018424,Business support services,0.17393364065375436,0.0
+541100,Legal services,339319.0,88284.0,88283.0,0.02715438864313522,11.683384209597417,Other real estate,0.2537719179013185,0.0
+541511,Custom computer programming services,152686.0,38246.0,38249.0,0.01768989953237363,7.234196006684225,Employment services,0.3449511059980129,0.0
+541512,Computer systems design services,269552.0,93829.0,93822.0,0.03637517065352882,29.301747286693658,"Architectural, engineering, and related services",0.09806136695477943,0.0
+54151A,"Other computer related services, including facilities management",49081.0,17581.0,17586.0,0.058046902059860225,26.478400839108094,Employment services,0.10073374665832432,0.0
+541200,"Accounting, tax preparation, bookkeeping, and payroll services",171070.0,46337.0,46338.0,0.010977962237680482,18.306661161497715,Other real estate,0.15741200336664005,0.0
+541300,"Architectural, engineering, and related services",329208.0,120683.0,120683.0,0.01502393623484241,24.384807529203233,"Architectural, engineering, and related services",0.13382166502324272,0.0
+541610,Management consulting services,251691.0,79697.0,79697.0,0.023655990877703217,26.013411400726177,Other real estate,0.11040566144271428,0.0
+5416A0,Environmental and other technical consulting services,53324.0,22009.0,22011.0,0.030117770609856726,16.923743732897282,"Architectural, engineering, and related services",0.17656413285474123,0.0
+541700,Scientific research and development services,255320.0,134465.0,134462.0,0.029269152436158546,25.025103737856067,Other real estate,0.10773807310452534,0.0
+541800,"Advertising, public relations, and related services",128849.0,40411.0,40413.0,0.012510768418846867,24.812683465722685,Other real estate,0.1198188612011581,0.0
+541400,Specialized design services,35233.0,11151.0,11146.0,0.008685039593562854,30.0588125801209,Other real estate,0.10519235942964757,0.0
+541920,Photographic services,12489.0,5186.0,5189.0,0.01553366962927376,14.437865515127372,Other real estate,0.20053991515618974,0.0
+541940,Veterinary services,42489.0,12914.0,12908.0,0.002494763350514251,4.402019215733931,Dog and cat food manufacturing,0.4461824376645501,0.0
+5419A0,"All other miscellaneous professional, scientific, and technical services ",88232.0,32615.0,32612.0,0.028255054855381264,26.366277842694824,Other real estate,0.12488118963667025,0.0
+550000,Management of companies and enterprises,567114.0,198487.0,198490.0,0.008664924512531872,17.54040171820679,Other real estate,0.1620509151732859,0.0
+561300,Employment services,385839.0,137423.0,137429.0,0.045474926070200275,10.02173640250516,Employment services,0.261906667733931,0.0
+561700,Services to buildings and dwellings,193478.0,93639.0,93637.0,0.020973960863767457,41.261878304319104,Other real estate,0.08136567028695309,0.0
+561100,Office administrative services,64882.0,23606.0,23607.0,0.028374587713079123,25.095706481197425,Other real estate,0.10399898330932814,0.0
+561200,Facilities support services,29554.0,16314.0,16310.0,0.08097042701495569,26.55640546896328,Personal and household goods repair and maintenance,0.09084222140492829,0.0
+561400,Business support services,79528.0,37388.0,37389.0,0.054546826275022636,28.901173614677884,Other real estate,0.09585963410720016,0.0
+561500,Travel arrangement and reservation services,58762.0,32962.0,32962.0,0.10688880569075253,10.227861601145106,"Advertising, public relations, and related services",0.2551726230204478,0.0
+561600,Investigation and security services,66053.0,23173.0,23171.0,0.05185230042541595,32.12619266684323,Other real estate,0.07504423251197515,0.0
+561900,Other support services,55186.0,25365.0,25368.0,0.030895516978943934,31.468845690785823,All other food and drinking places,0.07849398777843485,0.0
+562000,Waste management and remediation services,113865.0,62461.0,62457.0,0.015404206736047072,21.853446340988537,Waste management and remediation services,0.17615792254366724,0.0
+611100,Elementary and secondary schools,48099.0,11064.0,11064.0,0.0035967483731470513,13.428725197982818,Other real estate,0.23101952277657267,0.0
+611A00,"Junior colleges, colleges, universities, and professional schools",233920.0,65323.0,65336.0,0.0046468878248974,5.8925441709784225,Other real estate,0.3981599130474718,0.0
+611B00,Other educational services,74574.0,35486.0,35482.0,0.029433850940005897,21.345650222853088,Other real estate,0.09925040861184692,0.0
+621100,Offices of physicians,494361.0,186755.0,186753.0,0.0060461889186242445,14.995025433594005,Management of companies and enterprises,0.18600305212711843,0.0
+621200,Offices of dentists,129727.0,30503.0,30505.0,0.002335674146476832,8.515224180079766,Dental laboratories,0.23909123692751533,0.0
+621300,Offices of other health practitioners,103796.0,26132.0,26134.0,0.003468341747273498,8.540500495197415,Other real estate,0.27475891627123833,0.0
+621400,Outpatient care centers,163091.0,62356.0,62354.0,0.006579149064019474,13.128642479506983,All other food and drinking places,0.15862146385271667,0.0
+621500,Medical and diagnostic laboratories,55022.0,15459.0,15463.0,0.0021445967067718367,5.82806176674343,Biological product (except diagnostic) manufacturing,0.3918105957694547,0.0
+621600,Home health care services,90118.0,24953.0,24955.0,0.004172307419161544,12.560057122691038,Pharmaceutical preparation manufacturing,0.15865827756181622,0.0
+621900,Other ambulatory health care services,34752.0,16525.0,16518.0,0.0068773020257826886,18.195855185911807,Pharmaceutical preparation manufacturing,0.12399394856278366,0.0
+622000,Hospitals,843933.0,360026.0,360018.0,0.008789797294334977,19.021473212003116,Other real estate,0.17372911956358708,0.0
+623A00,Nursing and community care facilities,186186.0,77963.0,77963.0,0.0051346502959406185,10.628476980583429,Other real estate,0.2672934597180714,0.0
+623B00,"Residential mental health, substance abuse, and other residential care facilities",54735.0,18558.0,18554.0,0.0034712706677628574,7.208497855112108,Other real estate,0.3443797823041276,0.0
+624100,Individual and family services,117803.0,42095.0,42097.0,0.008454793171650977,17.069562945679586,Other real estate,0.15933008670863524,0.0
+624400,Child day care services,52663.0,24151.0,24149.0,0.005354803182500047,6.363411363339292,Other real estate,0.3815162933211875,0.0
+624A00,"Community food, housing, and other relief services, including rehabilitation services",53043.0,30056.0,30061.0,0.01856983956412722,22.85278371621361,Poultry processing,0.10470455150385946,0.0
+711100,Performing arts companies,26930.0,11440.0,11300.0,0.0027478648347567768,8.508587735514054,Other real estate,0.26783216783216784,-139.0
+711200,Spectator sports,48962.0,13225.0,13225.0,0.0038805604346227687,5.238185336158369,Spectator sports,0.3736862003780718,0.0
+711500,"Independent artists, writers, and performers",45205.0,13691.0,13691.0,0.001946687313350293,7.889524506296203,Promoters of performing arts and sports and agents for public figures,0.30143890146811775,0.0
+711A00,Promoters of performing arts and sports and agents for public figures,51321.0,25272.0,25272.0,0.009762085695913952,12.987471652931012,Other real estate,0.180872111427667,0.0
+712000,"Museums, historical sites, zoos, and parks",20528.0,8704.0,8708.0,0.005017537022603274,7.955880345305437,Other real estate,0.29802389705882354,0.0
+713100,Amusement parks and arcades,21158.0,7940.0,7949.0,0.00949995273655355,22.389311702932392,Other real estate,0.09848866498740554,0.0
+713200,Gambling industries (except casino hotels),35404.0,16153.0,16151.0,0.023641396452378262,27.331068693086554,"Advertising, public relations, and related services",0.10555314802203924,0.0
+713900,Other amusement and recreation industries,87055.0,42448.0,42447.0,0.007041525472402504,7.310271070625959,Other real estate,0.3547163588390501,0.0
+721000,Accommodation,258207.0,106622.0,106617.0,0.007044735425453221,18.985327267804323,Management of companies and enterprises,0.1788467670837163,0.0
+722110,Full-service restaurants,347105.0,152511.0,152514.0,0.006643522853315279,21.22488250274522,Management of companies and enterprises,0.13605575991239977,0.0
+722211,Limited-service restaurants,317136.0,184667.0,184662.0,0.022198678169618083,23.944993465322636,Other real estate,0.14449251896657225,0.0
+722A00,All other food and drinking places,100899.0,39256.0,39256.0,0.007482730255007482,12.4602133750146,Management of companies and enterprises,0.24034542490319952,0.0
+811100,Automotive repair and maintenance (including car washes),131352.0,60498.0,60503.0,0.01062031792435593,13.232708485241,Used and secondhand goods,0.17498099110714405,0.0
+811200,Electronic and precision equipment repair and maintenance,20997.0,7820.0,7818.0,0.08420250511977903,17.127374491940504,Semiconductor and related device manufacturing,0.1329923273657289,0.0
+811300,Commercial and industrial machinery and equipment repair and maintenance,42351.0,18086.0,18084.0,0.00906708224126939,28.093165968166677,Employment services,0.10328430830476612,0.0
+811400,Personal and household goods repair and maintenance,23952.0,11548.0,11545.0,0.006930527722110889,19.84668457719854,Major household appliance manufacturing,0.11889504676134395,0.0
+812100,Personal care services,79575.0,36159.0,36157.0,0.011486019478479421,8.480957920907924,Other real estate,0.3054564562073066,0.0
+812200,Death care services,23216.0,9560.0,9564.0,0.00030151619572708476,3.2331670034254167,Noncomparable imports,0.44728033472803347,0.0
+812300,Dry-cleaning and laundry services,28173.0,9883.0,9885.0,0.005395236574024776,10.801408232801753,Major household appliance manufacturing,0.22179500151775777,0.0
+812900,Other personal services,67381.0,32513.0,32512.0,0.009231088882622697,7.4988280074894424,Other real estate,0.3223326054193707,0.0
+813100,Religious organizations,100432.0,31176.0,31179.0,0.00936952365779831,3.6112308109504205,Other real estate,0.5153643828586092,0.0
+813A00,"Grantmaking, giving, and social advocacy organizations",59649.0,20445.0,20445.0,0.03800566648225452,23.246176166695225,Management consulting services,0.10652971386647102,0.0
+813B00,"Civic, social, professional, and similar organizations",99722.0,38018.0,38024.0,0.012133731774332645,20.98389175895702,Nondepository credit intermediation and related activities,0.16660529222999632,0.0
+814000,Private households,18684.0,0.0,0.0,0.0,0.0,Oilseed farming,0.0,0.0
+S00500,Federal general government (defense),624290.0,218715.0,218671.0,0.010951641064248986,16.566894689920503,"Architectural, engineering, and related services",0.15841163157533777,-43.0
+S00600,Federal general government (nondefense),405353.0,109101.0,108827.0,0.04045116232024926,22.02162106050566,Computer systems design services,0.10209805592982649,-277.0
+491000,Postal service,69731.0,12699.0,12702.0,0.0005019288408311942,12.877307973601875,Motor vehicle transmission and power train parts manufacturing,0.1866288684148358,0.0
+S00101,Federal electric utilities,15873.0,9313.0,9310.0,0.003843003843003843,8.479028006552744,Oil and gas extraction,0.2050896596155911,0.0
+S00102,Other federal government enterprises,15546.0,8494.0,8492.0,0.026051717483597067,5.971938162311352,"Insurance agencies, brokerages, and related activities",0.39286555215446195,0.0
+GSLGE,State and local government (educational services),1019982.0,211792.0,211797.0,0.00790210023314137,22.40426204878571,Petroleum refineries,0.1559407343053562,0.0
+GSLGH,State and local government (hospitals and health services),312935.0,155740.0,155740.0,0.05007429657916181,36.1676560859465,Wired telecommunications carriers,0.0993514832412996,0.0
+GSLGO,State and local government (other services),935967.0,356483.0,356474.0,0.03384307352716495,30.90420071139088,Petroleum refineries,0.10564599153395814,0.0
+S00201,State and local government passenger transit,16928.0,26996.0,26997.0,0.006675330812854442,2.297225920342537,Petroleum refineries,0.6514298414579938,0.0
+S00202,State and local government electric utilities,63412.0,33922.0,33921.0,0.0006938749763451713,2.5345994868695345,Oil and gas extraction,0.5909144507988916,0.0
+S00203,Other state and local government enterprises,292843.0,148803.0,148806.0,0.022718658120562896,10.47256706436291,Nonresidential maintenance and repair,0.27729279651619926,0.0

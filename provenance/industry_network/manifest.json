@@ -1,0 +1,23 @@
+[
+  {
+    "file": "Use_SUT_Framework_2017_DET.xlsx",
+    "url": "https://apps.bea.gov/industry/xls/io-annual/Use_SUT_Framework_2017_DET.xlsx",
+    "sha256": "07aa2a21151e78ec1462c8f48142d274c153d90aff07bd797e07c6bc8486911e",
+    "access_date": "2026-12-08",
+    "used_for_analysis": true
+  },
+  {
+    "file": "Supply_2017_DET.xlsx",
+    "url": "https://apps.bea.gov/industry/xls/io-annual/Supply_2017_DET.xlsx",
+    "sha256": "7a3a403f7a7e8335e61776c1da6c423409d54090acaee597bbae738fa9a6703e",
+    "access_date": "2026-12-08",
+    "used_for_analysis": false
+  },
+  {
+    "file": "ImportMatrices_Before_Redefinitions_DET_2017.xlsx",
+    "url": "https://apps.bea.gov/industry/xls/io-annual/ImportMatrices_Before_Redefinitions_DET_2017.xlsx",
+    "sha256": "2edc98a909a26cb56e23908c111812f694faf21b5620df2932fc144fe1f07834",
+    "access_date": "2026-12-08",
+    "used_for_analysis": false
+  }
+]

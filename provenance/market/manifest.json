@@ -1,0 +1,138 @@
+[
+  {
+    "ticker": "MSFT",
+    "cik": 789019,
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+    "file": "MSFT_companyfacts.json",
+    "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+    "access_date": "2026-12-07"
+  },
+  {
+    "ticker": "AMZN",
+    "cik": 1018724,
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+    "file": "AMZN_companyfacts.json",
+    "sha256": "acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd",
+    "access_date": "2026-12-07"
+  },
+  {
+    "ticker": "GOOGL",
+    "cik": 1652044,
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+    "file": "GOOGL_companyfacts.json",
+    "sha256": "e4b7685f57b8d6fc9be74c23dc891dfd81de5716d0551338914385fa11bf43a6",
+    "access_date": "2026-12-07"
+  },
+  {
+    "ticker": "META",
+    "cik": 1326801,
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
+    "file": "META_companyfacts.json",
+    "sha256": "f8e539cea9d363752df2f9bb33078c19ae897ff7f34d49fe4d9a732d032b94f7",
+    "access_date": "2026-12-07"
+  },
+  {
+    "ticker": "NVDA",
+    "cik": 1045810,
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+    "file": "NVDA_companyfacts.json",
+    "sha256": "19ef503a5770f5660964b3c3aea6937579d9b359da344afe6a9adf59c63d26ff",
+    "access_date": "2026-12-07"
+  },
+  {
+    "ticker": "ISRG",
+    "cik": 1035267,
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001035267.json",
+    "file": "ISRG_companyfacts.json",
+    "sha256": "d578eb4badb770a0bc4d6c3108818e197c42f62ac62728431139f877f9108f0d",
+    "access_date": "2026-12-07"
+  },
+  {
+    "ticker": "ROK",
+    "cik": 1024478,
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001024478.json",
+    "file": "ROK_companyfacts.json",
+    "sha256": "662b8b39c40da60aa38715b64d43f42ba560847c648b58c2623bee41a632a315",
+    "access_date": "2026-12-07"
+  },
+  {
+    "ticker": "BSX",
+    "cik": 885725,
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000885725.json",
+    "file": "BSX_companyfacts.json",
+    "sha256": "db60d53053b1712fa075531108fd8dd74e303c21960775db7f4908a4deb5393e",
+    "access_date": "2026-12-07"
+  },
+  {
+    "ticker": "MSFT",
+    "url": "https://query2.finance.yahoo.com/v8/finance/chart/MSFT?period1=1575158400&period2=1767225600&interval=1d&events=div%2Csplits",
+    "file": "MSFT_prices.json",
+    "sha256": "82219bba7640a5c9f32bc7c0236fff0168ce08c2806a4c7300098871abba037a",
+    "access_date": "2026-12-07",
+    "notes": "Historical adjusted close vendor series; use through 2025-12-31; no point-in-time return claims"
+  },
+  {
+    "ticker": "AMZN",
+    "url": "https://query2.finance.yahoo.com/v8/finance/chart/AMZN?period1=1575158400&period2=1767225600&interval=1d&events=div%2Csplits",
+    "file": "AMZN_prices.json",
+    "sha256": "a6bb91cf0cdb6bd5c6b19d4fba5404978f3d6ef499b0c6a6602da4d072f1c51a",
+    "access_date": "2026-12-07",
+    "notes": "Historical adjusted close vendor series; use through 2025-12-31; no point-in-time return claims"
+  },
+  {
+    "ticker": "GOOGL",
+    "url": "https://query2.finance.yahoo.com/v8/finance/chart/GOOGL?period1=1575158400&period2=1767225600&interval=1d&events=div%2Csplits",
+    "file": "GOOGL_prices.json",
+    "sha256": "f1a357ca5e4cda6ab7216b2324de839f38e2ce10f4c1bdb4a7d80fce8693b6a7",
+    "access_date": "2026-12-07",
+    "notes": "Historical adjusted close vendor series; use through 2025-12-31; no point-in-time return claims"
+  },
+  {
+    "ticker": "META",
+    "url": "https://query2.finance.yahoo.com/v8/finance/chart/META?period1=1575158400&period2=1767225600&interval=1d&events=div%2Csplits",
+    "file": "META_prices.json",
+    "sha256": "fc5ffe25a2eabcae84b5e21f7da9a0404977b43adc1381a4db0aadc22f4786a7",
+    "access_date": "2026-12-07",
+    "notes": "Historical adjusted close vendor series; use through 2025-12-31; no point-in-time return claims"
+  },
+  {
+    "ticker": "NVDA",
+    "url": "https://query2.finance.yahoo.com/v8/finance/chart/NVDA?period1=1575158400&period2=1767225600&interval=1d&events=div%2Csplits",
+    "file": "NVDA_prices.json",
+    "sha256": "40e1324e238ca27c430e4d7d52216b9ae5ec16f9e2e4ae65c8f575665f56098e",
+    "access_date": "2026-12-07",
+    "notes": "Historical adjusted close vendor series; use through 2025-12-31; no point-in-time return claims"
+  },
+  {
+    "ticker": "ISRG",
+    "url": "https://query2.finance.yahoo.com/v8/finance/chart/ISRG?period1=1575158400&period2=1767225600&interval=1d&events=div%2Csplits",
+    "file": "ISRG_prices.json",
+    "sha256": "266c562bc2581d5ee422d4eba78e46333e403f3a314ffb2185e530d3298d2334",
+    "access_date": "2026-12-07",
+    "notes": "Historical adjusted close vendor series; use through 2025-12-31; no point-in-time return claims"
+  },
+  {
+    "ticker": "ROK",
+    "url": "https://query2.finance.yahoo.com/v8/finance/chart/ROK?period1=1575158400&period2=1767225600&interval=1d&events=div%2Csplits",
+    "file": "ROK_prices.json",
+    "sha256": "95191fed92135fcd6be33991fafdbd3cdd039963ef09d0d5c98f734e052204ad",
+    "access_date": "2026-12-07",
+    "notes": "Historical adjusted close vendor series; use through 2025-12-31; no point-in-time return claims"
+  },
+  {
+    "ticker": "BSX",
+    "url": "https://query2.finance.yahoo.com/v8/finance/chart/BSX?period1=1575158400&period2=1767225600&interval=1d&events=div%2Csplits",
+    "file": "BSX_prices.json",
+    "sha256": "02299aaec1f9f48cd4bd471bc5236bf99dbd14ef33702f1b497d14748deff02a",
+    "access_date": "2026-12-07",
+    "notes": "Historical adjusted close vendor series; use through 2025-12-31; no point-in-time return claims"
+  },
+  {
+    "ticker": "SPY",
+    "url": "https://query2.finance.yahoo.com/v8/finance/chart/SPY?period1=1575158400&period2=1767225600&interval=1d&events=div%2Csplits",
+    "file": "SPY_prices.json",
+    "sha256": "7004392eb2fc28f1f753848be97858836418ba5e0b298cb3e892dbb2599e06c4",
+    "access_date": "2026-12-07",
+    "notes": "Historical adjusted close vendor series; use through 2025-12-31; no point-in-time return claims"
+  }
+]

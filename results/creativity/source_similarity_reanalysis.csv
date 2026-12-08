@@ -1,0 +1,5 @@
+outcome,contrast,estimate,source_HC1_se
+sim_cstories,1 ideas vs control,0.8707414566842919,0.22730589370147544
+sim_cstories,5 ideas vs control,0.7176916669442015,0.23983679959889598
+sim_idea,1 ideas vs control,4.28791919909023,0.614041529121161
+sim_idea,5 ideas vs control,4.105271266687302,0.5771083420412666

@@ -1,0 +1,15 @@
+{
+  "n": 600,
+  "idea_mean": 5.825,
+  "undisclosed_entire_story_mean": 3.2733333333333334,
+  "compensation_mean": 5.28,
+  "paired_difference": 2.5516666666666667,
+  "paired_95_interval": [
+    2.322949915455267,
+    2.7803834178780664
+  ],
+  "observed_scale": [
+    1,
+    9
+  ]
+}

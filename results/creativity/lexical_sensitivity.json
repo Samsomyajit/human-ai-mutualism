@@ -1,0 +1,23 @@
+{
+  "metric": "TF-IDF unigram/bigram cosine; topic-weighted mean within-condition distinct-story pair similarity",
+  "seed": 20261208,
+  "permutations": 4999,
+  "vocabulary_size": 2989,
+  "condition_means": [
+    0.04525315747321587,
+    0.05090248404204217,
+    0.05067808709062793
+  ],
+  "contrasts": [
+    0.005649326568826302,
+    0.005424929617412061
+  ],
+  "two_sided_permutation_p": [
+    0.215,
+    0.2384
+  ],
+  "holm_p": [
+    0.43,
+    0.43
+  ]
+}

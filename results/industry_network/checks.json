@@ -1,0 +1,26 @@
+{
+  "year": 2017,
+  "industries": 402,
+  "commodity_rows": 402,
+  "max_column_rounding_residual_million": 13.0,
+  "max_accounting_residual_million": 1.0,
+  "negative_cells": 7,
+  "negative_mass_million": -660.0,
+  "positive_mass_million": 14856328.0,
+  "zero_input_profiles": 2,
+  "digital_commodity_codes": [
+    "334111",
+    "334112",
+    "334118",
+    "334413",
+    "334418",
+    "33441A",
+    "511200",
+    "518200",
+    "541511",
+    "541512",
+    "54151A"
+  ],
+  "digital_bundle_definition": "3341*,3344*,5112*,5182*,5415*: broad ICT input purchases, not AI usage",
+  "covariance_identity_passed": true
+}

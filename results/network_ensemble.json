@@ -1,0 +1,13 @@
+{
+  "seed": 20261207,
+  "draws": 20000,
+  "uncertainty": "independent uniform multipliers 0.8 to 1.2 on nonzero B and C entries",
+  "base_radius": 0.6699705725346426,
+  "critical_gain_quantiles_05_50_95": [
+    1.153843101135182,
+    1.2249808391385346,
+    1.3047849667477405
+  ],
+  "instability_probability_g_1_2": 0.2916,
+  "instability_probability_g_1_3": 0.9402
+}

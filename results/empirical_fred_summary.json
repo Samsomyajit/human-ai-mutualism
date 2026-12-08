@@ -1,0 +1,16 @@
+{
+  "2017-2019": {
+    "quarters": 12,
+    "mean_yoy_percent": 1.6801466814714452,
+    "median_yoy_percent": 1.6466593189416345
+  },
+  "2023-2025": {
+    "quarters": 12,
+    "mean_yoy_percent": 2.55874993021713,
+    "median_yoy_percent": 2.620638596917446
+  },
+  "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=OPHNFB",
+  "series": "OPHNFB",
+  "latest_observation": "2026-07-01",
+  "interpretation": "descriptive national productivity; no AI causal identification"
+}

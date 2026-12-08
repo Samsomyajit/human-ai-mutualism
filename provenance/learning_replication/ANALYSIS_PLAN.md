@@ -1,0 +1,7 @@
+# Minimal learning-study replication
+
+Secondary computational replication of Bastani et al. (2025), not a new trial. Source: official repository pinned at 2f63dae1a01d51453826fe07ef5cf6678e339588. The published August 2025 correction concerns author affiliation, not results.
+
+Reproduce the authors' main intention-to-treat regressions for practice and subsequent unaided exam scores: exclude honors classes; complete cases for outcomes, previous GPA, teacher, session, grader and grade; treatment indicators with those fixed effects; classroom-cluster HC1/CR1 covariance. Independently verify OLS and covariance arithmetic. Report Base-control and Tutor-control and directly test Tutor-Base. Use t(G-1) confidence intervals, distinguishing this finite-cluster inference from the original table's presentation. Show nominal and Holm-adjusted p-values for the three unaided-exam contrasts; no declaration of equivalence from a nonsignificant Tutor-control result. A minimal sensitivity check drops only the five class-session noncompliance cells identified by the authors; this is not an alternative randomized estimand.
+
+One two-panel forest plot with practice and unaided outcomes, no subgroup searches. Outcome is an immediate same-session exam, not delayed retention. No inference to all workers or long-term capability parameters. Keep the independent experiment's provenance clear and credit original authors.
