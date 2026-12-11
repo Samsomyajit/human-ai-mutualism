@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ee">
+    <meta name="description" content="A research program on human–AI capability, task allocation, network architecture, and collective resilience.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <title>Human–AI Mutualism — Capability, Networks & Collective Resilience</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Human–AI Mutualism, home">
+        <span class="wordmark-symbol" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>HUMAN–AI<br>MUTUALISM</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#evidence">Evidence</a>
+        <a href="#model">Interactive model</a>
+      </nav>
+      <a class="header-link" href="https://github.com/Samsomyajit/human-ai-mutualism" target="_blank" rel="noreferrer">
+        View repository <span aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <main id="top">
+      <section class="hero page-shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> A research program · Evidence + theory</div>
+          <h1 id="hero-title">A better future<br>is a <em>joint</em> design.</h1>
+          <p class="hero-lede">What happens when human capability and artificial intelligence grow together? This research examines how to share tasks, build resilient systems, and make the gains work for people.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#research">Explore the research <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="EMPIRICAL_VERIFICATION.md">Read the evidence notes <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-footnote"><span class="tiny-star" aria-hidden="true">✳</span> Capability, network architecture &amp; collective resilience</div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-topline"><span>THE MUTUALISM FIELD</span><span class="live-indicator"><i></i> SYSTEMS VIEW</span></div>
+          <div class="network-scene">
+            <div class="scene-orbit orbit-one"></div>
+            <div class="scene-orbit orbit-two"></div>
+            <svg class="network-art" viewBox="0 0 540 440" role="img" aria-labelledby="network-title network-description">
+              <title id="network-title">An animated map of a human–AI system</title>
+              <desc id="network-description">People, AI systems, and institutions connected through learning, work, and shared resilience.</desc>
+              <defs>
+                <linearGradient id="line-gradient" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#b8d3c3" stop-opacity=".16"/>
+                  <stop offset=".52" stop-color="#b8d3c3" stop-opacity=".72"/>
+                  <stop offset="1" stop-color="#b8d3c3" stop-opacity=".12"/>
+                </linearGradient>
+                <radialGradient id="core-glow">
+                  <stop offset="0" stop-color="#d8f6a4" stop-opacity=".27"/>
+                  <stop offset="1" stop-color="#d8f6a4" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <circle cx="270" cy="214" r="152" fill="url(#core-glow)"/>
+              <g class="network-lines" fill="none" stroke="url(#line-gradient)">
+                <path d="M92 97 202 139 283 91 374 142 462 91"/>
+                <path d="m92 97 32 125 78-83 72 112 100-109 88 122"/>
+                <path d="m124 222 88 112 62-83 104 96 88-105"/>
+                <path d="m202 139 10 195 50-83 21-160 39 251"/>
+                <path d="m374 142 18 204 70-105-88-99-92 72"/>
+                <path d="m92 97 170 117 112-72M124 222l250-80 88-51"/>
+              </g>
+              <g class="flow-lines" fill="none" stroke="#d8f6a4" stroke-width="1.5" stroke-linecap="round">
+                <path d="M92 97 202 139 283 91 374 142 462 91"/>
+                <path d="m124 222 88 112 62-83 104 96"/>
+                <path d="m202 139 10 195 50-83 21-160"/>
+              </g>
+              <g class="network-nodes">
+                <circle class="node node-muted" cx="92" cy="97" r="5"/>
+                <circle class="node node-bright" cx="202" cy="139" r="7"/>
+                <circle class="node node-muted" cx="283" cy="91" r="5"/>
+                <circle class="node node-bright" cx="374" cy="142" r="8"/>
+                <circle class="node node-muted" cx="462" cy="91" r="5"/>
+                <circle class="node node-bright" cx="124" cy="222" r="7"/>
+                <circle class="node node-core" cx="262" cy="214" r="15"/>
+                <circle class="node node-muted" cx="374" cy="251" r="5"/>
+                <circle class="node node-bright" cx="462" cy="313" r="7"/>
+                <circle class="node node-muted" cx="212" cy="334" r="5"/>
+                <circle class="node node-bright" cx="316" cy="251" r="8"/>
+                <circle class="node node-muted" cx="392" cy="346" r="5"/>
+              </g>
+              <g class="scene-labels">
+                <text x="54" y="77">PEOPLE</text>
+                <text x="393" y="128">AI SYSTEMS</text>
+                <text x="390" y="370">INSTITUTIONS</text>
+                <text x="227" y="249">SHARED<br>CAPABILITY</text>
+              </g>
+              <g class="signal-points" aria-hidden="true">
+                <circle r="3" cx="92" cy="97"><animateMotion dur="5s" repeatCount="indefinite" path="M0 0 110 42 191 -6 282 45"/></circle>
+                <circle r="2.5" cx="124" cy="222"><animateMotion dur="6s" repeatCount="indefinite" path="M0 0 88 112 150 29 254 125"/></circle>
+                <circle r="2.5" cx="202" cy="139"><animateMotion dur="4.5s" repeatCount="indefinite" path="M0 0 10 195 60 112 81 -48"/></circle>
+              </g>
+            </svg>
+            <div class="equation-chip"><span class="equation-label">NETWORK DYNAMICS</span><span class="equation">ẋ = (gA − I)x</span></div>
+            <div class="scene-caption">Outcomes emerge from the connections,<br>not from the tool alone.</div>
+          </div>
+          <div class="visual-bottomline"><span>CAPABILITY <b>↗</b> ALLOCATION <b>↗</b> RESILIENCE</span><span>01 — 06</span></div>
+        </div>
+      </section>
+
+      <section class="signal-strip" aria-label="Research snapshot">
+        <div class="page-shell signal-grid">
+          <div><span class="signal-number">06</span><span class="signal-label">connected<br>research areas</span></div>
+          <div><span class="signal-number">705</span><span class="signal-label">independent<br>verification checks</span></div>
+          <div><span class="signal-number">01</span><span class="signal-label">shared question:<br>who benefits?</span></div>
+          <p>Not a forecast. A framework for making better choices under uncertainty.</p>
+        </div>
+      </section>
+
+      <section class="section page-shell" id="research">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow section-kicker"><span>01</span> THE RESEARCH MAP</div>
+            <h2>One system.<br><em>Many moving parts.</em></h2>
+          </div>
+          <p class="section-intro">The work connects individual capability to organizational decisions and economy-wide resilience. Each layer has its own evidence, assumptions, and limits.</p>
+        </div>
+        <div class="research-grid">
+          <article class="research-card research-card-large">
+            <div class="card-top"><span class="card-index">01 / CAPABILITY</span><span class="card-icon" aria-hidden="true">↗</span></div>
+            <div class="mini-visual capability-visual" aria-hidden="true">
+              <div class="cap-line"></div><div class="cap-point"></div><div class="cap-floor"></div>
+              <span class="cap-label label-human">independent practice</span><span class="cap-label label-ai">AI assistance</span>
+            </div>
+            <h3>Keep people in the loop.<br><em>And in the learning.</em></h3>
+            <p>Capability can be built or displaced by how work is allocated. The model makes independent practice a design constraint rather than an afterthought.</p>
+            <a class="card-link" href="#model">Explore the capability trade-off <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="research-card research-card-ink">
+            <div class="card-top"><span class="card-index">02 / NETWORKS</span><span class="card-icon" aria-hidden="true">⌘</span></div>
+            <div class="mini-network" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              <svg viewBox="0 0 300 90"><path d="M10 60 52 21 93 52 133 20 177 62 218 29 278 54M52 21l40 56 41-57 44 42 41-33 60 25M10 60l82 17 85-15 101-8"/></svg>
+            </div>
+            <h3>Architecture<br>shapes the shock.</h3>
+            <p>Shared dependencies can turn small disruptions into correlated failures. Topology and fallback capacity matter.</p>
+            <a class="card-link" href="#evidence">See the resilience evidence <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="research-card research-card-wide">
+            <div class="card-top"><span class="card-index">03 / ALLOCATION</span><span class="card-icon" aria-hidden="true">∑</span></div>
+            <div class="allocation-bars" aria-hidden="true">
+              <div><span>Human-led</span><i style="--bar:76%"></i><b>H</b></div>
+              <div><span>Hybrid</span><i style="--bar:59%"></i><b>H + AI</b></div>
+              <div><span>Autonomous</span><i style="--bar:39%"></i><b>AI</b></div>
+            </div>
+            <h3>There is no one-size-fits-all task mix.</h3>
+            <p>Optimize the whole decision: investment, task assignment, human oversight, and fallback—not automation in isolation.</p>
+            <a class="card-link" href="#model">Open the worked scenario <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="evidence-section" id="evidence">
+        <div class="page-shell">
+          <div class="section-heading evidence-heading">
+            <div>
+              <div class="eyebrow section-kicker"><span>02</span> THE EVIDENCE DASHBOARD</div>
+              <h2>Signals, not<br><em>silver bullets.</em></h2>
+            </div>
+            <p class="section-intro">A compact view of what the completed analyses do—and do not—tell us. Findings below are scoped to their samples and methods.</p>
+          </div>
+          <div class="dashboard-grid">
+            <article class="data-card data-card-feature">
+              <div class="data-card-head"><span>CREATIVE COLLABORATION</span><span class="data-period">EXPERIMENTAL RATINGS</span></div>
+              <div class="data-main"><strong>+0.453</strong><span>rated usefulness<br>five ideas vs. control</span></div>
+              <div class="confidence-chart" role="img" aria-label="95 percent confidence interval from 0.150 to 0.756, estimate 0.453">
+                <div class="axis-labels"><span>0</span><span>0.3</span><span>0.6</span><span>0.9</span></div>
+                <div class="axis-line"><i></i><b></b></div>
+                <div class="interval-label"><span>95% interval</span><b>0.150 — 0.756</b></div>
+              </div>
+              <p class="data-note">Crossed evaluator/story clustering · adjusted p = .014. Novelty is less robust after adjustment.</p>
+              <a class="data-source" href="results/creativity/rating_contrasts.csv">Open computed contrasts <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="data-card data-card-dark">
+              <div class="data-card-head"><span>COMMON-MODE OUTAGE</span><span class="data-period">ILLUSTRATIVE MODEL</span></div>
+              <div class="data-main"><strong>20<span class="unit">×</span></strong><span>variance under<br>common exposure</span></div>
+              <div class="variance-bars" role="img" aria-label="Same mean of one: independent variance 0.95, common exposure variance 19">
+                <div><span>Independent</span><i style="--value:5%"></i><b>0.95</b></div>
+                <div><span>Common shock</span><i style="--value:100%"></i><b>19.0</b></div>
+              </div>
+              <p class="data-note">Same expected number of outages; shared exposure increases tail risk. Scenario math, not an observed forecast.</p>
+              <a class="data-source" href="results/summary.json">Open model results <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="data-card">
+              <div class="data-card-head"><span>WORK TASKS</span><span class="data-period">HISTORICAL RELEASE</span></div>
+              <div class="data-main"><strong>56.9%</strong><span>augmentation among<br>classified interactions</span></div>
+              <div class="split-bar" role="img" aria-label="56.9 percent augmentation, 43.1 percent automation among classified interactions"><i></i><b></b></div>
+              <div class="bar-legend"><span><i class="legend-augment"></i>Augmentation</span><span><i class="legend-automate"></i>Automation</span></div>
+              <p class="data-note">3,365 tasks in the March 2025 provider-selected table. Not a workforce estimate; classifications are conditional.</p>
+              <a class="data-source" href="results/empirical/summary.json">Open release summary <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="data-card data-card-market">
+              <div class="data-card-head"><span>INVESTMENT PRESSURE</span><span class="data-period">SEC FINANCIAL PANEL</span></div>
+              <div class="market-comparison">
+                <div><span>MICROSOFT</span><b>26.8%</b><i>→</i><strong>47.4%</strong><small>cash investment / CFO · FY22 → FY25</small></div>
+                <div><span>ALPHABET</span><b>34.4%</b><i>→</i><strong>55.5%</strong><small>cash investment / CFO · FY22 → FY25</small></div>
+              </div>
+              <p class="data-note">Heterogeneous investment pressure across the cohort—not proof of an AI bubble or causal returns.</p>
+              <a class="data-source" href="EMPIRICAL_VERIFICATION.md">Open market evidence notes <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="data-card">
+              <div class="data-card-head"><span>INDUSTRY INPUT EXPOSURE</span><span class="data-period">2017 BEA BENCHMARK</span></div>
+              <div class="industry-comparison">
+                <div><span>SOFTWARE PUBLISHING</span><b>18.08%</b><i style="--industry-bar:100%"></i></div>
+                <div><span>HOSPITALS</span><b>0.88%</b><i style="--industry-bar:5%"></i></div>
+              </div>
+              <p class="data-note">ICT input spending / gross output. Purchased inputs are not task-level AI exposure or an automation forecast.</p>
+              <a class="data-source" href="results/industry_network/industry_profiles.csv">Open industry profiles <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="data-card">
+              <div class="data-card-head"><span>PERCEIVED IMPACT</span><span class="data-period">DESCRIPTIVE SURVEY</span></div>
+              <div class="data-main"><strong>+2.552</strong><span>paired item<br>difference · 600 respondents</span></div>
+              <div class="perception-interval"><span>95% interval</span><b>2.323 — 2.780</b></div>
+              <p class="data-note">Items vary both assistance and acknowledgment; this contrast does not identify a causal disclosure effect.</p>
+              <a class="data-source" href="results/creativity/perceptions.json">Open perception results <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
+          <div class="dashboard-footnote"><span class="tiny-star" aria-hidden="true">✳</span> Follow each card to its computed output. <a href="EMPIRICAL_VERIFICATION.md">Read the verification notes <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </section>
+
+      <section class="model-section page-shell" id="model">
+        <div class="section-heading model-heading">
+          <div>
+            <div class="eyebrow section-kicker"><span>03</span> THE INTERACTIVE MODEL</div>
+            <h2>Turn a constraint.<br><em>Watch the system respond.</em></h2>
+          </div>
+          <p class="section-intro">A hypothetical engineering-services team. Adjust the minimum independent-capability requirement and inspect the model’s optimized allocation.</p>
+        </div>
+
+        <div class="model-panel">
+          <div class="model-chart-side">
+            <div class="chart-heading">
+              <div><span class="chart-eyebrow">ANNUAL SCENARIO SURPLUS</span><strong>Capability floor sensitivity</strong></div>
+              <span class="deterministic-tag"><i></i> DETERMINISTIC SCENARIO</span>
+            </div>
+            <div class="chart-wrap">
+              <svg id="sensitivity-chart" viewBox="0 0 680 300" role="img" aria-labelledby="chart-title chart-desc">
+                <title id="chart-title">Optimized surplus decreases as the minimum independent-capability floor rises</title>
+                <desc id="chart-desc">A sensitivity curve derived from 31 deterministic scenarios between a 50 and 80 percent capability floor.</desc>
+                <g class="chart-grid">
+                  <line x1="62" y1="42" x2="646" y2="42"/><line x1="62" y1="85" x2="646" y2="85"/>
+                  <line x1="62" y1="128" x2="646" y2="128"/><line x1="62" y1="171" x2="646" y2="171"/>
+                  <line x1="62" y1="213" x2="646" y2="213"/>
+                </g>
+                <g class="chart-axis-labels">
+                  <text x="51" y="46">1.4</text><text x="51" y="89">1.3</text><text x="51" y="132">1.2</text><text x="51" y="175">1.1</text><text x="51" y="217">1.0</text>
+                  <text x="62" y="250">50%</text><text x="257" y="250">60%</text><text x="451" y="250">70%</text><text x="625" y="250">80%</text>
+                  <text x="62" y="282" class="axis-title">MINIMUM INDEPENDENT CAPABILITY</text>
+                  <text x="645" y="27" text-anchor="end" class="axis-title">SURPLUS (MODEL UNITS)</text>
+                </g>
+                <path id="chart-area" class="chart-area" d=""/>
+                <path id="chart-line" class="chart-line" d=""/>
+                <line id="chart-cursor" class="chart-cursor" x1="256" y1="42" x2="256" y2="213"/>
+                <circle id="chart-point-halo" class="chart-point-halo" cx="256" cy="100" r="11"/>
+                <circle id="chart-point" class="chart-point" cx="256" cy="100" r="5"/>
+                <g id="chart-tooltip" class="chart-tooltip" transform="translate(270 58)">
+                  <rect width="126" height="46" rx="8"/>
+                  <text id="tooltip-floor" x="12" y="19">60% capability</text>
+                  <text id="tooltip-surplus" x="12" y="36">1.317 surplus units</text>
+                </g>
+              </svg>
+            </div>
+            <div class="chart-caption"><span><i class="legend-line"></i> Optimized surplus</span><span>31 solved scenarios · 50–80% floor</span></div>
+          </div>
+          <aside class="model-controls">
+            <div class="control-topline"><span>SCENARIO CONTROL</span><span class="scenario-index">01 / 01</span></div>
+            <label for="capability-slider">Required independent capability</label>
+            <div class="slider-output"><output id="capability-value" for="capability-slider">60%</output><span>of task capacity</span></div>
+            <input id="capability-slider" type="range" min="0" max="30" value="10" step="1" aria-describedby="model-disclaimer">
+            <div class="slider-ticks"><span>50%</span><span>65%</span><span>80%</span></div>
+            <div class="control-divider"></div>
+            <div class="allocation-title">OPTIMIZED TASK MIX <span>SHARE</span></div>
+            <div class="mix-row"><div><span>Autonomous</span><b id="autonomous-value">36.1%</b></div><i class="mix-track"><b id="autonomous-bar" style="width:36.1%"></b></i></div>
+            <div class="mix-row"><div><span>Fallback capacity</span><b id="fallback-value">13.1%</b></div><i class="mix-track mix-track-muted"><b id="fallback-bar" style="width:13.1%"></b></i></div>
+            <div class="model-surplus"><span>ANNUAL SCENARIO SURPLUS</span><strong id="surplus-value">1.317</strong><small>normalized model units</small></div>
+            <p id="model-disclaimer" class="model-disclaimer">Hypothetical engineering-services team; 100,000-unit budget. Coefficients are illustrative, not a calibrated forecast.</p>
+          </aside>
+        </div>
+        <div class="equation-note"><span class="equation-note-mark" aria-hidden="true">∫</span><p><strong>The design principle</strong> — Optimize the joint system, subject to the capabilities and resilience we want to preserve.</p><span class="equation-note-formula">max W(x) &nbsp; s.t. &nbsp; H(x) ≥ H<sub>min</sub></span></div>
+      </section>
+
+      <section class="closing-section">
+        <div class="page-shell closing-layout">
+          <div><div class="eyebrow"><span>04</span> A NOTE ON INTERPRETATION</div><h2>Evidence is a<br><em>starting point.</em></h2></div>
+          <div class="closing-copy">
+            <p>These analyses combine empirical replications, descriptive data, and explicitly hypothetical models. They do not establish universal specialist advantage, an AI bubble, economy-wide instability thresholds, or causal workforce effects.</p>
+            <p>Instead, they offer a practical lens: look at task design, human capability, shared dependencies, and who captures the gains—together.</p>
+            <a class="button button-light" href="https://github.com/Samsomyajit/human-ai-mutualism" target="_blank" rel="noreferrer">Explore code &amp; results <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer page-shell">
+      <a class="wordmark footer-wordmark" href="#top">
+        <span class="wordmark-symbol" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>HUMAN–AI<br>MUTUALISM</span>
+      </a>
+      <span>Capability · Networks · Collective resilience</span>
+      <a href="EMPIRICAL_VERIFICATION.md">Evidence &amp; limitations <span aria-hidden="true">↗</span></a>
+      <span class="footer-year">Research materials · 2026</span>
+    </footer>
+  </body>
+</html>
