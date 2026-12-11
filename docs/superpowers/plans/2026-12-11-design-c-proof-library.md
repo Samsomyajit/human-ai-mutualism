@@ -28,7 +28,7 @@
 1. **Saved theme value is malformed or unavailable:** invalid storage must fall back to system preference, then light. Test valid/invalid/missing preference.
 2. **System theme changes after page load:** an unpinned theme should respond to media-query changes; a manually saved theme should not be overridden. Test both cases.
 3. **Narrow viewport and keyboard-only navigation:** menu state, focus and aria-expanded must remain correct. Test markup hooks and toggle logic.
-4. **Proof source has incomplete or malformed TeX:** raw notation must remain visible if KaTeX fails; code blocks must not be parsed as math. Test render configuration and fallback behavior.
+4. **Proof source has incomplete or malformed TeX:** raw notation must remain visible if KaTeX fails; code blocks must not be parsed as math. Test render configuration, missing-KaTeX fallback and pre/code exclusion.
 5. **Search/filter combinations and unknown related IDs:** empty search, no matches and combined filters must not crash or produce dead links. Test filter predicate and related-ID integrity.
 
 ---
@@ -128,7 +128,7 @@
 - Consumes: `theorems` from Task 3 and shared theme module from Task 1.
 - Produces: `filterTheorems(theorems, { query, topic })` plus searchable theorem list, topic filters, theorem detail sections, proof expand/collapse, source labels, related-result links and accessible result count.
 
-- [ ] **Step 1: Write failing tests** for `filterTheorems` covering case-insensitive search, topic-only filtering, combined search/topic filters, empty query and zero matches. Extend page-contract tests for KaTeX CSS/JS, delimiters, labelled search, topic controls, theorem-list mount point, noscript message and theme toggle.
+- [ ] **Step 1: Write failing tests** for `filterTheorems` covering case-insensitive search, topic-only filtering, combined search/topic filters, empty query and zero matches. Extend page-contract tests for KaTeX CSS/JS, delimiters, labelled search, topic controls, theorem-list mount point, noscript message, theme toggle, guarded KaTeX availability and `pre`/`code` exclusion.
 - [ ] **Step 2: Run** `node --test tests/proofs.test.mjs tests/site-contract.test.mjs`; expected: FAIL because the filter helper and proof page do not exist.
 - [ ] **Step 3: Create** the proof page shell with shared navigation, theme control, semantic main/aside landmarks and a responsive two-column index/detail layout.
 - [ ] **Step 4: Create** safe DOM rendering from structured records using text nodes/textContent. Use native `details/summary` for proof expansion; never place raw proof strings in `innerHTML`.
