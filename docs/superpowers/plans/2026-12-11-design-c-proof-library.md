@@ -39,6 +39,7 @@
 - Modify `styles.css`: tokenise theme-sensitive surfaces and add complete dark-theme, theme-toggle and mobile-navigation styles.
 - Create `assets/js/theme.mjs`: pure theme resolution plus browser theme initialization/persistence.
 - Create `assets/js/navigation.mjs`: accessible mobile-navigation state and event handling.
+- Create `assets/js/site-shell.mjs`: shared theme and navigation bootstrap used by both pages.
 - Create `proofs.html`: standalone proof-library page sharing global identity, navigation and theme.
 - Create `proofs.css`: theorem index, proof reading layout, responsive details and theme-aware mathematical surfaces.
 - Create `proofs.js`: safe DOM rendering, search, topic filters, related links and KaTeX auto-render.
@@ -83,6 +84,7 @@
 - Modify: `index.html`
 - Modify: `styles.css`
 - Create: `assets/js/navigation.mjs`
+- Create: `assets/js/site-shell.mjs`
 - Create: `tests/navigation.test.mjs`
 - Create: `tests/site-contract.test.mjs`
 

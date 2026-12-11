@@ -539,3 +539,182 @@ input[type="range"]::-moz-range-thumb { width: 12px; height: 12px; border-radius
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal-on-scroll { opacity: 1; transform: none; }
 }
+
+/* Shared theme controls and mobile navigation */
+.topbar-actions { display: flex; align-items: center; gap: 12px; margin-left: auto; }
+.theme-toggle {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 39px; padding: 0 13px; border: 1px solid var(--line); border-radius: 999px;
+  background: transparent; color: var(--ink); font-size: 10px; font-weight: 700;
+  transition: background .2s ease, border-color .2s ease, color .2s ease;
+}
+.theme-toggle:hover { background: var(--paper-2); border-color: var(--teal); }
+.theme-toggle-icon { color: var(--teal); font-size: 15px; line-height: 1; }
+.mobile-menu {
+  display: none; width: 39px; height: 39px; place-items: center; border: 1px solid var(--line);
+  border-radius: 50%; background: transparent; color: var(--ink); font-size: 18px;
+}
+:focus-visible { outline: 3px solid color-mix(in srgb, var(--teal) 70%, transparent); outline-offset: 3px; }
+[hidden] { display: none !important; }
+
+/* Light/dark design tokens */
+:root { color-scheme: light; }
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #edf3ef;
+  --ink-2: #d8e5df;
+  --muted: #a9b9b3;
+  --paper: #101b22;
+  --paper-2: #1e3038;
+  --white: #17262e;
+  --line: #31454d;
+  --green: #c8e69b;
+  --green-deep: #a9c985;
+  --teal: #78bdb3;
+  --blue: #83a9c8;
+  --orange: #e6a477;
+  --purple: #b6a8d5;
+  --shadow: 0 22px 60px rgba(0, 0, 0, .22);
+}
+html[data-theme="dark"] body { background: var(--paper); color: var(--ink); }
+html[data-theme="dark"] .topbar { background: rgba(16, 27, 34, .91); border-color: rgba(222, 239, 230, .11); }
+html[data-theme="dark"] .main-nav a { color: #b5c7c0; }
+html[data-theme="dark"] .topbar-cta { border-color: #40565c; color: #e6efea; }
+html[data-theme="dark"] .topbar-cta:hover { background: #e7f0e8; color: #172a31; border-color: #e7f0e8; }
+html[data-theme="dark"] .theme-toggle,
+html[data-theme="dark"] .mobile-menu { border-color: #40565c; color: #e6efea; }
+html[data-theme="dark"] .theme-toggle:hover,
+html[data-theme="dark"] .mobile-menu:hover { background: #243941; }
+html[data-theme="dark"] .eyebrow,
+html[data-theme="dark"] .section-index,
+html[data-theme="dark"] .lab-overline { color: #9bb0a8; }
+html[data-theme="dark"] .eyebrow-divider { color: #718982; }
+html[data-theme="dark"] .button-quiet { border-color: #40565c; background: rgba(255,255,255,.025); color: #e8f0eb; }
+html[data-theme="dark"] .button-quiet:hover { background: #233a41; }
+html[data-theme="dark"] .hero-principle { color: #a9b9b3; }
+html[data-theme="dark"] .hero-principle strong { color: #edf3ef; }
+html[data-theme="dark"] .principle-symbol { border-color: #425b58; }
+html[data-theme="dark"] .research-card { background: #17262e; border-color: #31454d; }
+html[data-theme="dark"] .research-card-feature { background: #1d302f; }
+html[data-theme="dark"] .research-card-top { color: #9fb3aa; }
+html[data-theme="dark"] .research-card p { color: #b0c0ba; }
+html[data-theme="dark"] .capability-graphic,
+html[data-theme="dark"] .network-graphic,
+html[data-theme="dark"] .market-graphic,
+html[data-theme="dark"] .creativity-graphic,
+html[data-theme="dark"] .cooperation-graphic { border-color: #3a504e; }
+html[data-theme="dark"] .capability-axis { background: #4b625a; }
+html[data-theme="dark"] .capability-graphic > span,
+html[data-theme="dark"] .market-graphic b,
+html[data-theme="dark"] .cooperation-graphic span { color: #9eb2a9; }
+html[data-theme="dark"] .allocation-graphic span { color: #243b42; }
+html[data-theme="dark"] .evidence-section { background: #17262d; }
+html[data-theme="dark"] .filter-button { border-color: #40565b; background: rgba(255,255,255,.035); color: #b6c6bf; }
+html[data-theme="dark"] .filter-button:hover,
+html[data-theme="dark"] .filter-button.is-active { background: #2b4549; border-color: #648c82; color: #f0f5ef; }
+html[data-theme="dark"] .dashboard-caption { color: #a0b2aa; }
+html[data-theme="dark"] .data-card { background: #1b2b33; border-color: #344950; }
+html[data-theme="dark"] .data-card-market { background: #2a302f; }
+html[data-theme="dark"] .data-card-top,
+html[data-theme="dark"] .company-metrics span,
+html[data-theme="dark"] .industry-metrics span { color: #a8b9b1; }
+html[data-theme="dark"] .data-tag,
+html[data-theme="dark"] .data-number-row > span,
+html[data-theme="dark"] .interval-scale,
+html[data-theme="dark"] .interval-values,
+html[data-theme="dark"] .stack-legend,
+html[data-theme="dark"] .company-metrics small,
+html[data-theme="dark"] .data-note { color: #a9bab3; }
+html[data-theme="dark"] .interval-track,
+html[data-theme="dark"] .stacked-viz,
+html[data-theme="dark"] .industry-metrics i { background: #34474a; }
+html[data-theme="dark"] .data-source { border-color: #3a4d52; color: #b8d5c8; }
+html[data-theme="dark"] .company-metrics > div + div { border-color: #465451; }
+html[data-theme="dark"] .perception-viz { background: #263b3d; }
+html[data-theme="dark"] .perception-viz span { color: #b1c0b8; }
+html[data-theme="dark"] .dashboard-footer { border-color: #3b4f50; color: #aabbb3; }
+html[data-theme="dark"] .lab-shell { background: #17262e; border-color: #31454d; }
+html[data-theme="dark"] .lab-tabs { background: #1b2b33; border-color: #31454d; }
+html[data-theme="dark"] .lab-tab { color: #a8bab2; }
+html[data-theme="dark"] .lab-tab.is-active { color: #edf3ef; }
+html[data-theme="dark"] .lab-panel-heading p { color: #aebeb7; }
+html[data-theme="dark"] .chart-panel,
+html[data-theme="dark"] .network-visual-panel,
+html[data-theme="dark"] .shock-visual-panel,
+html[data-theme="dark"] .sharing-panel { background: #1d2d35; border-color: #3a4d54; }
+html[data-theme="dark"] .chart-panel-head span:first-child,
+html[data-theme="dark"] .visual-panel-top > span:first-child,
+html[data-theme="dark"] .model-status,
+html[data-theme="dark"] .chart-legend,
+html[data-theme="dark"] .range-labels { color: #9eb1a9; }
+html[data-theme="dark"] .chart-grid-lines line { stroke: #3b4d53; }
+html[data-theme="dark"] .chart-axis-text,
+html[data-theme="dark"] .chart-axis-text .axis-caption { fill: #9eb1a9; }
+html[data-theme="dark"] .chart-legend span:first-child { color: #c0d1c8; }
+html[data-theme="dark"] .control-panel { background: #21343a; border-color: #3b5054; }
+html[data-theme="dark"] .control-panel-top,
+html[data-theme="dark"] .allocation-readout-title,
+html[data-theme="dark"] .control-value span,
+html[data-theme="dark"] .surplus-readout small,
+html[data-theme="dark"] .equation-strip > div:nth-child(2) span,
+html[data-theme="dark"] .equation-strip > div:nth-child(2) small,
+html[data-theme="dark"] .equation-strip > p { color: #a6b8b0; }
+html[data-theme="dark"] .control-panel label,
+html[data-theme="dark"] .mix-item > div,
+html[data-theme="dark"] .network-growth-row,
+html[data-theme="dark"] .protection-row,
+html[data-theme="dark"] .shock-stat,
+html[data-theme="dark"] .share-row span { color: #c0cec7; }
+html[data-theme="dark"] .control-panel-top,
+html[data-theme="dark"] .control-separator,
+html[data-theme="dark"] .equation-strip,
+html[data-theme="dark"] .shock-toggle,
+html[data-theme="dark"] .shock-stat { border-color: #3b5054; }
+html[data-theme="dark"] .mix-item > i,
+html[data-theme="dark"] .protection-row i,
+html[data-theme="dark"] .shock-risk-meter i,
+html[data-theme="dark"] .share-row > i { background: #3b5054; }
+html[data-theme="dark"] .network-controls select,
+html[data-theme="dark"] .shock-button { background: #17262e; border-color: #455b5e; color: #dce8e1; }
+html[data-theme="dark"] .shock-visual-panel .shock-caption,
+html[data-theme="dark"] .shock-explanation,
+html[data-theme="dark"] .sharing-panel > p,
+html[data-theme="dark"] .game-payoffs,
+html[data-theme="dark"] .lab-disclaimer { color: #a8b9b1; }
+html[data-theme="dark"] .shock-stat-highlight,
+html[data-theme="dark"] .cooperation-threshold { background: #2b403d; color: #c0d1c5; }
+html[data-theme="dark"] .cooperation-status { background: #263e37; color: #c2e0b4; }
+html[data-theme="dark"] .cooperation-status span { color: #a9c7a2; }
+html[data-theme="dark"] .cooperation-status.is-not-sustained { background: #49352c; color: #f0b58a; }
+html[data-theme="dark"] .cooperation-status.is-not-sustained span { color: #e3ae8d; }
+html[data-theme="dark"] .equation-symbol { background: #2c413b; }
+html[data-theme="dark"] .state-pill { background: #2b4037; color: #c5dfb4; }
+html[data-theme="dark"] .state-pill.is-unstable { background: #49372d; color: #f0b58a; }
+html[data-theme="dark"] .repository-card { background: #1d302f; border: 1px solid #344a49; }
+html[data-theme="dark"] .repository-orbit { border-color: #48605a; }
+html[data-theme="dark"] .repository-orbit:before,
+html[data-theme="dark"] .repository-orbit:after { border-color: #48605a; }
+html[data-theme="dark"] .repository-copy > p { color: #b0c0b8; }
+html[data-theme="dark"] .site-footer { background: #111f26; border-color: #2e4248; }
+html[data-theme="dark"] .footer-inner > span,
+html[data-theme="dark"] .footer-inner > a:not(.brand) { color: #a0b2aa; }
+html[data-theme="dark"] .footer-inner > a:not(.brand) { color: #b7d5c6; }
+html[data-theme="dark"] .noscript-note { background: #44372b; color: #f0c59e; }
+
+@media (max-width: 760px) {
+  .topbar-actions { gap: 8px; }
+  .topbar-cta { display: none; }
+  .theme-toggle { min-height: 37px; width: 39px; padding: 0; }
+  .theme-toggle [data-theme-label] { display: none; }
+  .mobile-menu { display: inline-grid; }
+  .main-nav.is-open {
+    display: flex; position: absolute; top: 100%; left: 0; right: 0; margin: 0;
+    padding: 10px 18px 16px; flex-direction: column; align-items: stretch; gap: 0;
+    background: var(--paper); border-bottom: 1px solid var(--line); box-shadow: var(--shadow);
+  }
+  .main-nav.is-open a { padding: 14px 8px; border-bottom: 1px solid var(--line); color: var(--ink); }
+  .main-nav.is-open a:last-child { border-bottom: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .theme-toggle, .mobile-menu { transition: none; }
+}
