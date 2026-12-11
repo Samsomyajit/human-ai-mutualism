@@ -718,3 +718,15 @@ html[data-theme="dark"] .noscript-note { background: #44372b; color: #f0c59e; }
 @media (prefers-reduced-motion: reduce) {
   .theme-toggle, .mobile-menu { transition: none; }
 }
+
+/* Preserve contrast for components whose original palette uses the ink token. */
+html[data-theme="dark"] .brand-mark { background: #243b42; }
+html[data-theme="dark"] .hero-art { background: #172a31; }
+html[data-theme="dark"] .metric-ribbon { background: #172a31; }
+html[data-theme="dark"] .research-card-dark { background: #243b42; border-color: #243b42; }
+html[data-theme="dark"] .boundaries-section { background: #172a31; }
+html[data-theme="dark"] .button-primary { background: #d6e9d1; border-color: #d6e9d1; color: #172a31; }
+html[data-theme="dark"] .button-primary:hover { background: #c8e69b; }
+html[data-theme="dark"] .button-primary span { color: #172a31; }
+html[data-theme="dark"] .chart-tooltip rect { fill: #172a31; }
+html[data-theme="dark"] .repository-orbit b { background: #243b42; }
