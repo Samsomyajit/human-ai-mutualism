@@ -134,7 +134,7 @@
 - [x] **Step 2: Run** `node --test tests/proofs.test.mjs tests/site-contract.test.mjs`; confirmed RED before creating the page and filter helper.
 - [x] **Step 3: Create** the proof page shell with shared navigation, theme control, semantic main/aside landmarks and a responsive two-column index/detail layout.
 - [x] **Step 4: Create** safe DOM rendering from structured records using text nodes/textContent. Use native `details/summary` for proof expansion; never place raw proof strings in `innerHTML`.
-- [ ] **Step 5: Implement** `filterTheorems(theorems, { query = "", topic = "all" })` in `proofs/library-utils.mjs`; add search and topic filtering that compose, handle empty/no-match input, preserve stable theorem anchors and update an `aria-live` result count.
+- [x] **Step 5: Implement** `filterTheorems(theorems, { query = "", topic = "all" })` in `proofs/library-utils.mjs`; add search and topic filtering that compose, handle empty/no-match input, preserve stable theorem anchors and update an `aria-live` result count.
 - [x] **Step 6: Add** related-result navigation and a graceful math-render fallback. Use KaTeX 0.19.1 pinned CDN assets with the official SRI values; render `\\(...\\)` and `\\[...\\]`, while excluding `pre` and `code`.
 - [x] **Step 7: Add** proof-page styles for both themes, readable equation overflow, long-proof line length, mobile stacking, focus visibility and reduced motion.
 - [x] **Step 8: Run** `node --test`; GitHub Actions run #6 passed all 25 tests against the committed repository source.
