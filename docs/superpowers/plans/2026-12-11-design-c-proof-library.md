@@ -1,6 +1,6 @@
 # Design C and Proof Library Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [x]`) syntax for tracking.
 
 **Goal:** Upgrade the existing Human–AI Mutualism static website with a complete light/dark design system and a searchable, mathematically deep proof library while preserving current scientific content and interactions.
 
@@ -66,17 +66,17 @@
 - Produces `applyTheme(root, theme, themeColorMeta)` which sets `root.dataset.theme` and the theme-color meta content.
 - Produces `initTheme({ root, storage, mediaQuery, toggleButton, themeColorMeta })` which applies initial theme, persists manual toggles and returns a cleanup function.
 
-- [ ] **Step 1: Write failing tests** for:
+- [x] **Step 1: Write failing tests** for:
   - `resolveTheme("dark", "light") === "dark"`.
   - `resolveTheme(null, "dark") === "dark"`.
   - `resolveTheme("invalid", "light") === "light"`.
   - `nextTheme("light") === "dark"` and inverse.
   - `applyTheme` writes the root attribute and browser theme-color value.
   - An unpinned theme follows a system preference change; a saved manual theme does not.
-- [ ] **Step 2: Run** `node --test tests/theme.test.mjs`; expected: FAIL because the theme module does not exist.
-- [ ] **Step 3: Implement** the pure functions and browser initializer in `assets/js/theme.mjs`; guard optional browser APIs and never persist the system-derived default as a manual preference.
-- [ ] **Step 4: Run** `node --test tests/theme.test.mjs`; expected: all theme unit tests pass.
-- [ ] **Step 5: Commit** as `feat: add tested theme foundation`.
+- [x] **Step 2: Run** `node --test tests/theme.test.mjs`; confirmed RED before implementing the theme module.
+- [x] **Step 3: Implement** the pure functions and browser initializer in `assets/js/theme.mjs`; guard optional browser APIs and never persist the system-derived default as a manual preference.
+- [x] **Step 4: Run** `node --test tests/theme.test.mjs`; passed: theme unit tests passed.
+- [x] **Step 5: Commit** as `feat: add tested theme foundation`.
 
 ### Task 2: Apply Design C to the homepage and shared navigation
 
@@ -92,12 +92,12 @@
 - Consumes: `initTheme` from Task 1.
 - Produces: `initMobileNavigation({ button, nav })` and `setMobileMenuOpen(button, nav, open)`; accessible `#theme-toggle`, `#main-nav`, `#mobile-menu-toggle`, and a `proofs.html` navigation link.
 
-- [ ] **Step 1: Write failing tests** for `setMobileMenuOpen` and `initMobileNavigation`: open/close updates `aria-expanded`, the nav open state, Escape closes and returns focus, and selecting a nav link closes the menu. Extend site-contract checks for theme script, named theme button, `aria-controls`, `aria-expanded`, Proofs route and retained homepage anchors.
-- [ ] **Step 2: Run** `node --test tests/navigation.test.mjs tests/site-contract.test.mjs`; expected: FAIL because navigation module and homepage hooks do not exist.
-- [ ] **Step 3: Update** the header markup and load the theme and navigation modules. Replace the mobile menu's current scroll-only behaviour with an accessible open/close menu. Keep existing hero, six research cards, evidence cards, lab panels, methods and repository links.
-- [ ] **Step 4: Add** dark-theme custom-property overrides for all existing page surfaces, cards, text, borders, evidence charts, controls, lab panels and footer. Add visible focus states and reduced-motion-safe transitions.
-- [ ] **Step 5: Run** `node --test tests/navigation.test.mjs tests/site-contract.test.mjs tests/theme.test.mjs`; expected: PASS.
-- [ ] **Step 6: Commit** as `feat: add responsive dual-theme homepage`.
+- [x] **Step 1: Write failing tests** for `setMobileMenuOpen` and `initMobileNavigation`: open/close updates `aria-expanded`, the nav open state, Escape closes and returns focus, and selecting a nav link closes the menu. Extend site-contract checks for theme script, named theme button, `aria-controls`, `aria-expanded`, Proofs route and retained homepage anchors.
+- [x] **Step 2: Run** `node --test tests/navigation.test.mjs tests/site-contract.test.mjs`; confirmed RED before implementing navigation and homepage hooks.
+- [x] **Step 3: Update** the header markup and load the theme and navigation modules. Replace the mobile menu's current scroll-only behaviour with an accessible open/close menu. Keep existing hero, six research cards, evidence cards, lab panels, methods and repository links.
+- [x] **Step 4: Add** dark-theme custom-property overrides for all existing page surfaces, cards, text, borders, evidence charts, controls, lab panels and footer. Add visible focus states and reduced-motion-safe transitions.
+- [x] **Step 5: Run** `node --test tests/navigation.test.mjs tests/site-contract.test.mjs tests/theme.test.mjs`; passed: navigation, theme and homepage contract tests passed.
+- [x] **Step 6: Commit** as `feat: add responsive dual-theme homepage`.
 
 ### Task 3: Create the source-grounded theorem registry
 
@@ -113,8 +113,8 @@
 - [x] **Step 1: Write failing registry tests** requiring exactly the 20 source IDs, valid original kinds, non-empty title/source/assumptions/statement/proof, unique IDs, and every related ID to resolve.
 - [x] **Step 2: Run** `node --test tests/proofs.test.mjs`; confirmed RED before adding the registry.
 - [x] **Step 3: Transcribe** the formal statements, assumptions and complete proofs from the uploaded manuscript. Preserve equation numbers, notation, result kinds and caveats. Add a source locator for each record. Where the source does not supply an interpretation or limitation, state that explicitly rather than inventing one.
-- [ ] **Step 4: Run** `node --test tests/proofs.test.mjs`; pending local/CI verification of all 20 results and cross-links.
-- [ ] **Step 5: Commit** as `feat: add manuscript theorem registry`.
+- [x] **Step 4: Run** `node --test tests/proofs.test.mjs`; GitHub Actions run #6 passed the actual repository registry checks for all 20 results and their cross-references.
+- [x] **Step 5: Commit** as `feat: add manuscript theorem registry`.
 
 ### Task 4: Build the searchable proof-library page
 
@@ -137,7 +137,7 @@
 - [ ] **Step 5: Implement** `filterTheorems(theorems, { query = "", topic = "all" })` in `proofs/library-utils.mjs`; add search and topic filtering that compose, handle empty/no-match input, preserve stable theorem anchors and update an `aria-live` result count.
 - [x] **Step 6: Add** related-result navigation and a graceful math-render fallback. Use KaTeX 0.19.1 pinned CDN assets with the official SRI values; render `\\(...\\)` and `\\[...\\]`, while excluding `pre` and `code`.
 - [x] **Step 7: Add** proof-page styles for both themes, readable equation overflow, long-proof line length, mobile stacking, focus visibility and reduced motion.
-- [x] **Step 8: Run** `node --test`; GitHub Actions run #4 passed all 25 tests against the committed repository source.
+- [x] **Step 8: Run** `node --test`; GitHub Actions run #6 passed all 25 tests against the committed repository source.
 - [x] **Step 9: Commit** as `feat: add searchable mathematical proof library` (proof page and source registry committed on the feature branch).
 
 ### Task 5: Cross-page validation and documentation
@@ -148,7 +148,7 @@
 - Test: all files under `tests/`
 
 - [x] **Step 1: Extend tests** to assert the homepage and proof page both expose the same theme key/controls, every theorem anchor is unique, all related links resolve, and existing homepage research anchors are retained.
-- [x] **Step 2: Run** `node --test`; GitHub Actions run #4 completed successfully with 25 passed and 0 failed.
+- [x] **Step 2: Run** `node --test`; GitHub Actions run #6 completed successfully with 25 passed and 0 failed.
 - [x] **Step 3: Update README** with local preview instructions (`python -m http.server`), test command (`npm test`) and proof-library route.
 - [x] **Step 4: Review** theorem statements and proofs against the supplied manuscript; preserve the manuscript's result types, numbering and caveats. The empirical homepage content and model-lab code remain unchanged.
 - [x] **Step 5: Commit** as `docs: document theme and proof library`.
@@ -157,4 +157,4 @@
 
 ## Final verification
 
-Run `npm test` from the repository root. GitHub Actions run #4 passed 25/25 tests. The remote diff audit confirms the original homepage content is preserved outside the theme/navigation edits, `app.js` is unchanged, and no research data files were changed. A headless browser preview was attempted in the local container but timed out; manual visual review at desktop/mobile widths in both themes remains for the project owner.
+Run `npm test` from the repository root. GitHub Actions run #6 passed 25/25 tests on Node.js 24. The remote diff audit confirms the original homepage content is preserved outside the theme/navigation edits, `app.js` is unchanged, and no research data files were changed. A headless browser preview was attempted in the local container but timed out; manual visual review at desktop/mobile widths in both themes remains for the project owner.
