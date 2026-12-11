@@ -137,7 +137,7 @@
 - [ ] **Step 5: Implement** `filterTheorems(theorems, { query = "", topic = "all" })` in `proofs/library-utils.mjs`; add search and topic filtering that compose, handle empty/no-match input, preserve stable theorem anchors and update an `aria-live` result count.
 - [x] **Step 6: Add** related-result navigation and a graceful math-render fallback. Use KaTeX 0.19.1 pinned CDN assets with the official SRI values; render `\\(...\\)` and `\\[...\\]`, while excluding `pre` and `code`.
 - [x] **Step 7: Add** proof-page styles for both themes, readable equation overflow, long-proof line length, mobile stacking, focus visibility and reduced motion.
-- [ ] **Step 8: Run** `node --test`; expected: all site, theme, navigation, filtering and theorem-registry tests pass.
+- [ ] **Step 8: Run** `node --test`; pending branch-level CI or an equivalent full test run against the committed source registry.
 - [ ] **Step 9: Commit** as `feat: add searchable mathematical proof library`.
 
 ### Task 5: Cross-page validation and documentation

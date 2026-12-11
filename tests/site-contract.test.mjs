@@ -41,6 +41,7 @@ test('proof page pins KaTeX, exposes search/filter controls and loads its module
   assert.match(proofHtml, /id="proof-results"/);
   assert.match(proofHtml, /<noscript>/);
   assert.match(proofHtml, /src="proofs\.js"/);
+  assert.doesNotMatch(proofHtml, /id="proof-results"[^>]*aria-live=/);
   assert.match(proofHtml, /src="assets\/js\/site-shell\.mjs"/);
 });
 
@@ -50,4 +51,5 @@ test('proof renderer excludes code blocks from math parsing and avoids HTML inje
   assert.match(proofJs, /pre/);
   assert.match(proofJs, /code/);
   assert.doesNotMatch(proofJs, /\.innerHTML\s*=/);
+  assert.match(proofJs, /proofs\.html#.*anchorId/);
 });

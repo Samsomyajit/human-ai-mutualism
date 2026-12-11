@@ -44,7 +44,7 @@
 .proof-expand-controls { display: flex; gap: 7px; flex-wrap: wrap; }
 .proof-expand-controls button { padding: 8px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--white); color: var(--muted); font-size: 8px; font-weight: 700; }
 .proof-expand-controls button:hover { border-color: var(--teal); color: var(--teal); }
-.proof-source-note { color: var(--muted); font-size: 10px; line-height: 1.65; margin: 0 0 18px; padding: 12px 14px; border-left: 2px solid var(--teal); background: var(--paper-2); border-radius: 0 8px 8px 0; }
+.proof-source-note { color: var(--muted); font-size: 11px; line-height: 1.65; margin: 0 0 18px; padding: 12px 14px; border-left: 2px solid var(--teal); background: var(--paper-2); border-radius: 0 8px 8px 0; }
 .proof-results { display: grid; gap: 15px; }
 .theorem-card { min-width: 0; background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 23px 25px 21px; box-shadow: 0 8px 25px rgba(25,45,42,.035); scroll-margin-top: 105px; }
 .theorem-card-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
@@ -56,20 +56,20 @@
 .theorem-topic { display: inline-flex; padding: 5px 8px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: 8px; }
 .theorem-section { margin-top: 18px; }
 .theorem-section-title { color: var(--muted); font: 8px var(--mono); letter-spacing: .12em; text-transform: uppercase; margin: 0 0 9px; }
-.assumption-list { margin: 0; padding: 0 0 0 17px; color: var(--ink-2); font-size: 10px; line-height: 1.75; }
+.assumption-list { margin: 0; padding: 0 0 0 17px; color: var(--ink-2); font-size: 12px; line-height: 1.75; }
 .assumption-list li { padding-left: 3px; margin: 4px 0; }
-.theorem-statement { background: var(--paper-2); border: 1px solid var(--line); border-radius: 11px; padding: 16px 18px; color: var(--ink); font-size: 11px; line-height: 1.8; overflow-wrap: anywhere; }
+.theorem-statement { background: var(--paper-2); border: 1px solid var(--line); border-radius: 11px; padding: 16px 18px; color: var(--ink); font-size: 12px; line-height: 1.85; overflow-wrap: anywhere; }
 .proof-details { border: 1px solid var(--line); border-radius: 10px; background: var(--paper); overflow: hidden; }
 .proof-details summary { cursor: pointer; list-style: none; padding: 12px 15px; color: var(--ink); font-size: 10px; font-weight: 700; }
 .proof-details summary::-webkit-details-marker { display: none; }
 .proof-details summary:after { content: "+"; float: right; color: var(--teal); font: 16px var(--mono); line-height: 1; }
 .proof-details[open] summary:after { content: "−"; }
-.proof-copy { border-top: 1px solid var(--line); padding: 17px 18px 19px; color: var(--ink-2); font-size: 10px; line-height: 1.85; white-space: pre-wrap; overflow-wrap: anywhere; }
+.proof-copy { border-top: 1px solid var(--line); padding: 17px 18px 19px; color: var(--ink-2); font-size: 12px; line-height: 1.9; white-space: pre-wrap; overflow-wrap: anywhere; }
 .proof-copy .katex-display, .theorem-statement .katex-display { overflow-x: auto; overflow-y: hidden; padding: 6px 0; }
 .theorem-notes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 17px; }
 .theorem-note { border-radius: 10px; padding: 13px 14px; background: var(--paper-2); }
 .theorem-note h3 { color: var(--teal); font: 8px var(--mono); letter-spacing: .1em; text-transform: uppercase; margin: 0 0 7px; }
-.theorem-note p { color: var(--muted); font-size: 9px; line-height: 1.7; margin: 0; }
+.theorem-note p { color: var(--muted); font-size: 11px; line-height: 1.7; margin: 0; }
 .limitations-note { background: color-mix(in srgb, var(--orange) 9%, var(--paper-2)); }
 .limitations-note h3 { color: var(--orange); }
 .related-results { display: grid; gap: 8px; border-top: 1px solid var(--line); padding-top: 15px; margin-top: 16px; }
