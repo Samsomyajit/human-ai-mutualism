@@ -84,7 +84,7 @@ function makeTheoremCard(item, allById) {
       const target = allById.get(id);
       if (!target) continue;
       const link = makeElement('a', '', id + ' · ' + target.title);
-      link.href = '#' + anchorId(id);
+      link.href = 'proofs.html#' + anchorId(id);
       links.append(link);
     }
     related.append(links);
@@ -139,7 +139,12 @@ topicFilter.addEventListener('change', render);
 document.getElementById('reset-filters').addEventListener('click', () => {
   searchInput.value = '';
   topicFilter.value = 'all';
-  render();
+  const autoRenderScript = document.querySelector('script[src*="auto-render.min.js"]');
+if (typeof window.renderMathInElement !== 'function') {
+  autoRenderScript?.addEventListener('load', () => renderMath(resultsRoot), { once: true });
+}
+
+render();
   searchInput.focus();
 });
 document.getElementById('expand-proofs').addEventListener('click', () => {

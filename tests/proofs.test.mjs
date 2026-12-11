@@ -44,5 +44,7 @@ test('scientific caveats remain explicit for human capability, capital and netwo
   assert.match(byId['C.5'].limitations, /not a mathematical proof that humans universally become less intelligent/i);
   assert.match(byId['C.15'].limitations, /not a proof of an actual financial bubble/i);
   assert.match(byId['C.17'].limitations, /not uniform nonlinear basin guarantees/i);
+  assert.match(byId['C.14'].proof, /√\\(r̄\\/r₀\\)/);
+  assert.match(byId['C.17'].proof, /δ_t=UΔx_t/);
   assert.match(byId['6.1'].limitations, /unrestricted transfers/i);
 });
