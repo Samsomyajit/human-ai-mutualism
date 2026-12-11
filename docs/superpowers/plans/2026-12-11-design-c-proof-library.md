@@ -110,10 +110,10 @@
 - Every `proof` contains the full argument from the manuscript, not a short summary.
 - Source identifiers: `4.1`, `6.1`, `A.1`, and `C.1` through `C.17`.
 
-- [ ] **Step 1: Write failing registry tests** requiring exactly the 20 source IDs, valid original kinds, non-empty title/source/assumptions/statement/proof, unique IDs, and every related ID to resolve.
-- [ ] **Step 2: Run** `node --test tests/proofs.test.mjs`; expected: FAIL because the registry does not exist.
-- [ ] **Step 3: Transcribe** the formal statements, assumptions and complete proofs from the uploaded manuscript. Preserve equation numbers, notation, result kinds and caveats. Add a source locator for each record. Where the source does not supply an interpretation or limitation, state that explicitly rather than inventing one.
-- [ ] **Step 4: Run** `node --test tests/proofs.test.mjs`; expected: PASS for all 20 results and cross-links.
+- [x] **Step 1: Write failing registry tests** requiring exactly the 20 source IDs, valid original kinds, non-empty title/source/assumptions/statement/proof, unique IDs, and every related ID to resolve.
+- [x] **Step 2: Run** `node --test tests/proofs.test.mjs`; confirmed RED before adding the registry.
+- [x] **Step 3: Transcribe** the formal statements, assumptions and complete proofs from the uploaded manuscript. Preserve equation numbers, notation, result kinds and caveats. Add a source locator for each record. Where the source does not supply an interpretation or limitation, state that explicitly rather than inventing one.
+- [ ] **Step 4: Run** `node --test tests/proofs.test.mjs`; pending local/CI verification of all 20 results and cross-links.
 - [ ] **Step 5: Commit** as `feat: add manuscript theorem registry`.
 
 ### Task 4: Build the searchable proof-library page
