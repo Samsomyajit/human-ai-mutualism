@@ -145,6 +145,12 @@ if (typeof window.renderMathInElement !== 'function') {
 }
 
 render();
+
+const initialHash = window.location.hash;
+if (initialHash) {
+  const targetId = decodeURIComponent(initialHash.slice(1));
+  document.getElementById(targetId)?.scrollIntoView({ block: 'start' });
+}
   searchInput.focus();
 });
 document.getElementById('expand-proofs').addEventListener('click', () => {

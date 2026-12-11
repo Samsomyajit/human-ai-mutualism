@@ -52,4 +52,6 @@ test('proof renderer excludes code blocks from math parsing and avoids HTML inje
   assert.match(proofJs, /code/);
   assert.doesNotMatch(proofJs, /\.innerHTML\s*=/);
   assert.match(proofJs, /proofs\.html#.*anchorId/);
+  assert.match(proofJs, /window\.location\.hash/);
+  assert.match(proofJs, /scrollIntoView/);
 });

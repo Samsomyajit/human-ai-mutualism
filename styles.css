@@ -541,7 +541,7 @@ input[type="range"]::-moz-range-thumb { width: 12px; height: 12px; border-radius
 }
 
 /* Shared theme controls and mobile navigation */
-.topbar-actions { display: flex; align-items: center; gap: 12px; margin-left: auto; }
+.topbar-actions { display: flex; align-items: center; gap: 12px; margin-left: 0; }
 .theme-toggle {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   min-height: 39px; padding: 0 13px; border: 1px solid var(--line); border-radius: 999px;
@@ -702,7 +702,7 @@ html[data-theme="dark"] .footer-inner > a:not(.brand) { color: #b7d5c6; }
 html[data-theme="dark"] .noscript-note { background: #44372b; color: #f0c59e; }
 
 @media (max-width: 760px) {
-  .topbar-actions { gap: 8px; }
+  .topbar-actions { gap: 8px; margin-left: auto; }
   .topbar-cta { display: none; }
   .theme-toggle { min-height: 37px; width: 39px; padding: 0; }
   .theme-toggle [data-theme-label] { display: none; }
