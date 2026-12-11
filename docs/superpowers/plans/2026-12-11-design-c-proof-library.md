@@ -137,7 +137,7 @@
 - [ ] **Step 5: Implement** `filterTheorems(theorems, { query = "", topic = "all" })` in `proofs/library-utils.mjs`; add search and topic filtering that compose, handle empty/no-match input, preserve stable theorem anchors and update an `aria-live` result count.
 - [x] **Step 6: Add** related-result navigation and a graceful math-render fallback. Use KaTeX 0.19.1 pinned CDN assets with the official SRI values; render `\\(...\\)` and `\\[...\\]`, while excluding `pre` and `code`.
 - [x] **Step 7: Add** proof-page styles for both themes, readable equation overflow, long-proof line length, mobile stacking, focus visibility and reduced motion.
-- [ ] **Step 8: Run** `node --test`; pending branch-level CI or an equivalent full test run against the committed source registry.
+- [x] **Step 8: Run** `node --test`; GitHub Actions run #4 passed all 25 tests against the committed repository source.
 - [x] **Step 9: Commit** as `feat: add searchable mathematical proof library` (proof page and source registry committed on the feature branch).
 
 ### Task 5: Cross-page validation and documentation
@@ -148,7 +148,7 @@
 - Test: all files under `tests/`
 
 - [x] **Step 1: Extend tests** to assert the homepage and proof page both expose the same theme key/controls, every theorem anchor is unique, all related links resolve, and existing homepage research anchors are retained.
-- [ ] **Step 2: Run** `node --test`; expected: PASS with zero failures.
+- [x] **Step 2: Run** `node --test`; GitHub Actions run #4 completed successfully with 25 passed and 0 failed.
 - [x] **Step 3: Update README** with local preview instructions (`python -m http.server`), test command (`npm test`) and proof-library route.
 - [x] **Step 4: Review** theorem statements and proofs against the supplied manuscript; preserve the manuscript's result types, numbering and caveats. The empirical homepage content and model-lab code remain unchanged.
 - [x] **Step 5: Commit** as `docs: document theme and proof library`.
@@ -157,4 +157,4 @@
 
 ## Final verification
 
-Run `node --test` from the repository root. Inspect the changed-file list and the rendered homepage/proof page at desktop and mobile widths in both themes. Verify that the existing model-lab controls still initialize and that no scientific data files were changed. Do not claim visual/browser verification unless a browser run was actually performed.
+Run `npm test` from the repository root. GitHub Actions run #4 passed 25/25 tests. The remote diff audit confirms the original homepage content is preserved outside the theme/navigation edits, `app.js` is unchanged, and no research data files were changed. A headless browser preview was attempted in the local container but timed out; manual visual review at desktop/mobile widths in both themes remains for the project owner.

@@ -26,7 +26,7 @@ The theme follows the operating-system preference until a visitor selects light 
 
 ## Website tests
 
-The website has no build-time framework or runtime package dependencies. With Node.js 22 or later, run:
+The website has no build-time framework or runtime package dependencies. With Node.js 24 or later, run:
 
 ```bash
 npm test
