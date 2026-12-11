@@ -37,15 +37,17 @@
 
 - Modify `index.html`: add proof-library navigation, accessible theme control and mobile-nav state hooks; preserve current research sections.
 - Modify `styles.css`: tokenise theme-sensitive surfaces and add complete dark-theme, theme-toggle and mobile-navigation styles.
-- Modify `app.js`: initialise accessible mobile navigation without disturbing existing lab handlers.
 - Create `assets/js/theme.mjs`: pure theme resolution plus browser theme initialization/persistence.
+- Create `assets/js/navigation.mjs`: accessible mobile-navigation state and event handling.
 - Create `proofs.html`: standalone proof-library page sharing global identity, navigation and theme.
 - Create `proofs.css`: theorem index, proof reading layout, responsive details and theme-aware mathematical surfaces.
 - Create `proofs.js`: safe DOM rendering, search, topic filters, related links and KaTeX auto-render.
 - Create `proofs/theorems.mjs`: structured source-grounded theorem records.
+- Create `proofs/library-utils.mjs`: pure search/topic filtering helpers.
 - Create `package.json`: `node --test` script, no runtime dependencies.
 - Create `tests/theme.test.mjs`: pure theme behaviour tests.
 - Create `tests/proofs.test.mjs`: theorem completeness, source IDs, related links and content checks.
+- Create `tests/navigation.test.mjs`: keyboard and mobile-menu state tests.
 - Create `tests/site-contract.test.mjs`: required navigation, theme hooks, KaTeX and page structure checks.
 
 ---
@@ -55,7 +57,6 @@
 **Files:**
 - Create: `package.json`
 - Create: `tests/theme.test.mjs`
-- Create: `tests/site-contract.test.mjs`
 - Create: `assets/js/theme.mjs`
 
 **Interfaces:**
@@ -70,10 +71,10 @@
   - `resolveTheme("invalid", "light") === "light"`.
   - `nextTheme("light") === "dark"` and inverse.
   - `applyTheme` writes the root attribute and browser theme-color value.
-  - Site contract expects a theme button and a Proofs navigation link on the home page.
-- [ ] **Step 2: Run** `node --test`; expected: FAIL because the module, manifest and theme hooks do not exist.
+  - An unpinned theme follows a system preference change; a saved manual theme does not.
+- [ ] **Step 2: Run** `node --test tests/theme.test.mjs`; expected: FAIL because the theme module does not exist.
 - [ ] **Step 3: Implement** the pure functions and browser initializer in `assets/js/theme.mjs`; guard optional browser APIs and never persist the system-derived default as a manual preference.
-- [ ] **Step 4: Run** `node --test`; expected: theme unit tests pass, while future proof-page contract checks remain pending until their owning task. Keep each task's test selection scoped to its files.
+- [ ] **Step 4: Run** `node --test tests/theme.test.mjs`; expected: all theme unit tests pass.
 - [ ] **Step 5: Commit** as `feat: add tested theme foundation`.
 
 ### Task 2: Apply Design C to the homepage and shared navigation
@@ -81,18 +82,19 @@
 **Files:**
 - Modify: `index.html`
 - Modify: `styles.css`
-- Modify: `app.js`
-- Test: `tests/site-contract.test.mjs`
+- Create: `assets/js/navigation.mjs`
+- Create: `tests/navigation.test.mjs`
+- Create: `tests/site-contract.test.mjs`
 
 **Interfaces:**
 - Consumes: `initTheme` from Task 1.
-- Produces: accessible `#theme-toggle`, `#main-nav`, `#mobile-menu-toggle`, and a `proofs.html` navigation link.
+- Produces: `initMobileNavigation({ button, nav })` and `setMobileMenuOpen(button, nav, open)`; accessible `#theme-toggle`, `#main-nav`, `#mobile-menu-toggle`, and a `proofs.html` navigation link.
 
-- [ ] **Step 1: Extend failing site-contract tests** to assert the theme module is loaded, theme toggle has an accessible name, mobile menu has `aria-expanded`, navigation contains the Proofs route, and existing `#research`, `#evidence`, `#lab`, `#boundaries` anchors remain.
-- [ ] **Step 2: Run** `node --test tests/site-contract.test.mjs`; expected: FAIL on missing hooks.
-- [ ] **Step 3: Update** the header markup and initialise the theme module. Replace the mobile menu's current scroll-only behaviour with an accessible open/close menu. Keep existing hero, six research cards, evidence cards, lab panels, methods and repository links.
+- [ ] **Step 1: Write failing tests** for `setMobileMenuOpen` and `initMobileNavigation`: open/close updates `aria-expanded`, the nav open state, Escape closes and returns focus, and selecting a nav link closes the menu. Extend site-contract checks for theme script, named theme button, `aria-controls`, `aria-expanded`, Proofs route and retained homepage anchors.
+- [ ] **Step 2: Run** `node --test tests/navigation.test.mjs tests/site-contract.test.mjs`; expected: FAIL because navigation module and homepage hooks do not exist.
+- [ ] **Step 3: Update** the header markup and load the theme and navigation modules. Replace the mobile menu's current scroll-only behaviour with an accessible open/close menu. Keep existing hero, six research cards, evidence cards, lab panels, methods and repository links.
 - [ ] **Step 4: Add** dark-theme custom-property overrides for all existing page surfaces, cards, text, borders, evidence charts, controls, lab panels and footer. Add visible focus states and reduced-motion-safe transitions.
-- [ ] **Step 5: Run** `node --test tests/site-contract.test.mjs tests/theme.test.mjs`; expected: PASS.
+- [ ] **Step 5: Run** `node --test tests/navigation.test.mjs tests/site-contract.test.mjs tests/theme.test.mjs`; expected: PASS.
 - [ ] **Step 6: Commit** as `feat: add responsive dual-theme homepage`.
 
 ### Task 3: Create the source-grounded theorem registry
@@ -117,22 +119,23 @@
 **Files:**
 - Create: `proofs.html`
 - Create: `proofs.css`
-- Create: `proofs.js`
+- Create: `proofs.js` (ES module)
+- Create: `proofs/library-utils.mjs`
 - Modify: `tests/site-contract.test.mjs`
-- Test: `tests/proofs.test.mjs`
+- Modify: `tests/proofs.test.mjs`
 
 **Interfaces:**
 - Consumes: `theorems` from Task 3 and shared theme module from Task 1.
-- Produces: searchable theorem list, topic filters, theorem detail sections, proof expand/collapse, source labels, related-result links and accessible result count.
+- Produces: `filterTheorems(theorems, { query, topic })` plus searchable theorem list, topic filters, theorem detail sections, proof expand/collapse, source labels, related-result links and accessible result count.
 
-- [ ] **Step 1: Write failing page-contract tests** for KaTeX CSS/JS inclusion, inline/display delimiter configuration, search field label, filter controls, theorem-list mount point, noscript message and theme toggle.
-- [ ] **Step 2: Run** `node --test tests/site-contract.test.mjs`; expected: FAIL because `proofs.html` does not exist.
+- [ ] **Step 1: Write failing tests** for `filterTheorems` covering case-insensitive search, topic-only filtering, combined search/topic filters, empty query and zero matches. Extend page-contract tests for KaTeX CSS/JS, delimiters, labelled search, topic controls, theorem-list mount point, noscript message and theme toggle.
+- [ ] **Step 2: Run** `node --test tests/proofs.test.mjs tests/site-contract.test.mjs`; expected: FAIL because the filter helper and proof page do not exist.
 - [ ] **Step 3: Create** the proof page shell with shared navigation, theme control, semantic main/aside landmarks and a responsive two-column index/detail layout.
 - [ ] **Step 4: Create** safe DOM rendering from structured records using text nodes/textContent. Use native `details/summary` for proof expansion; never place raw proof strings in `innerHTML`.
-- [ ] **Step 5: Add** search and topic filtering that compose, handle empty/no-match input, preserve stable theorem anchors and update an `aria-live` result count.
+- [ ] **Step 5: Implement** `filterTheorems(theorems, { query = "", topic = "all" })` in `proofs/library-utils.mjs`; add search and topic filtering that compose, handle empty/no-match input, preserve stable theorem anchors and update an `aria-live` result count.
 - [ ] **Step 6: Add** related-result navigation and a graceful math-render fallback. Use KaTeX 0.19.1 pinned CDN assets with the official SRI values; render `\\(...\\)` and `\\[...\\]`, while excluding `pre` and `code`.
 - [ ] **Step 7: Add** proof-page styles for both themes, readable equation overflow, long-proof line length, mobile stacking, focus visibility and reduced motion.
-- [ ] **Step 8: Run** `node --test`; expected: all site, theme and theorem-registry tests pass.
+- [ ] **Step 8: Run** `node --test`; expected: all site, theme, navigation, filtering and theorem-registry tests pass.
 - [ ] **Step 9: Commit** as `feat: add searchable mathematical proof library`.
 
 ### Task 5: Cross-page validation and documentation
