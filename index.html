@@ -3,14 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#14252b">
+  <meta name="theme-color" content="#F3F3EC">
   <meta name="description" content="Human–AI Mutualism: evidence, mathematical models and interactive research on capability, task allocation, cooperation and collective resilience.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <script>
+    (() => {
+      let theme = "light";
+      try {
+        const saved = localStorage.getItem("human-ai-mutualism-theme");
+        theme = saved === "light" || saved === "dark"
+          ? saved
+          : (window.matchMedia?.("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      } catch {
+        theme = "light";
+      }
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
+  <script type="module" src="assets/js/site-shell.mjs"></script>
   <title>Human–AI Mutualism — Capability, Networks & Collective Resilience</title>
 </head>
 <body>
@@ -22,16 +37,25 @@
       </span>
       <span class="brand-name">HUMAN–AI<br>MUTUALISM</span>
     </a>
-    <nav class="main-nav" aria-label="Main navigation">
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
       <a href="#research">Research</a>
       <a href="#evidence">Evidence</a>
       <a href="#lab">Model lab</a>
+      <a href="proofs.html">Proof library</a>
       <a href="#boundaries">Methods</a>
     </nav>
-    <a class="topbar-cta" href="https://github.com/Samsomyajit/human-ai-mutualism" target="_blank" rel="noreferrer">
-      Explore repository <span aria-hidden="true">↗</span>
-    </a>
-    <button class="mobile-menu" type="button" aria-label="Scroll to research" onclick="document.querySelector('#research').scrollIntoView({behavior:'smooth'})">☰</button>
+    <div class="topbar-actions">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <span class="theme-toggle-icon" aria-hidden="true">◐</span>
+        <span data-theme-label>Light mode</span>
+      </button>
+      <a class="topbar-cta" href="https://github.com/Samsomyajit/human-ai-mutualism" target="_blank" rel="noreferrer">
+        Explore repository <span aria-hidden="true">↗</span>
+      </a>
+      <button class="mobile-menu" id="mobile-menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation menu">
+        <span aria-hidden="true">☰</span>
+      </button>
+    </div>
   </header>
 
   <main id="top">

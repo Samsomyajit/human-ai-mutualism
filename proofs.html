@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F3F3EC">
+  <meta name="description" content="A source-grounded library of formal statements, assumptions and proofs for Human–AI Mutualism.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <script>
+    (() => {
+      let theme = 'light';
+      try {
+        const saved = localStorage.getItem('human-ai-mutualism-theme');
+        theme = saved === 'light' || saved === 'dark'
+          ? saved
+          : (window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      } catch { theme = 'light'; }
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="proofs.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css" integrity="sha384-WwGtaC6ywCHxA5cstpj/3+xIZvTez8dq2IcBQaXRkenHZ7FVVq1ZROtURwfbtTlG" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js" integrity="sha384-a1WQdjRj162i159OYq041X6I4K8NenkrI09LlPmiHg0YOb7CR+wJOraXwK9abpnE" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/contrib/auto-render.min.js" integrity="sha384-bjyGPfbij8/NDKJhSGZNP/khQVgtHUE5exjm4Ydllo42FwIgYsdLO2lXGmRBf5Mz" crossorigin="anonymous"></script>
+  <script type="module" src="assets/js/site-shell.mjs"></script>
+  <script type="module" src="proofs.js"></script>
+  <title>Proof Library — Human–AI Mutualism</title>
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html#top" aria-label="Human–AI Mutualism home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 42 42"><path d="M21 4 36 12.5v17L21 38 6 29.5v-17L21 4Z"/><path d="m6 12.5 15 9 15-9M21 21.5V38"/><circle cx="21" cy="21.5" r="4.2"/></svg>
+      </span>
+      <span class="brand-name">HUMAN–AI<br>MUTUALISM</span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="index.html#research">Research</a>
+      <a href="index.html#evidence">Evidence</a>
+      <a href="index.html#lab">Model lab</a>
+      <a href="proofs.html" aria-current="page">Proof library</a>
+      <a href="index.html#boundaries">Methods</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <span class="theme-toggle-icon" aria-hidden="true">◐</span>
+        <span data-theme-label>Light mode</span>
+      </button>
+      <a class="topbar-cta" href="https://github.com/Samsomyajit/human-ai-mutualism" target="_blank" rel="noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+      <button class="mobile-menu" id="mobile-menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation menu"><span aria-hidden="true">☰</span></button>
+    </div>
+  </header>
+
+  <main id="top" class="proofs-main">
+    <section class="proofs-hero page-shell" aria-labelledby="proofs-title">
+      <div class="proofs-hero-copy">
+        <p class="proofs-kicker"><span></span> THEOREM &amp; PROOF ARCHIVE · VERSION 1.0</p>
+        <h1 id="proofs-title">Mathematical <em>proof library</em></h1>
+        <p class="proofs-lede">Inspect the assumptions, formal statements and derivations behind the Human–AI Mutualism framework. Every result keeps its manuscript identifier and its stated limits.</p>
+        <div class="proofs-hero-actions">
+          <a class="button-primary" href="#proof-workspace">Explore the results <span aria-hidden="true">↓</span></a>
+          <a class="button-quiet" href="index.html#lab">Open interactive model lab <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="proofs-hero-aside">
+        <div class="proofs-hero-equation" aria-label="Social welfare objective">
+          <span>CONDITIONAL SOCIAL WELFARE</span>
+          <strong>W(z) = (b − d)ᵀz − ½zᵀ(C + R)z</strong>
+          <small>One conditional model · multiple explicit results</small>
+        </div>
+        <div class="proofs-hero-note"><span>READING PATH</span><b>Understand</b><i>→</i><b>Check assumptions</b><i>→</i><b>Verify the proof</b></div>
+      </div>
+    </section>
+
+    <section class="proofs-stats page-shell" aria-label="Proof library summary">
+      <article><strong>20</strong><span>formal results</span><small>3 main results + 17 Appendix C results</small></article>
+      <article><strong>03</strong><span>main thresholds</span><small>Pooling · robust participation · coordination</small></article>
+      <article><strong>17</strong><span>analytical results</span><small>Allocation · capability · networks · cooperation</small></article>
+    </section>
+
+    <section id="proof-workspace" class="proofs-workspace page-shell" aria-label="Search and read mathematical results">
+      <aside class="proof-index-panel" aria-labelledby="proof-index-title">
+        <div class="proof-index-heading">
+          <span>MANUSCRIPT NAVIGATION</span>
+          <h2 id="proof-index-title">Results index</h2>
+          <p>Search by theorem, topic, assumption or proof text.</p>
+        </div>
+        <div class="proof-filter-group">
+          <label for="proof-search">Search the library</label>
+          <input id="proof-search" type="search" placeholder="e.g. fallback, spectral radius…" autocomplete="off">
+        </div>
+        <div class="proof-filter-group">
+          <label for="topic-filter">Filter by topic</label>
+          <select id="topic-filter">
+            <option value="all">All topics</option>
+            <option value="allocation">Allocation &amp; welfare</option>
+            <option value="capability">Human capability</option>
+            <option value="cooperation">Cooperation &amp; sharing</option>
+            <option value="dynamics">Nonlinear dynamics</option>
+            <option value="fallback">Fallback &amp; deployment</option>
+            <option value="incentives">Incentives</option>
+            <option value="investment">Investment portfolios</option>
+            <option value="network">Network resilience</option>
+            <option value="participation">Participation</option>
+            <option value="risk">Systemic risk</option>
+            <option value="withdrawal">Selective withdrawal</option>
+          </select>
+        </div>
+        <div class="proof-index-controls">
+          <span id="proof-index-count" role="status" aria-live="polite">Loading results…</span>
+          <button id="reset-filters" type="button">Reset</button>
+        </div>
+        <nav id="proof-index" class="proof-index-list" aria-label="Filtered theorem results"></nav>
+      </aside>
+
+      <section class="proof-results-section" aria-labelledby="formal-results-title">
+        <div class="proof-results-toolbar">
+          <div><span>FORMAL RESULTS</span><h2 id="formal-results-title">Statements &amp; derivations</h2></div>
+          <div class="proof-expand-controls">
+            <button id="expand-proofs" type="button">Expand proofs</button>
+            <button id="collapse-proofs" type="button">Collapse proofs</button>
+          </div>
+        </div>
+        <p class="proof-source-note">Source fidelity: result names, numbering, assumptions, equations and proof arguments follow the supplied manuscript. Interpretations and limitations are separated from the formal proof.</p>
+        <div id="math-status" class="math-status" role="status" aria-live="polite" hidden></div>
+        <div id="proof-results" class="proof-results">
+          <div class="proof-loading">Loading the manuscript results…</div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner page-shell">
+      <a class="brand" href="index.html#top"><span class="brand-name">HUMAN–AI MUTUALISM</span></a>
+      <span>Mathematical statements remain conditional on their stated assumptions.</span>
+      <a href="index.html#boundaries">Methods &amp; limitations ↑</a>
+    </div>
+  </footer>
+  <noscript><div class="noscript-note">JavaScript is required to search and expand the proof library. The manuscript remains the authoritative source.</div></noscript>
+</body>
+</html>
