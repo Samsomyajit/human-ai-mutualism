@@ -130,13 +130,13 @@
 - Consumes: `theorems` from Task 3 and shared theme module from Task 1.
 - Produces: `filterTheorems(theorems, { query, topic })` plus searchable theorem list, topic filters, theorem detail sections, proof expand/collapse, source labels, related-result links and accessible result count.
 
-- [ ] **Step 1: Write failing tests** for `filterTheorems` covering case-insensitive search, topic-only filtering, combined search/topic filters, empty query and zero matches. Extend page-contract tests for KaTeX CSS/JS, delimiters, labelled search, topic controls, theorem-list mount point, noscript message, theme toggle, guarded KaTeX availability and `pre`/`code` exclusion.
-- [ ] **Step 2: Run** `node --test tests/proofs.test.mjs tests/site-contract.test.mjs`; expected: FAIL because the filter helper and proof page do not exist.
-- [ ] **Step 3: Create** the proof page shell with shared navigation, theme control, semantic main/aside landmarks and a responsive two-column index/detail layout.
-- [ ] **Step 4: Create** safe DOM rendering from structured records using text nodes/textContent. Use native `details/summary` for proof expansion; never place raw proof strings in `innerHTML`.
+- [x] **Step 1: Write failing tests** for `filterTheorems` covering case-insensitive search, topic-only filtering, combined search/topic filters, empty query and zero matches. Extend page-contract tests for KaTeX CSS/JS, delimiters, labelled search, topic controls, theorem-list mount point, noscript message, theme toggle, guarded KaTeX availability and `pre`/`code` exclusion.
+- [x] **Step 2: Run** `node --test tests/proofs.test.mjs tests/site-contract.test.mjs`; confirmed RED before creating the page and filter helper.
+- [x] **Step 3: Create** the proof page shell with shared navigation, theme control, semantic main/aside landmarks and a responsive two-column index/detail layout.
+- [x] **Step 4: Create** safe DOM rendering from structured records using text nodes/textContent. Use native `details/summary` for proof expansion; never place raw proof strings in `innerHTML`.
 - [ ] **Step 5: Implement** `filterTheorems(theorems, { query = "", topic = "all" })` in `proofs/library-utils.mjs`; add search and topic filtering that compose, handle empty/no-match input, preserve stable theorem anchors and update an `aria-live` result count.
-- [ ] **Step 6: Add** related-result navigation and a graceful math-render fallback. Use KaTeX 0.19.1 pinned CDN assets with the official SRI values; render `\\(...\\)` and `\\[...\\]`, while excluding `pre` and `code`.
-- [ ] **Step 7: Add** proof-page styles for both themes, readable equation overflow, long-proof line length, mobile stacking, focus visibility and reduced motion.
+- [x] **Step 6: Add** related-result navigation and a graceful math-render fallback. Use KaTeX 0.19.1 pinned CDN assets with the official SRI values; render `\\(...\\)` and `\\[...\\]`, while excluding `pre` and `code`.
+- [x] **Step 7: Add** proof-page styles for both themes, readable equation overflow, long-proof line length, mobile stacking, focus visibility and reduced motion.
 - [ ] **Step 8: Run** `node --test`; expected: all site, theme, navigation, filtering and theorem-registry tests pass.
 - [ ] **Step 9: Commit** as `feat: add searchable mathematical proof library`.
 

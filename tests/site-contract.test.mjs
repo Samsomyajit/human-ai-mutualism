@@ -29,3 +29,25 @@ test('styles provide both theme surfaces, visible focus and reduced-motion suppo
   assert.match(css, /prefers-reduced-motion:\s*reduce/);
   assert.match(css, /\.main-nav\.is-open/);
 });
+
+test('proof page pins KaTeX, exposes search/filter controls and loads its module', () => {
+  const proofHtml = readFileSync(resolve(root, 'proofs.html'), 'utf8');
+  assert.match(proofHtml, /katex@0\.19\.1\/dist\/katex\.min\.css/);
+  assert.match(proofHtml, /katex@0\.19\.1\/dist\/katex\.min\.js/);
+  assert.match(proofHtml, /katex@0\.19\.1\/dist\/contrib\/auto-render\.min\.js/);
+  assert.match(proofHtml, /id="proof-search"/);
+  assert.match(proofHtml, /id="topic-filter"/);
+  assert.match(proofHtml, /id="proof-index"/);
+  assert.match(proofHtml, /id="proof-results"/);
+  assert.match(proofHtml, /<noscript>/);
+  assert.match(proofHtml, /src="proofs\.js"/);
+  assert.match(proofHtml, /src="assets\/js\/site-shell\.mjs"/);
+});
+
+test('proof renderer excludes code blocks from math parsing and avoids HTML injection', () => {
+  const proofJs = readFileSync(resolve(root, 'proofs.js'), 'utf8');
+  assert.match(proofJs, /ignoredTags/);
+  assert.match(proofJs, /pre/);
+  assert.match(proofJs, /code/);
+  assert.doesNotMatch(proofJs, /\.innerHTML\s*=/);
+});
