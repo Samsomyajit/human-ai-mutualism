@@ -1,0 +1,155 @@
+# Design C and Proof Library Implementation Plan
+
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+
+**Goal:** Upgrade the existing Human–AI Mutualism static website with a complete light/dark design system and a searchable, mathematically deep proof library while preserving current scientific content and interactions.
+
+**Architecture:** Retain the existing static HTML/CSS/JavaScript site. Add a small tested theme ES module and a separate proof page backed by structured theorem data; use KaTeX for math rendering and Node's built-in test runner for verification.
+
+**Tech Stack:** HTML5, CSS custom properties, vanilla JavaScript ES modules, KaTeX 0.19.1 (pinned CDN assets with SRI), Node.js built-in `node:test`.
+
+**Spec:** `docs/superpowers/specs/2026-12-11-human-ai-mutualism-site-design.md`
+
+## Global Constraints
+
+- Preserve existing research, evidence, model-lab content and numerical outputs.
+- Keep the static GitHub Pages-compatible architecture; do not add a frontend framework.
+- Theme storage key is `human-ai-mutualism-theme`; document attribute is `data-theme="light|dark"`.
+- Initial theme priority: valid saved preference, then system preference, then light.
+- Preserve the original result IDs and result kinds: Theorem 4.1, Theorem 6.1, Theorem A.1, and Appendix C C.1–C.17.
+- Proof statements, assumptions and proof text must be grounded in the manuscript; do not invent missing steps.
+- Use KaTeX 0.19.1 with official SRI values and support `\\(...\\)` and `\\[...\\]`.
+- Build theorem DOM using text nodes/textContent, not unsafe HTML injection.
+- All controls must be keyboard accessible and responsive; respect reduced motion.
+- No new third-party test dependency; run `node --test`.
+
+## Review Focus
+
+1. **Saved theme value is malformed or unavailable:** invalid storage must fall back to system preference, then light. Test valid/invalid/missing preference.
+2. **System theme changes after page load:** an unpinned theme should respond to media-query changes; a manually saved theme should not be overridden. Test both cases.
+3. **Narrow viewport and keyboard-only navigation:** menu state, focus and aria-expanded must remain correct. Test markup hooks and toggle logic.
+4. **Proof source has incomplete or malformed TeX:** raw notation must remain visible if KaTeX fails; code blocks must not be parsed as math. Test render configuration and fallback behavior.
+5. **Search/filter combinations and unknown related IDs:** empty search, no matches and combined filters must not crash or produce dead links. Test filter predicate and related-ID integrity.
+
+---
+
+## File map
+
+- Modify `index.html`: add proof-library navigation, accessible theme control and mobile-nav state hooks; preserve current research sections.
+- Modify `styles.css`: tokenise theme-sensitive surfaces and add complete dark-theme, theme-toggle and mobile-navigation styles.
+- Modify `app.js`: initialise accessible mobile navigation without disturbing existing lab handlers.
+- Create `assets/js/theme.mjs`: pure theme resolution plus browser theme initialization/persistence.
+- Create `proofs.html`: standalone proof-library page sharing global identity, navigation and theme.
+- Create `proofs.css`: theorem index, proof reading layout, responsive details and theme-aware mathematical surfaces.
+- Create `proofs.js`: safe DOM rendering, search, topic filters, related links and KaTeX auto-render.
+- Create `proofs/theorems.mjs`: structured source-grounded theorem records.
+- Create `package.json`: `node --test` script, no runtime dependencies.
+- Create `tests/theme.test.mjs`: pure theme behaviour tests.
+- Create `tests/proofs.test.mjs`: theorem completeness, source IDs, related links and content checks.
+- Create `tests/site-contract.test.mjs`: required navigation, theme hooks, KaTeX and page structure checks.
+
+---
+
+### Task 1: Establish a dependency-free test harness and theme contract
+
+**Files:**
+- Create: `package.json`
+- Create: `tests/theme.test.mjs`
+- Create: `tests/site-contract.test.mjs`
+- Create: `assets/js/theme.mjs`
+
+**Interfaces:**
+- Produces `resolveTheme(storedTheme, systemTheme)` returning `"light" | "dark"`.
+- Produces `nextTheme(currentTheme)` returning the opposite valid theme.
+- Produces `applyTheme(root, theme, themeColorMeta)` which sets `root.dataset.theme` and the theme-color meta content.
+- Produces `initTheme({ root, storage, mediaQuery, toggleButton, themeColorMeta })` which applies initial theme, persists manual toggles and returns a cleanup function.
+
+- [ ] **Step 1: Write failing tests** for:
+  - `resolveTheme("dark", "light") === "dark"`.
+  - `resolveTheme(null, "dark") === "dark"`.
+  - `resolveTheme("invalid", "light") === "light"`.
+  - `nextTheme("light") === "dark"` and inverse.
+  - `applyTheme` writes the root attribute and browser theme-color value.
+  - Site contract expects a theme button and a Proofs navigation link on the home page.
+- [ ] **Step 2: Run** `node --test`; expected: FAIL because the module, manifest and theme hooks do not exist.
+- [ ] **Step 3: Implement** the pure functions and browser initializer in `assets/js/theme.mjs`; guard optional browser APIs and never persist the system-derived default as a manual preference.
+- [ ] **Step 4: Run** `node --test`; expected: theme unit tests pass, while future proof-page contract checks remain pending until their owning task. Keep each task's test selection scoped to its files.
+- [ ] **Step 5: Commit** as `feat: add tested theme foundation`.
+
+### Task 2: Apply Design C to the homepage and shared navigation
+
+**Files:**
+- Modify: `index.html`
+- Modify: `styles.css`
+- Modify: `app.js`
+- Test: `tests/site-contract.test.mjs`
+
+**Interfaces:**
+- Consumes: `initTheme` from Task 1.
+- Produces: accessible `#theme-toggle`, `#main-nav`, `#mobile-menu-toggle`, and a `proofs.html` navigation link.
+
+- [ ] **Step 1: Extend failing site-contract tests** to assert the theme module is loaded, theme toggle has an accessible name, mobile menu has `aria-expanded`, navigation contains the Proofs route, and existing `#research`, `#evidence`, `#lab`, `#boundaries` anchors remain.
+- [ ] **Step 2: Run** `node --test tests/site-contract.test.mjs`; expected: FAIL on missing hooks.
+- [ ] **Step 3: Update** the header markup and initialise the theme module. Replace the mobile menu's current scroll-only behaviour with an accessible open/close menu. Keep existing hero, six research cards, evidence cards, lab panels, methods and repository links.
+- [ ] **Step 4: Add** dark-theme custom-property overrides for all existing page surfaces, cards, text, borders, evidence charts, controls, lab panels and footer. Add visible focus states and reduced-motion-safe transitions.
+- [ ] **Step 5: Run** `node --test tests/site-contract.test.mjs tests/theme.test.mjs`; expected: PASS.
+- [ ] **Step 6: Commit** as `feat: add responsive dual-theme homepage`.
+
+### Task 3: Create the source-grounded theorem registry
+
+**Files:**
+- Create: `proofs/theorems.mjs`
+- Create: `tests/proofs.test.mjs`
+
+**Interfaces:**
+- Produces `theorems`, an array of records with `id`, `kind`, `title`, `source`, `topic`, `assumptions`, `statement`, `proof`, `interpretation`, `limitations` and `related`.
+- Every `proof` contains the full argument from the manuscript, not a short summary.
+- Source identifiers: `4.1`, `6.1`, `A.1`, and `C.1` through `C.17`.
+
+- [ ] **Step 1: Write failing registry tests** requiring exactly the 20 source IDs, valid original kinds, non-empty title/source/assumptions/statement/proof, unique IDs, and every related ID to resolve.
+- [ ] **Step 2: Run** `node --test tests/proofs.test.mjs`; expected: FAIL because the registry does not exist.
+- [ ] **Step 3: Transcribe** the formal statements, assumptions and complete proofs from the uploaded manuscript. Preserve equation numbers, notation, result kinds and caveats. Add a source locator for each record. Where the source does not supply an interpretation or limitation, state that explicitly rather than inventing one.
+- [ ] **Step 4: Run** `node --test tests/proofs.test.mjs`; expected: PASS for all 20 results and cross-links.
+- [ ] **Step 5: Commit** as `feat: add manuscript theorem registry`.
+
+### Task 4: Build the searchable proof-library page
+
+**Files:**
+- Create: `proofs.html`
+- Create: `proofs.css`
+- Create: `proofs.js`
+- Modify: `tests/site-contract.test.mjs`
+- Test: `tests/proofs.test.mjs`
+
+**Interfaces:**
+- Consumes: `theorems` from Task 3 and shared theme module from Task 1.
+- Produces: searchable theorem list, topic filters, theorem detail sections, proof expand/collapse, source labels, related-result links and accessible result count.
+
+- [ ] **Step 1: Write failing page-contract tests** for KaTeX CSS/JS inclusion, inline/display delimiter configuration, search field label, filter controls, theorem-list mount point, noscript message and theme toggle.
+- [ ] **Step 2: Run** `node --test tests/site-contract.test.mjs`; expected: FAIL because `proofs.html` does not exist.
+- [ ] **Step 3: Create** the proof page shell with shared navigation, theme control, semantic main/aside landmarks and a responsive two-column index/detail layout.
+- [ ] **Step 4: Create** safe DOM rendering from structured records using text nodes/textContent. Use native `details/summary` for proof expansion; never place raw proof strings in `innerHTML`.
+- [ ] **Step 5: Add** search and topic filtering that compose, handle empty/no-match input, preserve stable theorem anchors and update an `aria-live` result count.
+- [ ] **Step 6: Add** related-result navigation and a graceful math-render fallback. Use KaTeX 0.19.1 pinned CDN assets with the official SRI values; render `\\(...\\)` and `\\[...\\]`, while excluding `pre` and `code`.
+- [ ] **Step 7: Add** proof-page styles for both themes, readable equation overflow, long-proof line length, mobile stacking, focus visibility and reduced motion.
+- [ ] **Step 8: Run** `node --test`; expected: all site, theme and theorem-registry tests pass.
+- [ ] **Step 9: Commit** as `feat: add searchable mathematical proof library`.
+
+### Task 5: Cross-page validation and documentation
+
+**Files:**
+- Modify: `README.md`
+- Modify: `tests/site-contract.test.mjs`
+- Test: all files under `tests/`
+
+- [ ] **Step 1: Extend tests** to assert the homepage and proof page both expose the same theme key/controls, every theorem anchor is unique, all related links resolve, and existing homepage research anchors are retained.
+- [ ] **Step 2: Run** `node --test`; expected: PASS with zero failures.
+- [ ] **Step 3: Update README** with local preview instructions (`python -m http.server`), test command (`node --test`) and proof-library route.
+- [ ] **Step 4: Review** all visible scientific text against the manuscript and `EMPIRICAL_VERIFICATION.md`; correct only presentation errors, not results or claims.
+- [ ] **Step 5: Commit** as `docs: document theme and proof library`.
+
+---
+
+## Final verification
+
+Run `node --test` from the repository root. Inspect the changed-file list and the rendered homepage/proof page at desktop and mobile widths in both themes. Verify that the existing model-lab controls still initialize and that no scientific data files were changed. Do not claim visual/browser verification unless a browser run was actually performed.
