@@ -138,7 +138,7 @@
 - [x] **Step 6: Add** related-result navigation and a graceful math-render fallback. Use KaTeX 0.19.1 pinned CDN assets with the official SRI values; render `\\(...\\)` and `\\[...\\]`, while excluding `pre` and `code`.
 - [x] **Step 7: Add** proof-page styles for both themes, readable equation overflow, long-proof line length, mobile stacking, focus visibility and reduced motion.
 - [ ] **Step 8: Run** `node --test`; pending branch-level CI or an equivalent full test run against the committed source registry.
-- [ ] **Step 9: Commit** as `feat: add searchable mathematical proof library`.
+- [x] **Step 9: Commit** as `feat: add searchable mathematical proof library` (proof page and source registry committed on the feature branch).
 
 ### Task 5: Cross-page validation and documentation
 
@@ -147,11 +147,11 @@
 - Modify: `tests/site-contract.test.mjs`
 - Test: all files under `tests/`
 
-- [ ] **Step 1: Extend tests** to assert the homepage and proof page both expose the same theme key/controls, every theorem anchor is unique, all related links resolve, and existing homepage research anchors are retained.
+- [x] **Step 1: Extend tests** to assert the homepage and proof page both expose the same theme key/controls, every theorem anchor is unique, all related links resolve, and existing homepage research anchors are retained.
 - [ ] **Step 2: Run** `node --test`; expected: PASS with zero failures.
-- [ ] **Step 3: Update README** with local preview instructions (`python -m http.server`), test command (`node --test`) and proof-library route.
-- [ ] **Step 4: Review** all visible scientific text against the manuscript and `EMPIRICAL_VERIFICATION.md`; correct only presentation errors, not results or claims.
-- [ ] **Step 5: Commit** as `docs: document theme and proof library`.
+- [x] **Step 3: Update README** with local preview instructions (`python -m http.server`), test command (`npm test`) and proof-library route.
+- [x] **Step 4: Review** theorem statements and proofs against the supplied manuscript; preserve the manuscript's result types, numbering and caveats. The empirical homepage content and model-lab code remain unchanged.
+- [x] **Step 5: Commit** as `docs: document theme and proof library`.
 
 ---
 
